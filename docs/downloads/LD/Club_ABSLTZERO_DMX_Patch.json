@@ -1,0 +1,2244 @@
+{
+    "fixtures": [
+        {
+            "id": 0,
+            "name": "MultiLightBar Stage R 4",
+            "channel": 211,
+            "universe": 2,
+            "fixtureDefintion": "MultiLightBar 15CH",
+            "channelNames": [
+                "Red",
+                "Green",
+                "Blue",
+                "Bulb 1 Intensity",
+                "Bulb 2 Intensity",
+                "Bulb 3 Intensity",
+                "Bulb 4 Intensity",
+                "Bulb 5 Intensity",
+                "Bulb 6 Intensity",
+                "Bulb 7 Intensity",
+                "Bulb 8 Intensity",
+                "Bulb 9 Intensity",
+                "Bulb 10 Intensity",
+                "Bulb 11 Intensity",
+                "Bulb 12 Intensity"
+            ],
+            "position": {
+                "x": 1.4012020826339722,
+                "y": 4.532762050628662,
+                "z": 19.84095001220703
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 180.0,
+                "z": 90.0
+            },
+            "invertPan": false,
+            "invertTilt": true,
+            "panRange": 180.0,
+            "tiltRange": 180.0
+        },
+        {
+            "id": 0,
+            "name": "Wall Wash E01 DMX",
+            "channel": 326,
+            "universe": 1,
+            "fixtureDefintion": "WashLight 13CH",
+            "channelNames": [
+                "Pan",
+                "Fine Pan",
+                "Tilt",
+                "Fine Tilt",
+                "Zoom",
+                "Dimmer",
+                "Strobe",
+                "Red",
+                "Green",
+                "Blue",
+                "None",
+                "None",
+                "Movement Speed"
+            ],
+            "position": {
+                "x": 6.539328575134277,
+                "y": 3.4000000953674318,
+                "z": 1.5
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 270.0,
+                "z": 0.0
+            },
+            "invertPan": false,
+            "invertTilt": true,
+            "panRange": 180.0,
+            "tiltRange": 180.0
+        },
+        {
+            "id": 0,
+            "name": "Wall Wash W02 DMX",
+            "channel": 274,
+            "universe": 1,
+            "fixtureDefintion": "WashLight 13CH",
+            "channelNames": [
+                "Pan",
+                "Fine Pan",
+                "Tilt",
+                "Fine Tilt",
+                "Zoom",
+                "Dimmer",
+                "Strobe",
+                "Red",
+                "Green",
+                "Blue",
+                "None",
+                "None",
+                "Movement Speed"
+            ],
+            "position": {
+                "x": -6.539328575134277,
+                "y": 3.4000000953674318,
+                "z": 3.700000047683716
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 90.0,
+                "z": 0.0
+            },
+            "invertPan": true,
+            "invertTilt": true,
+            "panRange": 180.0,
+            "tiltRange": 180.0
+        },
+        {
+            "id": 0,
+            "name": "Mover Spot 19 DMX",
+            "channel": 235,
+            "universe": 1,
+            "fixtureDefintion": "SpotLight 13CH",
+            "channelNames": [
+                "Pan",
+                "Fine Pan",
+                "Tilt",
+                "Fine Tilt",
+                "Zoom",
+                "Dimmer",
+                "Strobe",
+                "Red",
+                "Green",
+                "Blue",
+                "GOBO Spin",
+                "GOBO Select",
+                "Movement Speed"
+            ],
+            "position": {
+                "x": -3.9000003337860109,
+                "y": 7.385128498077393,
+                "z": 14.199999809265137
+            },
+            "rotation": {
+                "x": 90.0,
+                "y": 0.00037028087535873055,
+                "z": 0.0
+            },
+            "invertPan": false,
+            "invertTilt": true,
+            "panRange": 180.0,
+            "tiltRange": 180.0
+        },
+        {
+            "id": 0,
+            "name": "Laser 05 DMX",
+            "channel": 383,
+            "universe": 2,
+            "fixtureDefintion": "Laser 13CH",
+            "channelNames": [
+                "Pan",
+                "Tilt",
+                "Length",
+                "Width",
+                "Flatness",
+                "Beam Count",
+                "Spin Speed",
+                "Red",
+                "Green",
+                "Blue",
+                "Dimmer",
+                "Beam Thickness",
+                "Movement Speed"
+            ],
+            "position": {
+                "x": 3.4000000953674318,
+                "y": 3.0,
+                "z": 19.614999771118165
+            },
+            "rotation": {
+                "x": 22.999990463256837,
+                "y": 125.0,
+                "z": 150.0
+            },
+            "invertPan": false,
+            "invertTilt": false,
+            "panRange": 180.0,
+            "tiltRange": 180.0
+        },
+        {
+            "id": 0,
+            "name": "Wall Wash E02 DMX",
+            "channel": 339,
+            "universe": 1,
+            "fixtureDefintion": "WashLight 13CH",
+            "channelNames": [
+                "Pan",
+                "Fine Pan",
+                "Tilt",
+                "Fine Tilt",
+                "Zoom",
+                "Dimmer",
+                "Strobe",
+                "Red",
+                "Green",
+                "Blue",
+                "None",
+                "None",
+                "Movement Speed"
+            ],
+            "position": {
+                "x": 6.539328575134277,
+                "y": 3.4000000953674318,
+                "z": 4.5
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 270.0,
+                "z": 0.0
+            },
+            "invertPan": false,
+            "invertTilt": true,
+            "panRange": 180.0,
+            "tiltRange": 180.0
+        },
+        {
+            "id": 0,
+            "name": "Laser 06 DMX",
+            "channel": 396,
+            "universe": 2,
+            "fixtureDefintion": "Laser 13CH",
+            "channelNames": [
+                "Pan",
+                "Tilt",
+                "Length",
+                "Width",
+                "Flatness",
+                "Beam Count",
+                "Spin Speed",
+                "Red",
+                "Green",
+                "Blue",
+                "Dimmer",
+                "Beam Thickness",
+                "Movement Speed"
+            ],
+            "position": {
+                "x": 5.0,
+                "y": 3.0,
+                "z": 19.614999771118165
+            },
+            "rotation": {
+                "x": 22.999990463256837,
+                "y": 125.0,
+                "z": 150.0
+            },
+            "invertPan": false,
+            "invertTilt": false,
+            "panRange": 180.0,
+            "tiltRange": 180.0
+        },
+        {
+            "id": 0,
+            "name": "Mover Spot 16 DMX",
+            "channel": 196,
+            "universe": 1,
+            "fixtureDefintion": "SpotLight 13CH",
+            "channelNames": [
+                "Pan",
+                "Fine Pan",
+                "Tilt",
+                "Fine Tilt",
+                "Zoom",
+                "Dimmer",
+                "Strobe",
+                "Red",
+                "Green",
+                "Blue",
+                "GOBO Spin",
+                "GOBO Select",
+                "Movement Speed"
+            ],
+            "position": {
+                "x": 3.8999998569488527,
+                "y": 7.385128498077393,
+                "z": 11.600000381469727
+            },
+            "rotation": {
+                "x": 90.0,
+                "y": 0.00037028087535873055,
+                "z": 0.0
+            },
+            "invertPan": false,
+            "invertTilt": true,
+            "panRange": 180.0,
+            "tiltRange": 180.0
+        },
+        {
+            "id": 0,
+            "name": "MultiLightBar Stage L 1",
+            "channel": 1,
+            "universe": 2,
+            "fixtureDefintion": "MultiLightBar 15CH",
+            "channelNames": [
+                "Red",
+                "Green",
+                "Blue",
+                "Bulb 1 Intensity",
+                "Bulb 2 Intensity",
+                "Bulb 3 Intensity",
+                "Bulb 4 Intensity",
+                "Bulb 5 Intensity",
+                "Bulb 6 Intensity",
+                "Bulb 7 Intensity",
+                "Bulb 8 Intensity",
+                "Bulb 9 Intensity",
+                "Bulb 10 Intensity",
+                "Bulb 11 Intensity",
+                "Bulb 12 Intensity"
+            ],
+            "position": {
+                "x": -1.3984730243682862,
+                "y": 1.0814815759658814,
+                "z": 19.829044342041017
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 180.0,
+                "z": 90.0
+            },
+            "invertPan": false,
+            "invertTilt": true,
+            "panRange": 180.0,
+            "tiltRange": 180.0
+        },
+        {
+            "id": 0,
+            "name": "MultiLightBar Stage L Outer 3",
+            "channel": 91,
+            "universe": 2,
+            "fixtureDefintion": "MultiLightBar 15CH",
+            "channelNames": [
+                "Red",
+                "Green",
+                "Blue",
+                "Bulb 1 Intensity",
+                "Bulb 2 Intensity",
+                "Bulb 3 Intensity",
+                "Bulb 4 Intensity",
+                "Bulb 5 Intensity",
+                "Bulb 6 Intensity",
+                "Bulb 7 Intensity",
+                "Bulb 8 Intensity",
+                "Bulb 9 Intensity",
+                "Bulb 10 Intensity",
+                "Bulb 11 Intensity",
+                "Bulb 12 Intensity"
+            ],
+            "position": {
+                "x": -3.3987979888916017,
+                "y": 3.607762336730957,
+                "z": 19.84095001220703
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 180.0,
+                "z": 90.0
+            },
+            "invertPan": false,
+            "invertTilt": true,
+            "panRange": 180.0,
+            "tiltRange": 180.0
+        },
+        {
+            "id": 0,
+            "name": "Wall Wash W03 DMX",
+            "channel": 287,
+            "universe": 1,
+            "fixtureDefintion": "WashLight 13CH",
+            "channelNames": [
+                "Pan",
+                "Fine Pan",
+                "Tilt",
+                "Fine Tilt",
+                "Zoom",
+                "Dimmer",
+                "Strobe",
+                "Red",
+                "Green",
+                "Blue",
+                "None",
+                "None",
+                "Movement Speed"
+            ],
+            "position": {
+                "x": -6.539328575134277,
+                "y": 3.4000000953674318,
+                "z": 12.300000190734864
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 90.0,
+                "z": 0.0
+            },
+            "invertPan": true,
+            "invertTilt": true,
+            "panRange": 180.0,
+            "tiltRange": 180.0
+        },
+        {
+            "id": 0,
+            "name": "MultiLightBar Stage L Outer 2",
+            "channel": 76,
+            "universe": 2,
+            "fixtureDefintion": "MultiLightBar 15CH",
+            "channelNames": [
+                "Red",
+                "Green",
+                "Blue",
+                "Bulb 1 Intensity",
+                "Bulb 2 Intensity",
+                "Bulb 3 Intensity",
+                "Bulb 4 Intensity",
+                "Bulb 5 Intensity",
+                "Bulb 6 Intensity",
+                "Bulb 7 Intensity",
+                "Bulb 8 Intensity",
+                "Bulb 9 Intensity",
+                "Bulb 10 Intensity",
+                "Bulb 11 Intensity",
+                "Bulb 12 Intensity"
+            ],
+            "position": {
+                "x": -3.3984732627868654,
+                "y": 2.256481409072876,
+                "z": 19.829044342041017
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 180.0,
+                "z": 90.0
+            },
+            "invertPan": false,
+            "invertTilt": true,
+            "panRange": 180.0,
+            "tiltRange": 180.0
+        },
+        {
+            "id": 0,
+            "name": "MultiLightBar Stage L Side 2",
+            "channel": 136,
+            "universe": 2,
+            "fixtureDefintion": "MultiLightBar 15CH",
+            "channelNames": [
+                "Red",
+                "Green",
+                "Blue",
+                "Bulb 1 Intensity",
+                "Bulb 2 Intensity",
+                "Bulb 3 Intensity",
+                "Bulb 4 Intensity",
+                "Bulb 5 Intensity",
+                "Bulb 6 Intensity",
+                "Bulb 7 Intensity",
+                "Bulb 8 Intensity",
+                "Bulb 9 Intensity",
+                "Bulb 10 Intensity",
+                "Bulb 11 Intensity",
+                "Bulb 12 Intensity"
+            ],
+            "position": {
+                "x": -4.998473167419434,
+                "y": 2.256481409072876,
+                "z": 19.829044342041017
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 180.0,
+                "z": 90.0
+            },
+            "invertPan": false,
+            "invertTilt": true,
+            "panRange": 180.0,
+            "tiltRange": 180.0
+        },
+        {
+            "id": 0,
+            "name": "Mover Spot 17 DMX",
+            "channel": 209,
+            "universe": 1,
+            "fixtureDefintion": "SpotLight 13CH",
+            "channelNames": [
+                "Pan",
+                "Fine Pan",
+                "Tilt",
+                "Fine Tilt",
+                "Zoom",
+                "Dimmer",
+                "Strobe",
+                "Red",
+                "Green",
+                "Blue",
+                "GOBO Spin",
+                "GOBO Select",
+                "Movement Speed"
+            ],
+            "position": {
+                "x": -1.2999999523162842,
+                "y": 7.385128498077393,
+                "z": 14.199999809265137
+            },
+            "rotation": {
+                "x": 90.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "invertPan": false,
+            "invertTilt": true,
+            "panRange": 180.0,
+            "tiltRange": 180.0
+        },
+        {
+            "id": 0,
+            "name": "Mover Spot 09 DMX",
+            "channel": 105,
+            "universe": 1,
+            "fixtureDefintion": "SpotLight 13CH",
+            "channelNames": [
+                "Pan",
+                "Fine Pan",
+                "Tilt",
+                "Fine Tilt",
+                "Zoom",
+                "Dimmer",
+                "Strobe",
+                "Red",
+                "Green",
+                "Blue",
+                "GOBO Spin",
+                "GOBO Select",
+                "Movement Speed"
+            ],
+            "position": {
+                "x": -3.9000003337860109,
+                "y": 7.385128498077393,
+                "z": 9.0
+            },
+            "rotation": {
+                "x": 90.0,
+                "y": 0.00037028087535873055,
+                "z": 0.0
+            },
+            "invertPan": false,
+            "invertTilt": true,
+            "panRange": 180.0,
+            "tiltRange": 180.0
+        },
+        {
+            "id": 0,
+            "name": "Mover Spot 15 DMX",
+            "channel": 183,
+            "universe": 1,
+            "fixtureDefintion": "SpotLight 13CH",
+            "channelNames": [
+                "Pan",
+                "Fine Pan",
+                "Tilt",
+                "Fine Tilt",
+                "Zoom",
+                "Dimmer",
+                "Strobe",
+                "Red",
+                "Green",
+                "Blue",
+                "GOBO Spin",
+                "GOBO Select",
+                "Movement Speed"
+            ],
+            "position": {
+                "x": 1.299999713897705,
+                "y": 7.385128498077393,
+                "z": 11.600000381469727
+            },
+            "rotation": {
+                "x": 90.0,
+                "y": 0.00037028087535873055,
+                "z": 0.0
+            },
+            "invertPan": false,
+            "invertTilt": true,
+            "panRange": 180.0,
+            "tiltRange": 180.0
+        },
+        {
+            "id": 0,
+            "name": "Mover Spot 02 DMX",
+            "channel": 14,
+            "universe": 1,
+            "fixtureDefintion": "SpotLight 13CH",
+            "channelNames": [
+                "Pan",
+                "Fine Pan",
+                "Tilt",
+                "Fine Tilt",
+                "Zoom",
+                "Dimmer",
+                "Strobe",
+                "Red",
+                "Green",
+                "Blue",
+                "GOBO Spin",
+                "GOBO Select",
+                "Movement Speed"
+            ],
+            "position": {
+                "x": -1.2999999523162842,
+                "y": 7.385128498077393,
+                "z": 3.799999952316284
+            },
+            "rotation": {
+                "x": 90.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "invertPan": false,
+            "invertTilt": true,
+            "panRange": 180.0,
+            "tiltRange": 180.0
+        },
+        {
+            "id": 0,
+            "name": "Mover Spot 18 DMX",
+            "channel": 222,
+            "universe": 1,
+            "fixtureDefintion": "SpotLight 13CH",
+            "channelNames": [
+                "Pan",
+                "Fine Pan",
+                "Tilt",
+                "Fine Tilt",
+                "Zoom",
+                "Dimmer",
+                "Strobe",
+                "Red",
+                "Green",
+                "Blue",
+                "GOBO Spin",
+                "GOBO Select",
+                "Movement Speed"
+            ],
+            "position": {
+                "x": 1.2999999523162842,
+                "y": 7.385128498077393,
+                "z": 14.199999809265137
+            },
+            "rotation": {
+                "x": 90.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "invertPan": false,
+            "invertTilt": true,
+            "panRange": 180.0,
+            "tiltRange": 180.0
+        },
+        {
+            "id": 0,
+            "name": "Mover Spot 06 DMX",
+            "channel": 66,
+            "universe": 1,
+            "fixtureDefintion": "SpotLight 13CH",
+            "channelNames": [
+                "Pan",
+                "Fine Pan",
+                "Tilt",
+                "Fine Tilt",
+                "Zoom",
+                "Dimmer",
+                "Strobe",
+                "Red",
+                "Green",
+                "Blue",
+                "GOBO Spin",
+                "GOBO Select",
+                "Movement Speed"
+            ],
+            "position": {
+                "x": -1.3000001907348633,
+                "y": 7.385128498077393,
+                "z": 6.400000095367432
+            },
+            "rotation": {
+                "x": 90.0,
+                "y": 0.00037028087535873055,
+                "z": 0.0
+            },
+            "invertPan": false,
+            "invertTilt": true,
+            "panRange": 180.0,
+            "tiltRange": 180.0
+        },
+        {
+            "id": 0,
+            "name": "Wall Wash E05 DMX",
+            "channel": 378,
+            "universe": 1,
+            "fixtureDefintion": "WashLight 13CH",
+            "channelNames": [
+                "Pan",
+                "Fine Pan",
+                "Tilt",
+                "Fine Tilt",
+                "Zoom",
+                "Dimmer",
+                "Strobe",
+                "Red",
+                "Green",
+                "Blue",
+                "None",
+                "None",
+                "Movement Speed"
+            ],
+            "position": {
+                "x": 6.539328575134277,
+                "y": 3.4000000953674318,
+                "z": 13.5
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 270.0,
+                "z": 0.0
+            },
+            "invertPan": false,
+            "invertTilt": true,
+            "panRange": 180.0,
+            "tiltRange": 180.0
+        },
+        {
+            "id": 0,
+            "name": "MultiLightBar Stage R Outer 3",
+            "channel": 256,
+            "universe": 2,
+            "fixtureDefintion": "MultiLightBar 15CH",
+            "channelNames": [
+                "Red",
+                "Green",
+                "Blue",
+                "Bulb 1 Intensity",
+                "Bulb 2 Intensity",
+                "Bulb 3 Intensity",
+                "Bulb 4 Intensity",
+                "Bulb 5 Intensity",
+                "Bulb 6 Intensity",
+                "Bulb 7 Intensity",
+                "Bulb 8 Intensity",
+                "Bulb 9 Intensity",
+                "Bulb 10 Intensity",
+                "Bulb 11 Intensity",
+                "Bulb 12 Intensity"
+            ],
+            "position": {
+                "x": 3.4012022018432619,
+                "y": 3.607762336730957,
+                "z": 19.84095001220703
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 180.0,
+                "z": 90.0
+            },
+            "invertPan": false,
+            "invertTilt": true,
+            "panRange": 180.0,
+            "tiltRange": 180.0
+        },
+        {
+            "id": 0,
+            "name": "MultiLightBar Stage R Outer 2",
+            "channel": 241,
+            "universe": 2,
+            "fixtureDefintion": "MultiLightBar 15CH",
+            "channelNames": [
+                "Red",
+                "Green",
+                "Blue",
+                "Bulb 1 Intensity",
+                "Bulb 2 Intensity",
+                "Bulb 3 Intensity",
+                "Bulb 4 Intensity",
+                "Bulb 5 Intensity",
+                "Bulb 6 Intensity",
+                "Bulb 7 Intensity",
+                "Bulb 8 Intensity",
+                "Bulb 9 Intensity",
+                "Bulb 10 Intensity",
+                "Bulb 11 Intensity",
+                "Bulb 12 Intensity"
+            ],
+            "position": {
+                "x": 3.401526927947998,
+                "y": 2.256481409072876,
+                "z": 19.829044342041017
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 180.0,
+                "z": 90.0
+            },
+            "invertPan": false,
+            "invertTilt": true,
+            "panRange": 180.0,
+            "tiltRange": 180.0
+        },
+        {
+            "id": 0,
+            "name": "Mover Spot 11 DMX",
+            "channel": 131,
+            "universe": 1,
+            "fixtureDefintion": "SpotLight 13CH",
+            "channelNames": [
+                "Pan",
+                "Fine Pan",
+                "Tilt",
+                "Fine Tilt",
+                "Zoom",
+                "Dimmer",
+                "Strobe",
+                "Red",
+                "Green",
+                "Blue",
+                "GOBO Spin",
+                "GOBO Select",
+                "Movement Speed"
+            ],
+            "position": {
+                "x": 1.2999999523162842,
+                "y": 7.385128498077393,
+                "z": 9.0
+            },
+            "rotation": {
+                "x": 90.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "invertPan": false,
+            "invertTilt": true,
+            "panRange": 180.0,
+            "tiltRange": 180.0
+        },
+        {
+            "id": 0,
+            "name": "Wall Wash W05 DMX",
+            "channel": 313,
+            "universe": 1,
+            "fixtureDefintion": "WashLight 13CH",
+            "channelNames": [
+                "Pan",
+                "Fine Pan",
+                "Tilt",
+                "Fine Tilt",
+                "Zoom",
+                "Dimmer",
+                "Strobe",
+                "Red",
+                "Green",
+                "Blue",
+                "None",
+                "None",
+                "Movement Speed"
+            ],
+            "position": {
+                "x": -6.539328575134277,
+                "y": 3.4000000953674318,
+                "z": 17.600000381469728
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 90.0,
+                "z": 0.0
+            },
+            "invertPan": true,
+            "invertTilt": true,
+            "panRange": 180.0,
+            "tiltRange": 180.0
+        },
+        {
+            "id": 0,
+            "name": "Laser 02 DMX",
+            "channel": 344,
+            "universe": 2,
+            "fixtureDefintion": "Laser 13CH",
+            "channelNames": [
+                "Pan",
+                "Tilt",
+                "Length",
+                "Width",
+                "Flatness",
+                "Beam Count",
+                "Spin Speed",
+                "Red",
+                "Green",
+                "Blue",
+                "Dimmer",
+                "Beam Thickness",
+                "Movement Speed"
+            ],
+            "position": {
+                "x": -3.4000000953674318,
+                "y": 3.0,
+                "z": 19.614999771118165
+            },
+            "rotation": {
+                "x": 22.999990463256837,
+                "y": 125.0,
+                "z": 150.0
+            },
+            "invertPan": false,
+            "invertTilt": false,
+            "panRange": 180.0,
+            "tiltRange": 180.0
+        },
+        {
+            "id": 0,
+            "name": "Wall Wash E03 DMX",
+            "channel": 352,
+            "universe": 1,
+            "fixtureDefintion": "WashLight 13CH",
+            "channelNames": [
+                "Pan",
+                "Fine Pan",
+                "Tilt",
+                "Fine Tilt",
+                "Zoom",
+                "Dimmer",
+                "Strobe",
+                "Red",
+                "Green",
+                "Blue",
+                "None",
+                "None",
+                "Movement Speed"
+            ],
+            "position": {
+                "x": 6.539328575134277,
+                "y": 3.4000000953674318,
+                "z": 7.5
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 270.0,
+                "z": 0.0
+            },
+            "invertPan": false,
+            "invertTilt": true,
+            "panRange": 180.0,
+            "tiltRange": 180.0
+        },
+        {
+            "id": 0,
+            "name": "Mover Spot 07 DMX",
+            "channel": 79,
+            "universe": 1,
+            "fixtureDefintion": "SpotLight 13CH",
+            "channelNames": [
+                "Pan",
+                "Fine Pan",
+                "Tilt",
+                "Fine Tilt",
+                "Zoom",
+                "Dimmer",
+                "Strobe",
+                "Red",
+                "Green",
+                "Blue",
+                "GOBO Spin",
+                "GOBO Select",
+                "Movement Speed"
+            ],
+            "position": {
+                "x": 1.299999713897705,
+                "y": 7.385128498077393,
+                "z": 6.400000095367432
+            },
+            "rotation": {
+                "x": 90.0,
+                "y": 0.00037028087535873055,
+                "z": 0.0
+            },
+            "invertPan": false,
+            "invertTilt": true,
+            "panRange": 180.0,
+            "tiltRange": 180.0
+        },
+        {
+            "id": 0,
+            "name": "MultiLightBar Stage L Side 1",
+            "channel": 121,
+            "universe": 2,
+            "fixtureDefintion": "MultiLightBar 15CH",
+            "channelNames": [
+                "Red",
+                "Green",
+                "Blue",
+                "Bulb 1 Intensity",
+                "Bulb 2 Intensity",
+                "Bulb 3 Intensity",
+                "Bulb 4 Intensity",
+                "Bulb 5 Intensity",
+                "Bulb 6 Intensity",
+                "Bulb 7 Intensity",
+                "Bulb 8 Intensity",
+                "Bulb 9 Intensity",
+                "Bulb 10 Intensity",
+                "Bulb 11 Intensity",
+                "Bulb 12 Intensity"
+            ],
+            "position": {
+                "x": -4.998473167419434,
+                "y": 1.0814815759658814,
+                "z": 19.829044342041017
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 180.0,
+                "z": 90.0
+            },
+            "invertPan": false,
+            "invertTilt": true,
+            "panRange": 180.0,
+            "tiltRange": 180.0
+        },
+        {
+            "id": 0,
+            "name": "Mover Spot 03 DMX",
+            "channel": 27,
+            "universe": 1,
+            "fixtureDefintion": "SpotLight 13CH",
+            "channelNames": [
+                "Pan",
+                "Fine Pan",
+                "Tilt",
+                "Fine Tilt",
+                "Zoom",
+                "Dimmer",
+                "Strobe",
+                "Red",
+                "Green",
+                "Blue",
+                "GOBO Spin",
+                "GOBO Select",
+                "Movement Speed"
+            ],
+            "position": {
+                "x": 1.2999999523162842,
+                "y": 7.385128498077393,
+                "z": 3.799999952316284
+            },
+            "rotation": {
+                "x": 90.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "invertPan": false,
+            "invertTilt": true,
+            "panRange": 180.0,
+            "tiltRange": 180.0
+        },
+        {
+            "id": 0,
+            "name": "Mover Spot 14 DMX",
+            "channel": 170,
+            "universe": 1,
+            "fixtureDefintion": "SpotLight 13CH",
+            "channelNames": [
+                "Pan",
+                "Fine Pan",
+                "Tilt",
+                "Fine Tilt",
+                "Zoom",
+                "Dimmer",
+                "Strobe",
+                "Red",
+                "Green",
+                "Blue",
+                "GOBO Spin",
+                "GOBO Select",
+                "Movement Speed"
+            ],
+            "position": {
+                "x": -1.3000001907348633,
+                "y": 7.385128498077393,
+                "z": 11.600000381469727
+            },
+            "rotation": {
+                "x": 90.0,
+                "y": 0.00037028087535873055,
+                "z": 0.0
+            },
+            "invertPan": false,
+            "invertTilt": true,
+            "panRange": 180.0,
+            "tiltRange": 180.0
+        },
+        {
+            "id": 0,
+            "name": "MultiLightBar Stage R Outer 1",
+            "channel": 226,
+            "universe": 2,
+            "fixtureDefintion": "MultiLightBar 15CH",
+            "channelNames": [
+                "Red",
+                "Green",
+                "Blue",
+                "Bulb 1 Intensity",
+                "Bulb 2 Intensity",
+                "Bulb 3 Intensity",
+                "Bulb 4 Intensity",
+                "Bulb 5 Intensity",
+                "Bulb 6 Intensity",
+                "Bulb 7 Intensity",
+                "Bulb 8 Intensity",
+                "Bulb 9 Intensity",
+                "Bulb 10 Intensity",
+                "Bulb 11 Intensity",
+                "Bulb 12 Intensity"
+            ],
+            "position": {
+                "x": 3.401526927947998,
+                "y": 1.0814815759658814,
+                "z": 19.829044342041017
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 180.0,
+                "z": 90.0
+            },
+            "invertPan": false,
+            "invertTilt": true,
+            "panRange": 180.0,
+            "tiltRange": 180.0
+        },
+        {
+            "id": 0,
+            "name": "MultiLightBar Stage R Side 2",
+            "channel": 301,
+            "universe": 2,
+            "fixtureDefintion": "MultiLightBar 15CH",
+            "channelNames": [
+                "Red",
+                "Green",
+                "Blue",
+                "Bulb 1 Intensity",
+                "Bulb 2 Intensity",
+                "Bulb 3 Intensity",
+                "Bulb 4 Intensity",
+                "Bulb 5 Intensity",
+                "Bulb 6 Intensity",
+                "Bulb 7 Intensity",
+                "Bulb 8 Intensity",
+                "Bulb 9 Intensity",
+                "Bulb 10 Intensity",
+                "Bulb 11 Intensity",
+                "Bulb 12 Intensity"
+            ],
+            "position": {
+                "x": 5.001526832580566,
+                "y": 2.256481409072876,
+                "z": 19.829044342041017
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 180.0,
+                "z": 90.0
+            },
+            "invertPan": false,
+            "invertTilt": true,
+            "panRange": 180.0,
+            "tiltRange": 180.0
+        },
+        {
+            "id": 0,
+            "name": "MultiLightBar Stage R Side 3",
+            "channel": 316,
+            "universe": 2,
+            "fixtureDefintion": "MultiLightBar 15CH",
+            "channelNames": [
+                "Red",
+                "Green",
+                "Blue",
+                "Bulb 1 Intensity",
+                "Bulb 2 Intensity",
+                "Bulb 3 Intensity",
+                "Bulb 4 Intensity",
+                "Bulb 5 Intensity",
+                "Bulb 6 Intensity",
+                "Bulb 7 Intensity",
+                "Bulb 8 Intensity",
+                "Bulb 9 Intensity",
+                "Bulb 10 Intensity",
+                "Bulb 11 Intensity",
+                "Bulb 12 Intensity"
+            ],
+            "position": {
+                "x": 5.001104354858398,
+                "y": 3.570646286010742,
+                "z": 19.84452247619629
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 180.0,
+                "z": 90.0
+            },
+            "invertPan": false,
+            "invertTilt": true,
+            "panRange": 180.0,
+            "tiltRange": 180.0
+        },
+        {
+            "id": 0,
+            "name": "Wall Wash E04 DMX",
+            "channel": 365,
+            "universe": 1,
+            "fixtureDefintion": "WashLight 13CH",
+            "channelNames": [
+                "Pan",
+                "Fine Pan",
+                "Tilt",
+                "Fine Tilt",
+                "Zoom",
+                "Dimmer",
+                "Strobe",
+                "Red",
+                "Green",
+                "Blue",
+                "None",
+                "None",
+                "Movement Speed"
+            ],
+            "position": {
+                "x": 6.539328575134277,
+                "y": 3.4000000953674318,
+                "z": 10.5
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 270.0,
+                "z": 0.0
+            },
+            "invertPan": false,
+            "invertTilt": true,
+            "panRange": 180.0,
+            "tiltRange": 180.0
+        },
+        {
+            "id": 0,
+            "name": "MultiLightBar Stage R Side 1",
+            "channel": 286,
+            "universe": 2,
+            "fixtureDefintion": "MultiLightBar 15CH",
+            "channelNames": [
+                "Red",
+                "Green",
+                "Blue",
+                "Bulb 1 Intensity",
+                "Bulb 2 Intensity",
+                "Bulb 3 Intensity",
+                "Bulb 4 Intensity",
+                "Bulb 5 Intensity",
+                "Bulb 6 Intensity",
+                "Bulb 7 Intensity",
+                "Bulb 8 Intensity",
+                "Bulb 9 Intensity",
+                "Bulb 10 Intensity",
+                "Bulb 11 Intensity",
+                "Bulb 12 Intensity"
+            ],
+            "position": {
+                "x": 5.001526832580566,
+                "y": 1.0814815759658814,
+                "z": 19.829044342041017
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 180.0,
+                "z": 90.0
+            },
+            "invertPan": false,
+            "invertTilt": true,
+            "panRange": 180.0,
+            "tiltRange": 180.0
+        },
+        {
+            "id": 0,
+            "name": "MultiLightBar Stage R 2",
+            "channel": 181,
+            "universe": 2,
+            "fixtureDefintion": "MultiLightBar 15CH",
+            "channelNames": [
+                "Red",
+                "Green",
+                "Blue",
+                "Bulb 1 Intensity",
+                "Bulb 2 Intensity",
+                "Bulb 3 Intensity",
+                "Bulb 4 Intensity",
+                "Bulb 5 Intensity",
+                "Bulb 6 Intensity",
+                "Bulb 7 Intensity",
+                "Bulb 8 Intensity",
+                "Bulb 9 Intensity",
+                "Bulb 10 Intensity",
+                "Bulb 11 Intensity",
+                "Bulb 12 Intensity"
+            ],
+            "position": {
+                "x": 1.401526927947998,
+                "y": 2.256481409072876,
+                "z": 19.829044342041017
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 180.0,
+                "z": 90.0
+            },
+            "invertPan": false,
+            "invertTilt": true,
+            "panRange": 180.0,
+            "tiltRange": 180.0
+        },
+        {
+            "id": 0,
+            "name": "Mover Spot 04 DMX",
+            "channel": 40,
+            "universe": 1,
+            "fixtureDefintion": "SpotLight 13CH",
+            "channelNames": [
+                "Pan",
+                "Fine Pan",
+                "Tilt",
+                "Fine Tilt",
+                "Zoom",
+                "Dimmer",
+                "Strobe",
+                "Red",
+                "Green",
+                "Blue",
+                "GOBO Spin",
+                "GOBO Select",
+                "Movement Speed"
+            ],
+            "position": {
+                "x": 3.8999998569488527,
+                "y": 7.385128498077393,
+                "z": 3.799999952316284
+            },
+            "rotation": {
+                "x": 90.0,
+                "y": 0.00037028087535873055,
+                "z": 0.0
+            },
+            "invertPan": false,
+            "invertTilt": true,
+            "panRange": 180.0,
+            "tiltRange": 180.0
+        },
+        {
+            "id": 0,
+            "name": "Blinder L DMX",
+            "channel": 404,
+            "universe": 1,
+            "fixtureDefintion": "Blinder 13CH",
+            "channelNames": [
+                "None",
+                "None",
+                "None",
+                "None",
+                "None",
+                "Dimmer",
+                "Strobe",
+                "Red",
+                "Green",
+                "Blue",
+                "None",
+                "None",
+                "None"
+            ],
+            "position": {
+                "x": -2.5999999046325685,
+                "y": 7.109445095062256,
+                "z": 16.799999237060548
+            },
+            "rotation": {
+                "x": 59.9999885559082,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "invertPan": false,
+            "invertTilt": false,
+            "panRange": 180.0,
+            "tiltRange": 180.0
+        },
+        {
+            "id": 0,
+            "name": "Mover Spot 05 DMX",
+            "channel": 53,
+            "universe": 1,
+            "fixtureDefintion": "SpotLight 13CH",
+            "channelNames": [
+                "Pan",
+                "Fine Pan",
+                "Tilt",
+                "Fine Tilt",
+                "Zoom",
+                "Dimmer",
+                "Strobe",
+                "Red",
+                "Green",
+                "Blue",
+                "GOBO Spin",
+                "GOBO Select",
+                "Movement Speed"
+            ],
+            "position": {
+                "x": -3.9000003337860109,
+                "y": 7.385128498077393,
+                "z": 6.400000095367432
+            },
+            "rotation": {
+                "x": 90.0,
+                "y": 0.00037028087535873055,
+                "z": 0.0
+            },
+            "invertPan": false,
+            "invertTilt": true,
+            "panRange": 180.0,
+            "tiltRange": 180.0
+        },
+        {
+            "id": 0,
+            "name": "MultiLightBar Stage L Outer 1",
+            "channel": 61,
+            "universe": 2,
+            "fixtureDefintion": "MultiLightBar 15CH",
+            "channelNames": [
+                "Red",
+                "Green",
+                "Blue",
+                "Bulb 1 Intensity",
+                "Bulb 2 Intensity",
+                "Bulb 3 Intensity",
+                "Bulb 4 Intensity",
+                "Bulb 5 Intensity",
+                "Bulb 6 Intensity",
+                "Bulb 7 Intensity",
+                "Bulb 8 Intensity",
+                "Bulb 9 Intensity",
+                "Bulb 10 Intensity",
+                "Bulb 11 Intensity",
+                "Bulb 12 Intensity"
+            ],
+            "position": {
+                "x": -3.3984732627868654,
+                "y": 1.0814815759658814,
+                "z": 19.829044342041017
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 180.0,
+                "z": 90.0
+            },
+            "invertPan": false,
+            "invertTilt": true,
+            "panRange": 180.0,
+            "tiltRange": 180.0
+        },
+        {
+            "id": 0,
+            "name": "MultiLightBar Stage L Side 3",
+            "channel": 151,
+            "universe": 2,
+            "fixtureDefintion": "MultiLightBar 15CH",
+            "channelNames": [
+                "Red",
+                "Green",
+                "Blue",
+                "Bulb 1 Intensity",
+                "Bulb 2 Intensity",
+                "Bulb 3 Intensity",
+                "Bulb 4 Intensity",
+                "Bulb 5 Intensity",
+                "Bulb 6 Intensity",
+                "Bulb 7 Intensity",
+                "Bulb 8 Intensity",
+                "Bulb 9 Intensity",
+                "Bulb 10 Intensity",
+                "Bulb 11 Intensity",
+                "Bulb 12 Intensity"
+            ],
+            "position": {
+                "x": -4.998895645141602,
+                "y": 3.570646286010742,
+                "z": 19.84452247619629
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 180.0,
+                "z": 90.0
+            },
+            "invertPan": false,
+            "invertTilt": true,
+            "panRange": 180.0,
+            "tiltRange": 180.0
+        },
+        {
+            "id": 0,
+            "name": "Laser 04 DMX",
+            "channel": 370,
+            "universe": 2,
+            "fixtureDefintion": "Laser 13CH",
+            "channelNames": [
+                "Pan",
+                "Tilt",
+                "Length",
+                "Width",
+                "Flatness",
+                "Beam Count",
+                "Spin Speed",
+                "Red",
+                "Green",
+                "Blue",
+                "Dimmer",
+                "Beam Thickness",
+                "Movement Speed"
+            ],
+            "position": {
+                "x": 1.399999976158142,
+                "y": 3.0,
+                "z": 19.614999771118165
+            },
+            "rotation": {
+                "x": 22.999990463256837,
+                "y": 125.0,
+                "z": 150.0
+            },
+            "invertPan": false,
+            "invertTilt": false,
+            "panRange": 180.0,
+            "tiltRange": 180.0
+        },
+        {
+            "id": 0,
+            "name": "Mover Spot 20 DMX",
+            "channel": 248,
+            "universe": 1,
+            "fixtureDefintion": "SpotLight 13CH",
+            "channelNames": [
+                "Pan",
+                "Fine Pan",
+                "Tilt",
+                "Fine Tilt",
+                "Zoom",
+                "Dimmer",
+                "Strobe",
+                "Red",
+                "Green",
+                "Blue",
+                "GOBO Spin",
+                "GOBO Select",
+                "Movement Speed"
+            ],
+            "position": {
+                "x": 3.8999998569488527,
+                "y": 7.385128498077393,
+                "z": 14.199999809265137
+            },
+            "rotation": {
+                "x": 90.0,
+                "y": 0.00037028087535873055,
+                "z": 0.0
+            },
+            "invertPan": false,
+            "invertTilt": true,
+            "panRange": 180.0,
+            "tiltRange": 180.0
+        },
+        {
+            "id": 0,
+            "name": "Laser 03 DMX",
+            "channel": 357,
+            "universe": 2,
+            "fixtureDefintion": "Laser 13CH",
+            "channelNames": [
+                "Pan",
+                "Tilt",
+                "Length",
+                "Width",
+                "Flatness",
+                "Beam Count",
+                "Spin Speed",
+                "Red",
+                "Green",
+                "Blue",
+                "Dimmer",
+                "Beam Thickness",
+                "Movement Speed"
+            ],
+            "position": {
+                "x": -1.399999976158142,
+                "y": 3.0,
+                "z": 19.614999771118165
+            },
+            "rotation": {
+                "x": 22.999990463256837,
+                "y": 125.0,
+                "z": 150.0
+            },
+            "invertPan": false,
+            "invertTilt": false,
+            "panRange": 180.0,
+            "tiltRange": 180.0
+        },
+        {
+            "id": 0,
+            "name": "MultiLightBar Stage L 3",
+            "channel": 31,
+            "universe": 2,
+            "fixtureDefintion": "MultiLightBar 15CH",
+            "channelNames": [
+                "Red",
+                "Green",
+                "Blue",
+                "Bulb 1 Intensity",
+                "Bulb 2 Intensity",
+                "Bulb 3 Intensity",
+                "Bulb 4 Intensity",
+                "Bulb 5 Intensity",
+                "Bulb 6 Intensity",
+                "Bulb 7 Intensity",
+                "Bulb 8 Intensity",
+                "Bulb 9 Intensity",
+                "Bulb 10 Intensity",
+                "Bulb 11 Intensity",
+                "Bulb 12 Intensity"
+            ],
+            "position": {
+                "x": -1.398797869682312,
+                "y": 3.607762336730957,
+                "z": 19.84095001220703
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 180.0,
+                "z": 90.0
+            },
+            "invertPan": false,
+            "invertTilt": true,
+            "panRange": 180.0,
+            "tiltRange": 180.0
+        },
+        {
+            "id": 0,
+            "name": "Mover Spot 10 DMX",
+            "channel": 118,
+            "universe": 1,
+            "fixtureDefintion": "SpotLight 13CH",
+            "channelNames": [
+                "Pan",
+                "Fine Pan",
+                "Tilt",
+                "Fine Tilt",
+                "Zoom",
+                "Dimmer",
+                "Strobe",
+                "Red",
+                "Green",
+                "Blue",
+                "GOBO Spin",
+                "GOBO Select",
+                "Movement Speed"
+            ],
+            "position": {
+                "x": -1.2999999523162842,
+                "y": 7.385128498077393,
+                "z": 9.0
+            },
+            "rotation": {
+                "x": 90.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "invertPan": false,
+            "invertTilt": true,
+            "panRange": 180.0,
+            "tiltRange": 180.0
+        },
+        {
+            "id": 0,
+            "name": "Wall Wash W04 DMX",
+            "channel": 300,
+            "universe": 1,
+            "fixtureDefintion": "WashLight 13CH",
+            "channelNames": [
+                "Pan",
+                "Fine Pan",
+                "Tilt",
+                "Fine Tilt",
+                "Zoom",
+                "Dimmer",
+                "Strobe",
+                "Red",
+                "Green",
+                "Blue",
+                "None",
+                "None",
+                "Movement Speed"
+            ],
+            "position": {
+                "x": -6.539328575134277,
+                "y": 3.4000000953674318,
+                "z": 15.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 90.0,
+                "z": 0.0
+            },
+            "invertPan": true,
+            "invertTilt": true,
+            "panRange": 180.0,
+            "tiltRange": 180.0
+        },
+        {
+            "id": 0,
+            "name": "MultiLightBar Stage L 2",
+            "channel": 16,
+            "universe": 2,
+            "fixtureDefintion": "MultiLightBar 15CH",
+            "channelNames": [
+                "Red",
+                "Green",
+                "Blue",
+                "Bulb 1 Intensity",
+                "Bulb 2 Intensity",
+                "Bulb 3 Intensity",
+                "Bulb 4 Intensity",
+                "Bulb 5 Intensity",
+                "Bulb 6 Intensity",
+                "Bulb 7 Intensity",
+                "Bulb 8 Intensity",
+                "Bulb 9 Intensity",
+                "Bulb 10 Intensity",
+                "Bulb 11 Intensity",
+                "Bulb 12 Intensity"
+            ],
+            "position": {
+                "x": -1.3984730243682862,
+                "y": 2.256481409072876,
+                "z": 19.829044342041017
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 180.0,
+                "z": 90.0
+            },
+            "invertPan": false,
+            "invertTilt": true,
+            "panRange": 180.0,
+            "tiltRange": 180.0
+        },
+        {
+            "id": 0,
+            "name": "Wall Wash E06 DMX",
+            "channel": 391,
+            "universe": 1,
+            "fixtureDefintion": "WashLight 13CH",
+            "channelNames": [
+                "Pan",
+                "Fine Pan",
+                "Tilt",
+                "Fine Tilt",
+                "Zoom",
+                "Dimmer",
+                "Strobe",
+                "Red",
+                "Green",
+                "Blue",
+                "None",
+                "None",
+                "Movement Speed"
+            ],
+            "position": {
+                "x": 6.539328575134277,
+                "y": 3.4000000953674318,
+                "z": 16.5
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 270.0,
+                "z": 0.0
+            },
+            "invertPan": false,
+            "invertTilt": true,
+            "panRange": 180.0,
+            "tiltRange": 180.0
+        },
+        {
+            "id": 0,
+            "name": "Mover Spot 12 DMX",
+            "channel": 144,
+            "universe": 1,
+            "fixtureDefintion": "SpotLight 13CH",
+            "channelNames": [
+                "Pan",
+                "Fine Pan",
+                "Tilt",
+                "Fine Tilt",
+                "Zoom",
+                "Dimmer",
+                "Strobe",
+                "Red",
+                "Green",
+                "Blue",
+                "GOBO Spin",
+                "GOBO Select",
+                "Movement Speed"
+            ],
+            "position": {
+                "x": 3.8999998569488527,
+                "y": 7.385128498077393,
+                "z": 9.0
+            },
+            "rotation": {
+                "x": 90.0,
+                "y": 0.00037028087535873055,
+                "z": 0.0
+            },
+            "invertPan": false,
+            "invertTilt": true,
+            "panRange": 180.0,
+            "tiltRange": 180.0
+        },
+        {
+            "id": 0,
+            "name": "Blinder R DMX",
+            "channel": 417,
+            "universe": 1,
+            "fixtureDefintion": "Blinder 13CH",
+            "channelNames": [
+                "None",
+                "None",
+                "None",
+                "None",
+                "None",
+                "Dimmer",
+                "Strobe",
+                "Red",
+                "Green",
+                "Blue",
+                "None",
+                "None",
+                "None"
+            ],
+            "position": {
+                "x": 2.5999999046325685,
+                "y": 7.109445095062256,
+                "z": 16.799999237060548
+            },
+            "rotation": {
+                "x": 59.9999885559082,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "invertPan": false,
+            "invertTilt": false,
+            "panRange": 180.0,
+            "tiltRange": 180.0
+        },
+        {
+            "id": 0,
+            "name": "Wall Wash W01 DMX",
+            "channel": 261,
+            "universe": 1,
+            "fixtureDefintion": "WashLight 13CH",
+            "channelNames": [
+                "Pan",
+                "Fine Pan",
+                "Tilt",
+                "Fine Tilt",
+                "Zoom",
+                "Dimmer",
+                "Strobe",
+                "Red",
+                "Green",
+                "Blue",
+                "None",
+                "None",
+                "Movement Speed"
+            ],
+            "position": {
+                "x": -6.539328575134277,
+                "y": 3.4000000953674318,
+                "z": 1.5
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 90.0,
+                "z": 0.0
+            },
+            "invertPan": true,
+            "invertTilt": true,
+            "panRange": 180.0,
+            "tiltRange": 180.0
+        },
+        {
+            "id": 0,
+            "name": "Mover Spot 13 DMX",
+            "channel": 157,
+            "universe": 1,
+            "fixtureDefintion": "SpotLight 13CH",
+            "channelNames": [
+                "Pan",
+                "Fine Pan",
+                "Tilt",
+                "Fine Tilt",
+                "Zoom",
+                "Dimmer",
+                "Strobe",
+                "Red",
+                "Green",
+                "Blue",
+                "GOBO Spin",
+                "GOBO Select",
+                "Movement Speed"
+            ],
+            "position": {
+                "x": -3.9000003337860109,
+                "y": 7.385128498077393,
+                "z": 11.600000381469727
+            },
+            "rotation": {
+                "x": 90.0,
+                "y": 0.00037028087535873055,
+                "z": 0.0
+            },
+            "invertPan": false,
+            "invertTilt": true,
+            "panRange": 180.0,
+            "tiltRange": 180.0
+        },
+        {
+            "id": 0,
+            "name": "MultiLightBar Stage L 4",
+            "channel": 46,
+            "universe": 2,
+            "fixtureDefintion": "MultiLightBar 15CH",
+            "channelNames": [
+                "Red",
+                "Green",
+                "Blue",
+                "Bulb 1 Intensity",
+                "Bulb 2 Intensity",
+                "Bulb 3 Intensity",
+                "Bulb 4 Intensity",
+                "Bulb 5 Intensity",
+                "Bulb 6 Intensity",
+                "Bulb 7 Intensity",
+                "Bulb 8 Intensity",
+                "Bulb 9 Intensity",
+                "Bulb 10 Intensity",
+                "Bulb 11 Intensity",
+                "Bulb 12 Intensity"
+            ],
+            "position": {
+                "x": -1.398797869682312,
+                "y": 4.532762050628662,
+                "z": 19.84095001220703
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 180.0,
+                "z": 90.0
+            },
+            "invertPan": false,
+            "invertTilt": true,
+            "panRange": 180.0,
+            "tiltRange": 180.0
+        },
+        {
+            "id": 0,
+            "name": "Laser 01 DMX",
+            "channel": 331,
+            "universe": 2,
+            "fixtureDefintion": "Laser 13CH",
+            "channelNames": [
+                "Pan",
+                "Tilt",
+                "Length",
+                "Width",
+                "Flatness",
+                "Beam Count",
+                "Spin Speed",
+                "Red",
+                "Green",
+                "Blue",
+                "Dimmer",
+                "Beam Thickness",
+                "Movement Speed"
+            ],
+            "position": {
+                "x": -5.0,
+                "y": 3.0,
+                "z": 19.614999771118165
+            },
+            "rotation": {
+                "x": 22.999990463256837,
+                "y": 125.0,
+                "z": 150.0
+            },
+            "invertPan": false,
+            "invertTilt": false,
+            "panRange": 180.0,
+            "tiltRange": 180.0
+        },
+        {
+            "id": 0,
+            "name": "Mover Spot 01 DMX",
+            "channel": 1,
+            "universe": 1,
+            "fixtureDefintion": "SpotLight 13CH",
+            "channelNames": [
+                "Pan",
+                "Fine Pan",
+                "Tilt",
+                "Fine Tilt",
+                "Zoom",
+                "Dimmer",
+                "Strobe",
+                "Red",
+                "Green",
+                "Blue",
+                "GOBO Spin",
+                "GOBO Select",
+                "Movement Speed"
+            ],
+            "position": {
+                "x": -3.9000003337860109,
+                "y": 7.385128498077393,
+                "z": 3.799999952316284
+            },
+            "rotation": {
+                "x": 90.0,
+                "y": 0.00037028087535873055,
+                "z": 0.0
+            },
+            "invertPan": false,
+            "invertTilt": true,
+            "panRange": 180.0,
+            "tiltRange": 180.0
+        },
+        {
+            "id": 0,
+            "name": "MultiLightBar Stage R 1",
+            "channel": 166,
+            "universe": 2,
+            "fixtureDefintion": "MultiLightBar 15CH",
+            "channelNames": [
+                "Red",
+                "Green",
+                "Blue",
+                "Bulb 1 Intensity",
+                "Bulb 2 Intensity",
+                "Bulb 3 Intensity",
+                "Bulb 4 Intensity",
+                "Bulb 5 Intensity",
+                "Bulb 6 Intensity",
+                "Bulb 7 Intensity",
+                "Bulb 8 Intensity",
+                "Bulb 9 Intensity",
+                "Bulb 10 Intensity",
+                "Bulb 11 Intensity",
+                "Bulb 12 Intensity"
+            ],
+            "position": {
+                "x": 1.401526927947998,
+                "y": 1.0814815759658814,
+                "z": 19.829044342041017
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 180.0,
+                "z": 90.0
+            },
+            "invertPan": false,
+            "invertTilt": true,
+            "panRange": 180.0,
+            "tiltRange": 180.0
+        },
+        {
+            "id": 0,
+            "name": "MultiLightBar Stage R 3",
+            "channel": 196,
+            "universe": 2,
+            "fixtureDefintion": "MultiLightBar 15CH",
+            "channelNames": [
+                "Red",
+                "Green",
+                "Blue",
+                "Bulb 1 Intensity",
+                "Bulb 2 Intensity",
+                "Bulb 3 Intensity",
+                "Bulb 4 Intensity",
+                "Bulb 5 Intensity",
+                "Bulb 6 Intensity",
+                "Bulb 7 Intensity",
+                "Bulb 8 Intensity",
+                "Bulb 9 Intensity",
+                "Bulb 10 Intensity",
+                "Bulb 11 Intensity",
+                "Bulb 12 Intensity"
+            ],
+            "position": {
+                "x": 1.4012020826339722,
+                "y": 3.607762336730957,
+                "z": 19.84095001220703
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 180.0,
+                "z": 90.0
+            },
+            "invertPan": false,
+            "invertTilt": true,
+            "panRange": 180.0,
+            "tiltRange": 180.0
+        },
+        {
+            "id": 0,
+            "name": "MultiLightBar Stage R Outer 4",
+            "channel": 271,
+            "universe": 2,
+            "fixtureDefintion": "MultiLightBar 15CH",
+            "channelNames": [
+                "Red",
+                "Green",
+                "Blue",
+                "Bulb 1 Intensity",
+                "Bulb 2 Intensity",
+                "Bulb 3 Intensity",
+                "Bulb 4 Intensity",
+                "Bulb 5 Intensity",
+                "Bulb 6 Intensity",
+                "Bulb 7 Intensity",
+                "Bulb 8 Intensity",
+                "Bulb 9 Intensity",
+                "Bulb 10 Intensity",
+                "Bulb 11 Intensity",
+                "Bulb 12 Intensity"
+            ],
+            "position": {
+                "x": 3.4012022018432619,
+                "y": 4.532762050628662,
+                "z": 19.84095001220703
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 180.0,
+                "z": 90.0
+            },
+            "invertPan": false,
+            "invertTilt": true,
+            "panRange": 180.0,
+            "tiltRange": 180.0
+        },
+        {
+            "id": 0,
+            "name": "MultiLightBar Stage L Outer 4",
+            "channel": 106,
+            "universe": 2,
+            "fixtureDefintion": "MultiLightBar 15CH",
+            "channelNames": [
+                "Red",
+                "Green",
+                "Blue",
+                "Bulb 1 Intensity",
+                "Bulb 2 Intensity",
+                "Bulb 3 Intensity",
+                "Bulb 4 Intensity",
+                "Bulb 5 Intensity",
+                "Bulb 6 Intensity",
+                "Bulb 7 Intensity",
+                "Bulb 8 Intensity",
+                "Bulb 9 Intensity",
+                "Bulb 10 Intensity",
+                "Bulb 11 Intensity",
+                "Bulb 12 Intensity"
+            ],
+            "position": {
+                "x": -3.3987979888916017,
+                "y": 4.532762050628662,
+                "z": 19.84095001220703
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 180.0,
+                "z": 90.0
+            },
+            "invertPan": false,
+            "invertTilt": true,
+            "panRange": 180.0,
+            "tiltRange": 180.0
+        },
+        {
+            "id": 0,
+            "name": "Mover Spot 08 DMX",
+            "channel": 92,
+            "universe": 1,
+            "fixtureDefintion": "SpotLight 13CH",
+            "channelNames": [
+                "Pan",
+                "Fine Pan",
+                "Tilt",
+                "Fine Tilt",
+                "Zoom",
+                "Dimmer",
+                "Strobe",
+                "Red",
+                "Green",
+                "Blue",
+                "GOBO Spin",
+                "GOBO Select",
+                "Movement Speed"
+            ],
+            "position": {
+                "x": 3.8999998569488527,
+                "y": 7.385128498077393,
+                "z": 6.400000095367432
+            },
+            "rotation": {
+                "x": 90.0,
+                "y": 0.00037028087535873055,
+                "z": 0.0
+            },
+            "invertPan": false,
+            "invertTilt": true,
+            "panRange": 180.0,
+            "tiltRange": 180.0
+        }
+    ]
+}

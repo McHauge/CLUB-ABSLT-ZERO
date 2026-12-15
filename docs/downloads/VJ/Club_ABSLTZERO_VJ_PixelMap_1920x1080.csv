@@ -1,0 +1,46 @@
+Region,Surface,X,Y,Width,Height,Real size
+A Stage wall,N0,440,220,154,385,1.4 x 3.5 m
+A Stage wall,N1,594,110,198,495,1.8 x 4.5 m
+A Stage wall,N2 centre,792,0,286,605,2.6 x 5.5 m
+A Stage wall,N3,1078,110,198,495,1.8 x 4.5 m
+A Stage wall,N4,1276,220,154,385,1.4 x 3.5 m
+E Booth fascia,DJ BOOTH FRONT,496,617,877,255,3.2 x 0.93 m (274 px/m)
+B Left wall,W 2.6,0,0,104,297,1.4 x 4.0 m
+B Left wall,W 13.65,108,0,104,297,1.4 x 4.0 m
+B Left wall,W 16.3,216,0,104,297,1.4 x 4.0 m
+C Right wall,E 17.9,324,0,104,297,1.4 x 4.0 m
+C Right wall,E 15,0,309,104,297,1.4 x 4.0 m
+C Right wall,E 12,108,309,104,297,1.4 x 4.0 m
+C Right wall,E 9,216,309,104,297,1.4 x 4.0 m
+C Right wall,E 3,324,309,104,297,1.4 x 4.0 m
+D Kinetic ceiling,row 6 col 1,1442,0,95,95,1.7 x 1.7 m
+D Kinetic ceiling,row 6 col 2,1537,0,95,95,1.7 x 1.7 m
+D Kinetic ceiling,row 6 col 3,1632,0,95,95,1.7 x 1.7 m
+D Kinetic ceiling,row 6 col 4,1727,0,95,95,1.7 x 1.7 m
+D Kinetic ceiling,row 6 col 5,1822,0,95,95,1.7 x 1.7 m
+D Kinetic ceiling,row 5 col 1,1442,95,95,95,1.7 x 1.7 m
+D Kinetic ceiling,row 5 col 2,1537,95,95,95,1.7 x 1.7 m
+D Kinetic ceiling,row 5 col 3,1632,95,95,95,1.7 x 1.7 m
+D Kinetic ceiling,row 5 col 4,1727,95,95,95,1.7 x 1.7 m
+D Kinetic ceiling,row 5 col 5,1822,95,95,95,1.7 x 1.7 m
+D Kinetic ceiling,row 4 col 1,1442,190,95,95,1.7 x 1.7 m
+D Kinetic ceiling,row 4 col 2,1537,190,95,95,1.7 x 1.7 m
+D Kinetic ceiling,row 4 col 3,1632,190,95,95,1.7 x 1.7 m
+D Kinetic ceiling,row 4 col 4,1727,190,95,95,1.7 x 1.7 m
+D Kinetic ceiling,row 4 col 5,1822,190,95,95,1.7 x 1.7 m
+D Kinetic ceiling,row 3 col 1,1442,285,95,95,1.7 x 1.7 m
+D Kinetic ceiling,row 3 col 2,1537,285,95,95,1.7 x 1.7 m
+D Kinetic ceiling,row 3 col 3,1632,285,95,95,1.7 x 1.7 m
+D Kinetic ceiling,row 3 col 4,1727,285,95,95,1.7 x 1.7 m
+D Kinetic ceiling,row 3 col 5,1822,285,95,95,1.7 x 1.7 m
+D Kinetic ceiling,row 2 col 1,1442,380,95,95,1.7 x 1.7 m
+D Kinetic ceiling,row 2 col 2,1537,380,95,95,1.7 x 1.7 m
+D Kinetic ceiling,row 2 col 3,1632,380,95,95,1.7 x 1.7 m
+D Kinetic ceiling,row 2 col 4,1727,380,95,95,1.7 x 1.7 m
+D Kinetic ceiling,row 2 col 5,1822,380,95,95,1.7 x 1.7 m
+D Kinetic ceiling,row 1 col 1,1442,475,95,95,1.7 x 1.7 m
+D Kinetic ceiling,row 1 col 2,1537,475,95,95,1.7 x 1.7 m
+D Kinetic ceiling,row 1 col 3,1632,475,95,95,1.7 x 1.7 m
+D Kinetic ceiling,row 1 col 4,1727,475,95,95,1.7 x 1.7 m
+D Kinetic ceiling,row 1 col 5,1822,475,95,95,1.7 x 1.7 m
+F Yard screen,Yard screen,1442,582,478,269,3.2 x 1.8 m (16:9)

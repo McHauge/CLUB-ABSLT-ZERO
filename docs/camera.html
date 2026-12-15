@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Camera and streaming guide | ABSLT ZERO</title>
+<meta name="description" content="The built-in camera system at ABSLT ZERO and how to send it to OBS over Spout.">
+<meta property="og:title" content="Camera and streaming guide | ABSLT ZERO">
+<meta property="og:description" content="The built-in camera system at ABSLT ZERO and how to send it to OBS over Spout.">
+<meta property="og:image" content="https://mchauge.github.io/CLUB-ABSL-ZERO/img/social.jpg">
+<meta name="theme-color" content="#0b1118">
+<link rel="icon" href="img/mark.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="img/mark.png" alt="" width="30" height="30">ABSLT ZERO</a>
+    <nav aria-label="Guides">
+      <a href="vj.html">VJ</a>
+      <a href="ld.html">LD</a>
+      <a href="camera.html" aria-current=page>Camera &amp; streaming</a>
+      <a href="controls.html">World controls</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap page-head"><h1>Camera &amp; streaming</h1><p>The club has its own camera operator. It cuts between moving shots all night, and you can take that picture full-screen into OBS.</p></div>
+<section><div class="wrap">
+<h2>The shots</h2>
+<p>With <b>Auto-cut</b> on, the camera moves to a new shot about every 8 seconds. Everyone sees the same shot at the same time. Staff can cut by hand with <b>Next shot</b>, which holds that shot until Auto-cut is turned back on.</p>
+<div class="shots">
+<figure style="margin:0"><a href="img/shot-wide.webp"><img src="img/shot-wide.webp" width="960" height="540" alt="Camera shot: Wide from the back" loading="lazy"></a><figcaption>Wide from the back</figcaption></figure>
+<figure style="margin:0"><a href="img/shot-dj.webp"><img src="img/shot-dj.webp" width="960" height="540" alt="Camera shot: DJ close-up" loading="lazy"></a><figcaption>DJ close-up</figcaption></figure>
+<figure style="margin:0"><a href="img/shot-shoulder.webp"><img src="img/shot-shoulder.webp" width="960" height="540" alt="Camera shot: Over the DJ's shoulder" loading="lazy"></a><figcaption>Over the DJ's shoulder</figcaption></figure>
+<figure style="margin:0"><a href="img/shot-crane.webp"><img src="img/shot-crane.webp" width="960" height="540" alt="Camera shot: Crane over the floor" loading="lazy"></a><figcaption>Crane over the floor</figcaption></figure>
+<figure style="margin:0"><a href="img/shot-side.webp"><img src="img/shot-side.webp" width="960" height="540" alt="Camera shot: Side from the bar" loading="lazy"></a><figcaption>Side from the bar</figcaption></figure>
+<figure style="margin:0"><a href="img/shot-crowd.webp"><img src="img/shot-crowd.webp" width="960" height="540" alt="Camera shot: Crowd from the booth" loading="lazy"></a><figcaption>Crowd from the booth</figcaption></figure>
+<figure style="margin:0"><a href="img/shot-bar.webp"><img src="img/shot-bar.webp" width="960" height="540" alt="Camera shot: Behind the bar" loading="lazy"></a><figcaption>Behind the bar</figcaption></figure>
+<figure style="margin:0"><a href="img/shot-yard.webp"><img src="img/shot-yard.webp" width="960" height="540" alt="Camera shot: Chill yard" loading="lazy"></a><figcaption>Chill yard</figcaption></figure>
+</div>
+<p>There is also a fly-through from the alley into the club, and one shot for each go-go platform. The platform shots only play while somebody is dancing there.</p>
+</div></section>
+<section><div class="wrap">
+<div class="split"><div><h2>The camera box</h2>
+<p>The camera box is backstage. Any VRChat camera placed inside it sees the club's camera picture, full frame. It does not matter which way your camera points.</p>
+<p>The feed is clean: no menus, no tablet and no panels.</p>
+<p>The club camera only runs when it is needed, to save performance. It stops for you when you leave the box. The <b>KEEP FEED ON</b> switch by the door keeps it running.</p></div>
+<figure><a href="img/camera-box.webp"><img src="img/camera-box.webp" width="1600" height="900" alt="Doorway outlined in light with a CAMERA BOX sign above it" loading="lazy"></a><figcaption>The box, next to the mirror backstage.</figcaption></figure>
+</div>
+<div class="split" style="margin-top:2.5rem"><figure><a href="img/inside-box.webp"><img src="img/inside-box.webp" width="1600" height="900" alt="The wide camera shot filling the whole view" loading="lazy"></a><figcaption>What a camera inside the box sees.</figcaption></figure>
+<figure style="margin-top:0"><a href="img/keep-feed-on.webp"><img src="img/keep-feed-on.webp" width="920" height="390" alt="Wall switch reading KEEP FEED ON, with the lamp lit" loading="lazy"></a><figcaption>The switch to the right of the door. It only affects you.</figcaption></figure>
+</div>
+</div></section>
+<section id=spout><div class="wrap">
+<h2>Send it to OBS with Spout</h2>
+<p><b>We recommend Spout for this.</b> VRChat sends the camera picture directly to OBS, at the resolution you choose. Without it you would have to capture the game window, at the window's size and with anything that appears on top of it.</p>
+<p>You need VRChat on a Windows PC, and OBS with the <a href="https://github.com/Off-World-Live/obs-spout2-plugin">Spout2 plugin</a>.</p>
+<ol class="steps">
+<li><div><strong>Set the club camera to Ultra.</strong><p>On a settings panel (lobby, bar or backstage), open <b>General</b> and set <b>Camera quality</b> to <b>Ultra</b>. That is 1080p. Check that <b>Stream camera</b> is on.</p></div></li>
+<li><div><strong>Open your VRChat camera and set its mode to Stream.</strong></div></li>
+<li><div><strong>Turn on Spout Stream.</strong><p>The switch appears in the camera menu once the mode is Stream. Set the stream resolution to 1080p.</p></div></li>
+<li><div><strong>Leave the camera inside the camera box.</strong><p>Make sure it stays where you put it and does not follow you.</p></div></li>
+<li><div><strong>Switch on KEEP FEED ON as you walk out.</strong><p>Without it, the picture stops when you leave the box.</p></div></li>
+<li><div><strong>Add a Spout2 Capture source in OBS.</strong><p>Choose VRChat as the sender and fit it to your canvas.</p></div></li>
+<li><div><strong>Add the sound.</strong><p>Spout carries the picture only. Capture VRChat's audio in OBS as its own source.</p></div></li>
+</ol>
+</div></section>
+<section><div class="wrap">
+<h2>If something looks wrong</h2>
+<div class="scroll"><table>
+<tr><th>The feed stopped</th><td>Switch on KEEP FEED ON, or step back into the box. Check that Stream camera is on in your settings panel.</td></tr>
+<tr><th>The picture is soft</th><td>Set Camera quality to Ultra. The box only gives you High (720p) by itself.</td></tr>
+<tr><th>OBS finds VRChat but stays black</th><td>OBS and VRChat must run on the same graphics card. Set both in Windows under System, Display, Graphics.</td></tr>
+<tr><th>No Spout2 Capture in OBS</th><td>The plugin needs 64-bit Windows 10 or 11, a matching OBS version, and OBS on its default Direct3D 11 renderer.</td></tr>
+<tr><th>You see the room, not the feed</th><td>Your camera is outside the box. Move it further in.</td></tr>
+<tr><th>There is no haze in the feed</th><td>That is normal. The club camera leaves the haze out.</td></tr>
+</table></div>
+</div></section>
+<section><div class="wrap">
+<div class="split"><div><h2>The same camera on the LED walls</h2>
+<p>Staff can also send this picture to the LED screens in the room (IMAG), from the tablet's <b>Camera</b> tab. Your stream keeps showing the graphics on those walls, so you never get a picture inside a picture.</p>
+<p>At the front of house and backstage desks, click the right-hand monitor to watch the camera there. The left one shows the incoming video.</p></div>
+<figure><a href="img/foh-monitors.webp"><img src="img/foh-monitors.webp" width="1600" height="900" alt="Two monitors at the front of house desk: incoming video on the left, club camera on the right" loading="lazy"></a><figcaption>Incoming video on the left, club camera on the right.</figcaption></figure>
+</div>
+</div></section>
+
+</main>
+<footer>
+  <div class="wrap">
+    ABSLT ZERO is a drum &amp; bass and house club in VRChat (PC only).
+    <a href="https://vrc.group/ABSZRO.7803">VRChat group</a>, <a href="https://github.com/McHauge/CLUB-ABSL-ZERO">files on GitHub</a>.
+  </div>
+</footer>
+
+</body>
+</html>

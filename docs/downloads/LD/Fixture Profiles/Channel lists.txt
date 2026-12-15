@@ -1,0 +1,79 @@
+ABSLT ZERO: channel lists of the fixture types used in the world (from VRSL's export).
+The .gdtf files in this folder are the same profiles for desks that import GDTF.
+
+MultiLightBar 15CH (15 channels)
+   1  Red
+   2  Green
+   3  Blue
+   4  Bulb 1 Intensity
+   5  Bulb 2 Intensity
+   6  Bulb 3 Intensity
+   7  Bulb 4 Intensity
+   8  Bulb 5 Intensity
+   9  Bulb 6 Intensity
+  10  Bulb 7 Intensity
+  11  Bulb 8 Intensity
+  12  Bulb 9 Intensity
+  13  Bulb 10 Intensity
+  14  Bulb 11 Intensity
+  15  Bulb 12 Intensity
+
+WashLight 13CH (13 channels)
+   1  Pan
+   2  Fine Pan
+   3  Tilt
+   4  Fine Tilt
+   5  Zoom
+   6  Dimmer
+   7  Strobe
+   8  Red
+   9  Green
+  10  Blue
+  11  None
+  12  None
+  13  Movement Speed
+
+SpotLight 13CH (13 channels)
+   1  Pan
+   2  Fine Pan
+   3  Tilt
+   4  Fine Tilt
+   5  Zoom
+   6  Dimmer
+   7  Strobe
+   8  Red
+   9  Green
+  10  Blue
+  11  GOBO Spin
+  12  GOBO Select
+  13  Movement Speed
+
+Laser 13CH (13 channels)
+   1  Pan
+   2  Tilt
+   3  Length
+   4  Width
+   5  Flatness
+   6  Beam Count
+   7  Spin Speed
+   8  Red
+   9  Green
+  10  Blue
+  11  Dimmer
+  12  Beam Thickness
+  13  Movement Speed
+
+Blinder 13CH (13 channels)
+   1  None
+   2  None
+   3  None
+   4  None
+   5  None
+   6  Dimmer
+   7  Strobe
+   8  Red
+   9  Green
+  10  Blue
+  11  None
+  12  None
+  13  None

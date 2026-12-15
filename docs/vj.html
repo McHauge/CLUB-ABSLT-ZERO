@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VJ guide | ABSLT ZERO</title>
+<meta name="description" content="Pixel map, Resolume preset and LED layouts for VJs at ABSLT ZERO.">
+<meta property="og:title" content="VJ guide | ABSLT ZERO">
+<meta property="og:description" content="Pixel map, Resolume preset and LED layouts for VJs at ABSLT ZERO.">
+<meta property="og:image" content="https://mchauge.github.io/CLUB-ABSL-ZERO/img/social.jpg">
+<meta name="theme-color" content="#0b1118">
+<link rel="icon" href="img/mark.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="img/mark.png" alt="" width="30" height="30">ABSLT ZERO</a>
+    <nav aria-label="Guides">
+      <a href="vj.html" aria-current=page>VJ</a>
+      <a href="ld.html">LD</a>
+      <a href="camera.html">Camera &amp; streaming</a>
+      <a href="controls.html">World controls</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap page-head"><h1>VJ guide</h1><p>One 1920 × 1080 feed drives every LED surface in the club. You can send a normal picture, or map all 45 surfaces yourself.</p></div>
+<section><div class="wrap">
+<h2>Pick a layout</h2>
+<p>Staff switch the layout on the tablet, on the <b>Stream</b> tab. Agree on one before your set.</p>
+<div class="trio">
+<div><figure><a href="img/layout-big.webp"><img src="img/layout-big.webp" width="1600" height="900" alt="Main room with one large logo stretched across the stage, walls and ceiling" loading="lazy"></a></figure>
+<h3>Big picture</h3><p>One picture spread over the room. The stage wall shows the full 16:9 frame. No mapping needed.</p></div>
+<div><figure><a href="img/layout-mirror.webp"><img src="img/layout-mirror.webp" width="1600" height="900" alt="Main room with the same logo repeated on every ceiling panel and wall" loading="lazy"></a></figure>
+<h3>Mirror</h3><p>The picture repeats across the surfaces. Good for loops and logos. No mapping needed.</p></div>
+<div><figure><a href="img/layout-pixelmap.webp"><img src="img/layout-pixelmap.webp" width="1600" height="900" alt="Main room with every LED surface showing its label from the pixel map template" loading="lazy"></a></figure>
+<h3>VJ pixel map</h3><p>Every surface gets its own piece of the frame. Use the map below.</p></div>
+</div>
+</div></section>
+<section id=map><div class="wrap">
+<h2>The pixel map</h2>
+<p>Point at a surface to see its exact rectangle. Positions count from the top left of a 1920 × 1080 frame.</p>
+<div class="map" id="pixelmap" data-csv="downloads/VJ/Club_ABSLTZERO_VJ_PixelMap_1920x1080.csv">
+<div class="readout" aria-live="polite">Point at or tap a surface.</div>
+<svg viewBox="0 0 1920 1080" role="group" aria-label="Pixel map of all LED surfaces">
+<defs><pattern id="hatch" width="28" height="28" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="28" height="28" fill="#150c0d"/><rect width="9" height="28" fill="#3a1c1e"/></pattern></defs>
+<rect x="0" y="872" width="1920" height="208" fill="url(#hatch)"/>
+<text x="960" y="988" text-anchor="middle" font-size="34" style="fill:#ff9d9d">DMX strip: keep this clear</text>
+</svg>
+</div>
+<div class="actions">
+<a class="btn main" href="downloads/VJ/Club_ABSLTZERO_VJ_PixelMap_1920x1080.png" download>Template PNG</a>
+<a class="btn" href="downloads/VJ/Club_ABSLTZERO_VJ_Resolume_AdvancedOutput.xml" download>Resolume preset</a>
+<a class="btn" href="downloads/VJ/Club_ABSLTZERO_VJ_PixelMap_1920x1080.csv" download>Slice list CSV</a>
+</div>
+<div class="scroll"><table>
+<thead><tr><th>Region</th><th>Where in the frame</th><th>What it covers</th></tr></thead>
+<tr><td>A Stage wall</td><td class="n">X 440–1430, Y 0–605</td><td>5 panels, butted together. One image flows across all of them.</td></tr>
+<tr><td>B/C Side walls</td><td class="n">X 0–428, Y 0–606</td><td>8 tall panels. Left wall first, entrance to stage, then right wall from the stage back out.</td></tr>
+<tr><td>D Kinetic ceiling</td><td class="n">X 1442–1917, Y 0–570</td><td>30 square tiles. Top row is the booth end. Left column is your left when you face the booth.</td></tr>
+<tr><td>E Booth front</td><td class="n">X 496–1373, Y 617–872</td><td>The LED front of the DJ booth.</td></tr>
+<tr><td>F Yard screen</td><td class="n">X 1442–1920, Y 582–851</td><td>The outdoor screen. Its own 16:9 picture.</td></tr>
+</table></div>
+<details><summary>All 45 slices with pixel positions</summary>
+<div class="scroll tall"><table id="slices"><thead><tr><th>Region</th><th>Surface</th><th class="n">X</th><th class="n">Y</th><th class="n">W</th><th class="n">H</th><th>Real size</th></tr></thead><tbody></tbody></table></div></details>
+</div></section>
+<section><div class="wrap">
+<div class="split"><div><h2>Set it up in Resolume</h2>
+<ol class="steps">
+<li><div><strong>Copy the preset.</strong><p>Put the XML in <code>Documents/Resolume Avenue/Presets/Advanced Output/</code> (or <code>Resolume Arena</code>).</p></div></li>
+<li><div><strong>Load it in Advanced Output.</strong><p>You get one 1920 × 1080 screen with all 45 surfaces as named slices. It was made from an Avenue 7.18 preset.</p></div></li>
+<li><div><strong>Choose your output.</strong><p>Pick the output that your streaming software captures.</p></div></li>
+<li><div><strong>Map your content.</strong><p>Each slice starts as a straight pass-through. Move the slice inputs to choose what each surface shows.</p></div></li>
+<li><div><strong>Hand over the stream.</strong><p>Give the stream link to staff. It goes into the video player on the backstage desk.</p></div></li>
+</ol>
+<p>Using something else? Load the template PNG as a guide layer and build on top of it.</p></div>
+<div><figure><a href="img/pixelmap-side.webp"><img src="img/pixelmap-side.webp" width="1600" height="900" alt="The pixel map template on the ceiling, side walls, stage and booth, seen from the side" loading="lazy"></a><figcaption>The template in the room. Every slice has the shape of its real panel, so nothing is stretched.</figcaption></figure>
+<figure><a href="img/back-desk.webp"><img src="img/back-desk.webp" width="1600" height="900" alt="Backstage desk with two monitors, the tablet and the video player controls" loading="lazy"></a><figcaption>The backstage desk, with the video player on its front.</figcaption></figure>
+</div></div>
+</div></section>
+<section><div class="wrap">
+<div class="split"><div><h2>Good to know</h2>
+<ul>
+<li><b>Keep the bottom 208 pixels clear.</b> Y 872 to 1080 carries the DMX signal for the lights.</li>
+<li><b>The ceiling moves.</b> Panels rise, drop and tilt, so treat it as 30 tiles and not one flat screen.</li>
+<li><b>The stage wall steps up to the centre.</b> The panels are 3.5, 4.5, 5.5, 4.5 and 3.5 m tall.</li>
+<li><b>Nothing needs flipping.</b> Content shows upright and unmirrored to the audience.</li>
+<li><b>Other 16:9 sizes work.</b> Scale the numbers to match.</li>
+<li><b>With an LD on DMX,</b> Big picture and Mirror only show the part of the frame above the strip: 1550 × 872 pixels, starting at X 185, Y 0. The pixel map is not affected.</li>
+</ul></div>
+<div><figure><a href="img/yard-screen.webp"><img src="img/yard-screen.webp" width="1600" height="900" alt="Outdoor yard at night with the LED screen showing the Yard screen label" loading="lazy"></a><figcaption>The yard screen has its own slice, so it can carry a different picture.</figcaption></figure>
+</div></div>
+</div></section>
+<section><div class="wrap">
+<h2>When the camera takes over a screen</h2>
+<p>Staff can put the club's live camera on the LED walls (IMAG). Those surfaces ignore your feed until it is switched off.</p>
+<div class="split"><figure><a href="img/imag-chosen.webp"><img src="img/imag-chosen.webp" width="1600" height="900" alt="Stage wall with the camera picture on the second and fourth panels" loading="lazy"></a><figcaption><b>Chosen:</b> the camera is on stage panels N1 and N3. Your graphics stay on the rest.</figcaption></figure>
+<figure style="margin-top:0"><a href="img/imag-everywhere.webp"><img src="img/imag-everywhere.webp" width="1600" height="900" alt="Main room with the camera picture on every LED surface" loading="lazy"></a><figcaption><b>Everywhere:</b> the camera is on every surface.</figcaption></figure>
+</div>
+<p>The yard screen shows the camera in both modes.</p>
+</div></section>
+
+</main>
+<footer>
+  <div class="wrap">
+    ABSLT ZERO is a drum &amp; bass and house club in VRChat (PC only).
+    <a href="https://vrc.group/ABSZRO.7803">VRChat group</a>, <a href="https://github.com/McHauge/CLUB-ABSL-ZERO">files on GitHub</a>.
+  </div>
+</footer>
+<script src="site.js"></script>
+</body>
+</html>

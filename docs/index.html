@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ABSLT ZERO: VJ, LD and streaming guides</title>
+<meta name="description" content="How to drive the LED walls, the lights and the cameras at ABSLT ZERO in VRChat. Pixel map, DMX patch and streaming setup.">
+<meta property="og:title" content="ABSLT ZERO: VJ, LD and streaming guides">
+<meta property="og:description" content="How to drive the LED walls, the lights and the cameras at ABSLT ZERO in VRChat. Pixel map, DMX patch and streaming setup.">
+<meta property="og:image" content="https://mchauge.github.io/CLUB-ABSL-ZERO/img/social.jpg">
+<meta name="theme-color" content="#0b1118">
+<link rel="icon" href="img/mark.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="img/mark.png" alt="" width="30" height="30">ABSLT ZERO</a>
+    <nav aria-label="Guides">
+      <a href="vj.html">VJ</a>
+      <a href="ld.html">LD</a>
+      <a href="camera.html">Camera &amp; streaming</a>
+      <a href="controls.html">World controls</a>
+    </nav>
+  </div>
+</header>
+<div class="hero">
+  <img src="img/hero.webp" width="1920" height="1080" alt="The main room of ABSLT ZERO: LED panels across the ceiling, light beams and CO2 jets at the DJ booth">
+  <div class="wrap">
+    <img class="lockup" src="img/lockup.png" width="900" height="339" alt="ABSLT ZERO">
+    <h1>Run the show</h1>
+    <p>Guides and files for the VJs, light operators and streamers working at ABSLT ZERO, a VRChat club with a moving LED ceiling and a full DMX rig.</p>
+    <div class="actions">
+      <a class="btn main" href="downloads/Club_ABSLTZERO_VJ_LD_Pack.zip" download>Download the VJ + LD pack</a>
+      <a class="btn" href="#roles">Find your guide</a>
+    </div>
+  </div>
+</div>
+<main id="main">
+<section id=roles><div class="wrap">
+<h2>What are you here to do?</h2>
+<div class="slats">
+<a class="slat" href="vj.html"><img src="img/layout-pixelmap.webp" alt="" loading="lazy"><strong>VJ</strong><span>Send one 16:9 feed and fill 45 LED surfaces: stage, side walls, ceiling, booth and yard.</span></a>
+<a class="slat" href="ld.html"><img src="img/foh-desk.webp" alt="" loading="lazy"><strong>LD</strong><span>Run 61 fixtures over DMX with a VRSL Grid Node. Patch, profiles and stream layout included.</span></a>
+<a class="slat" href="camera.html"><img src="img/shot-side.webp" alt="" loading="lazy"><strong>Stream it</strong><span>Use the club's own multi-camera feed, sent straight into OBS over Spout.</span></a>
+<a class="slat" href="controls.html"><img src="img/tablet-ceiling-fx.webp" alt="" loading="lazy"><strong>Control it</strong><span>What every page of the staff tablet does, and the settings each guest has for themselves.</span></a>
+</div>
+</div></section>
+<section><div class="wrap">
+<h2>How the signal gets into the club</h2>
+<p>Video and DMX travel together. Both are part of one 1920 × 1080 picture that the world plays as a live stream.</p>
+<ol class="flow">
+<li><strong>Your software</strong>Resolume or similar for video, a lighting desk and Grid Node for DMX.</li>
+<li><strong>OBS</strong>Puts the video and the DMX strip in one 1920 × 1080 frame.</li>
+<li><strong>Live stream</strong>The stream link goes into the video player backstage.</li>
+<li><strong>The room</strong>The LED walls show the video. The lights read the strip.</li>
+</ol>
+<p>Expect a few seconds between your output and the room. It is a live stream, so cue ahead.</p>
+<p>No VJ or LD tonight? Any normal 16:9 video works, and the lights follow the music by themselves through AudioLink.</p>
+</div></section>
+<section><div class="wrap">
+<div class="split"><div><h2>What is in the room</h2>
+<table>
+<tr><th>LED stage wall</th><td>5 panels behind the DJ, up to 5.5 m tall</td></tr>
+<tr><th>Kinetic ceiling</th><td>30 LED panels that rise, drop and tilt</td></tr>
+<tr><th>Side walls</th><td>8 tall panels, 1.4 × 4 m</td></tr>
+<tr><th>DJ booth front</th><td>1 panel, the sharpest surface</td></tr>
+<tr><th>Yard screen</th><td>1 outdoor screen, 16:9</td></tr>
+<tr><th>Moving lights</th><td>20 spots and 11 washes</td></tr>
+<tr><th>Stage lights</th><td>22 light bars, 6 lasers, 2 blinders</td></tr>
+<tr><th>Cameras</th><td>11 preset moving shots</td></tr>
+</table></div>
+<figure><a href="img/room-effects.webp"><img src="img/room-effects.webp" width="1600" height="900" alt="Main room from the left with CO2 jets and sparks firing beside the DJ booth" loading="lazy"></a><figcaption>CO2 jets and cold sparks are fired from the staff tablet.</figcaption></figure>
+</div>
+</div></section>
+<section id=downloads><div class="wrap">
+<h2>Downloads</h2>
+<div class="scroll"><table>
+<tr><th>Everything</th><td><a href="downloads/Club_ABSLTZERO_VJ_LD_Pack.zip" download>VJ + LD pack (ZIP)</a></td></tr>
+<tr><th>VJ</th><td><a href="downloads/VJ/Club_ABSLTZERO_VJ_PixelMap_1920x1080.png">Pixel map template (PNG)</a><br><a href="downloads/VJ/Club_ABSLTZERO_VJ_PixelMap_1920x1080.csv" download>Slice list (CSV)</a><br><a href="downloads/VJ/Club_ABSLTZERO_VJ_Resolume_AdvancedOutput.xml" download>Resolume Advanced Output preset (XML)</a></td></tr>
+<tr><th>LD</th><td><a href="downloads/LD/Club_ABSLTZERO_DMX_Patch.mvr" download>Rig with positions and patch (MVR)</a><br><a href="downloads/LD/Club_ABSLTZERO_DMX_Patch.csv" download>Patch sheet (CSV)</a><br><a href="downloads/LD/Club_ABSLTZERO_DMX_Patch.json" download>VRSL patch (JSON)</a><br><a href="https://github.com/McHauge/CLUB-ABSL-ZERO/tree/main/docs/downloads/LD/Fixture%20Profiles">Fixture profiles (GDTF)</a></td></tr>
+</table></div>
+</div></section>
+
+</main>
+<footer>
+  <div class="wrap">
+    ABSLT ZERO is a drum &amp; bass and house club in VRChat (PC only).
+    <a href="https://vrc.group/ABSZRO.7803">VRChat group</a>, <a href="https://github.com/McHauge/CLUB-ABSL-ZERO">files on GitHub</a>.
+  </div>
+</footer>
+
+</body>
+</html>

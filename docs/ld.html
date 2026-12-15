@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LD guide | ABSLT ZERO</title>
+<meta name="description" content="DMX patch, Grid Node settings and stream layout for light operators at ABSLT ZERO.">
+<meta property="og:title" content="LD guide | ABSLT ZERO">
+<meta property="og:description" content="DMX patch, Grid Node settings and stream layout for light operators at ABSLT ZERO.">
+<meta property="og:image" content="https://mchauge.github.io/CLUB-ABSL-ZERO/img/social.jpg">
+<meta name="theme-color" content="#0b1118">
+<link rel="icon" href="img/mark.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="img/mark.png" alt="" width="30" height="30">ABSLT ZERO</a>
+    <nav aria-label="Guides">
+      <a href="vj.html">VJ</a>
+      <a href="ld.html" aria-current=page>LD</a>
+      <a href="camera.html">Camera &amp; streaming</a>
+      <a href="controls.html">World controls</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap page-head"><h1>LD guide</h1><p>61 fixtures on two universes, run live from your own desk through a VRSL Grid Node.</p></div>
+<section><div class="wrap">
+<div class="split"><div><h2>Two ways to light the room</h2>
+<h3>AudioLink</h3><p>The lights follow the music on their own. Staff choose the movement, colours and levels on the tablet. Use this when there is no LD.</p>
+<h3>DMX</h3><p>Your desk runs the fixtures. The world reads your DMX from a strip of pixels at the bottom of the video stream.</p>
+<p>Staff switch between them on the tablet: <b>Stream</b> tab, <b>Lights</b>.</p></div>
+<figure><a href="img/foh-desk.webp"><img src="img/foh-desk.webp" width="1600" height="900" alt="Front of house desk with lighting console, tablet, two monitors and laptop, facing the stage" loading="lazy"></a><figcaption>Front of house. The staff tablet sits between the console and the laptop.</figcaption></figure>
+</div>
+</div></section>
+<section id=grid-node><div class="wrap">
+<h2>Set up the Grid Node</h2>
+<div class="split wide-l"><div class="feed">
+<svg viewBox="0 0 1920 1080" role="img" aria-label="Stream layout: video 1550 by 872 at the top centre, DMX strip 1920 by 208 along the bottom">
+<rect x="185" y="0" width="1550" height="872" fill="#17455a"/>
+<text x="960" y="410" text-anchor="middle" font-size="64">Video</text>
+<text x="960" y="490" text-anchor="middle" font-size="42" style="font-weight:400">1550 × 872 at X 185, Y 0</text>
+<rect x="0" y="872" width="1920" height="208" fill="#5b2a2d"/>
+<text x="960" y="965" text-anchor="middle" font-size="64">DMX grid</text>
+<text x="960" y="1035" text-anchor="middle" font-size="42" style="font-weight:400">1920 × 208 at X 0, Y 872</text>
+</svg>
+<p>The 1920 × 1080 frame you stream, for the Big picture and Mirror layouts. With the VJ pixel map, the VJ fills the whole area above the strip.</p>
+</div>
+<div><ol class="steps">
+<li><div><strong>Set the node to horizontal, 3 universes.</strong><p>Leave the extended 9-universe mode off.</p></div></li>
+<li><div><strong>Place the grid in OBS.</strong><p>Put it along the bottom of a 1920 × 1080 canvas. Do not scale, crop or cover it.</p></div></li>
+<li><div><strong>Add the video above it.</strong></div></li>
+<li><div><strong>Import the patch.</strong><p>Load the MVR into your desk. It has every fixture with its type, address and position.</p></div></li>
+<li><div><strong>Ask staff to switch Lights to DMX.</strong></div></li>
+</ol></div></div>
+<div class="note"><p>The VJ template PNG labels this strip “9 universes”. The area is the same, but the club uses the 3-universe mode.</p></div>
+</div></section>
+<section id=patch-list><div class="wrap">
+<h2>The patch</h2>
+<div class="scroll"><table>
+<thead><tr><th>Universe</th><th>Addresses</th><th>Fixtures</th><th>Type</th></tr></thead>
+<tr><td class="n">1</td><td class="n">1–260</td><td>20 ceiling spots, hung upside down</td><td>SpotLight 13CH</td></tr>
+<tr><td class="n">1</td><td class="n">261–403</td><td>11 wall washes: left wall W01–W05, right wall E01–E06</td><td>WashLight 13CH</td></tr>
+<tr><td class="n">1</td><td class="n">404–429</td><td>2 blinders: left, right</td><td>Blinder 13CH</td></tr>
+<tr><td class="n">2</td><td class="n">1–330</td><td>22 stage light bars</td><td>MultiLightBar 15CH</td></tr>
+<tr><td class="n">2</td><td class="n">331–408</td><td>6 stage wall lasers</td><td>Laser 13CH</td></tr>
+<tr><td class="n">3</td><td class="n">1–512</td><td>Free</td><td></td></tr>
+</table></div>
+<div class="actions">
+<a class="btn main" href="downloads/LD/Club_ABSLTZERO_DMX_Patch.mvr" download>Rig MVR</a>
+<a class="btn" href="downloads/LD/Club_ABSLTZERO_DMX_Patch.csv" download>Patch sheet CSV</a>
+<a class="btn" href="downloads/LD/Club_ABSLTZERO_DMX_Patch.json" download>VRSL JSON</a>
+<a class="btn" href="https://github.com/McHauge/CLUB-ABSL-ZERO/tree/main/docs/downloads/LD/Fixture%20Profiles">GDTF profiles</a>
+</div>
+<h3>Every fixture</h3>
+<div id="patch" data-csv="downloads/LD/Club_ABSLTZERO_DMX_Patch.csv"><div class="filters" role="group" aria-label="Filter by fixture type"></div>
+<div class="scroll tall"><table><thead><tr><th>Univ.</th><th>Address</th><th>Fixture</th><th>Type</th><th>Position x / y / z (m)</th></tr></thead><tbody></tbody></table></div></div>
+</div></section>
+<section id=channels><div class="wrap">
+<h2>Channels</h2>
+<div class="note warn"><p><strong>Use the profiles from this pack.</strong> VRSL's standard WashLight 13CH profile puts red, green and blue on channels 7 to 9. The fixture really reads strobe on 7 and colour on 8 to 10. With the wrong profile the washes turn yellow and strobe.</p></div>
+<div class="scroll"><table>
+<thead><tr><th class="n">Ch</th><th>Spot</th><th>Wash</th><th>Laser</th><th>Blinder</th></tr></thead>
+<tr><td class="n">1</td><td>Pan</td><td>Pan</td><td>Pan</td><td>–</td></tr>
+<tr><td class="n">2</td><td>Fine pan</td><td>Fine pan</td><td>Tilt</td><td>–</td></tr>
+<tr><td class="n">3</td><td>Tilt</td><td>Tilt</td><td>Length</td><td>–</td></tr>
+<tr><td class="n">4</td><td>Fine tilt</td><td>Fine tilt</td><td>Width</td><td>–</td></tr>
+<tr><td class="n">5</td><td>Zoom</td><td>Zoom</td><td>Flatness</td><td>–</td></tr>
+<tr><td class="n">6</td><td>Dimmer</td><td>Dimmer</td><td>Beam count</td><td>Dimmer</td></tr>
+<tr><td class="n">7</td><td>Strobe</td><td>Strobe</td><td>Spin speed</td><td>Strobe</td></tr>
+<tr><td class="n">8</td><td>Red</td><td>Red</td><td>Red</td><td>Red</td></tr>
+<tr><td class="n">9</td><td>Green</td><td>Green</td><td>Green</td><td>Green</td></tr>
+<tr><td class="n">10</td><td>Blue</td><td>Blue</td><td>Blue</td><td>Blue</td></tr>
+<tr><td class="n">11</td><td>Gobo spin</td><td>–</td><td>Dimmer</td><td>–</td></tr>
+<tr><td class="n">12</td><td>Gobo select</td><td>–</td><td>Beam thickness</td><td>–</td></tr>
+<tr><td class="n">13</td><td>Movement speed</td><td>Movement speed</td><td>Movement speed</td><td>–</td></tr>
+</table></div>
+<h3>Light bars (MultiLightBar 15CH)</h3>
+<p>Channels 1 to 3 are red, green and blue, shared by the whole bar. Channels 4 to 15 are the brightness of bulbs 1 to 12. This type was made for the club and is not in VRSL's own list, so take the profile from the pack.</p>
+</div></section>
+<section><div class="wrap">
+<h2>What stays on the tablet</h2>
+<p>In DMX mode these are still run by staff, so agree on who takes them:</p>
+<ul>
+<li>The kinetic ceiling. Its position decides which beams get through, so plan your looks with it.</li>
+<li>CO2 jets, sparks and confetti.</li>
+<li>The room's LED strips and the brightness of the video screens.</li>
+</ul>
+<p>The tablet's movement, blackout and light-bar controls only act on the AudioLink rig. In DMX mode, do your blackout on the desk.</p>
+<div class="note"><p><strong>Still being tuned:</strong> the signal has been tested with a real Grid Node, but mover home positions and the lasers have not had their final check. Pan and tilt at 50% should point the ceiling spots straight down and the washes straight out from the wall. Do a quick focus check before the doors open.</p></div>
+</div></section>
+
+</main>
+<footer>
+  <div class="wrap">
+    ABSLT ZERO is a drum &amp; bass and house club in VRChat (PC only).
+    <a href="https://vrc.group/ABSZRO.7803">VRChat group</a>, <a href="https://github.com/McHauge/CLUB-ABSL-ZERO">files on GitHub</a>.
+  </div>
+</footer>
+<script src="site.js"></script>
+</body>
+</html>
