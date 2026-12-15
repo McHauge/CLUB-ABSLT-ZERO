@@ -2,7 +2,7 @@
 
 **Open the guides: https://mchauge.github.io/CLUB-ABSL-ZERO/**
 
-[Visit the world in VRChat](https://vrchat.com/home/world/wrld_0fceefa5-694b-4535-9c8b-82feeb74d776)
+[Visit the world in VRChat](https://vrchat.com/home/launch?worldId=wrld_0fceefa5-694b-4535-9c8b-82feeb74d776)
 
 ![The main room of ABSLT ZERO with LED ceiling panels, beams and CO2 jets](docs/img/hero.webp)
 
@@ -54,5 +54,5 @@ Then open http://localhost:8000. Opening the files directly will not load the ma
 
 ## Links
 
-- VRChat world: [ABSLT ZERO](https://vrchat.com/home/world/wrld_0fceefa5-694b-4535-9c8b-82feeb74d776)
+- VRChat world: [ABSLT ZERO](https://vrchat.com/home/launch?worldId=wrld_0fceefa5-694b-4535-9c8b-82feeb74d776)
 - VRChat group: [ABSZRO.7803](https://vrc.group/ABSZRO.7803)
