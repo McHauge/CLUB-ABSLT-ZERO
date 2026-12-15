@@ -1,6 +1,6 @@
 # ABSLT ZERO: VJ, LD and streaming guides
 
-**Open the guides: https://mchauge.github.io/CLUB-ABSL-ZERO/**
+**Open the guides: https://mchauge.github.io/CLUB-ABSLT-ZERO/**
 
 [Visit the world in VRChat](https://vrchat.com/home/launch?worldId=wrld_0fceefa5-694b-4535-9c8b-82feeb74d776)
 
@@ -10,10 +10,10 @@ ABSLT ZERO is a drum & bass and house club in VRChat, with LED walls, a moving L
 
 | You are | Guide | Files |
 |---|---|---|
-| VJ | [VJ guide](https://mchauge.github.io/CLUB-ABSL-ZERO/vj.html) | [Template PNG](docs/downloads/VJ/Club_ABSLTZERO_VJ_PixelMap_1920x1080.png), [slice list CSV](docs/downloads/VJ/Club_ABSLTZERO_VJ_PixelMap_1920x1080.csv), [Resolume preset](docs/downloads/VJ/Club_ABSLTZERO_VJ_Resolume_AdvancedOutput.xml) |
-| LD | [LD guide](https://mchauge.github.io/CLUB-ABSL-ZERO/ld.html) | [MVR](docs/downloads/LD/Club_ABSLTZERO_DMX_Patch.mvr), [patch sheet CSV](docs/downloads/LD/Club_ABSLTZERO_DMX_Patch.csv), [VRSL JSON](docs/downloads/LD/Club_ABSLTZERO_DMX_Patch.json), [fixture profiles](docs/downloads/LD/Fixture%20Profiles) |
-| Streamer | [Camera and streaming](https://mchauge.github.io/CLUB-ABSL-ZERO/camera.html) | |
-| Staff | [World controls](https://mchauge.github.io/CLUB-ABSL-ZERO/controls.html) | |
+| VJ | [VJ guide](https://mchauge.github.io/CLUB-ABSLT-ZERO/vj.html) | [Template PNG](docs/downloads/VJ/Club_ABSLTZERO_VJ_PixelMap_1920x1080.png), [slice list CSV](docs/downloads/VJ/Club_ABSLTZERO_VJ_PixelMap_1920x1080.csv), [Resolume preset](docs/downloads/VJ/Club_ABSLTZERO_VJ_Resolume_AdvancedOutput.xml) |
+| LD | [LD guide](https://mchauge.github.io/CLUB-ABSLT-ZERO/ld.html) | [MVR](docs/downloads/LD/Club_ABSLTZERO_DMX_Patch.mvr), [patch sheet CSV](docs/downloads/LD/Club_ABSLTZERO_DMX_Patch.csv), [VRSL JSON](docs/downloads/LD/Club_ABSLTZERO_DMX_Patch.json), [fixture profiles](docs/downloads/LD/Fixture%20Profiles) |
+| Streamer | [Camera and streaming](https://mchauge.github.io/CLUB-ABSLT-ZERO/camera.html) | |
+| Staff | [World controls](https://mchauge.github.io/CLUB-ABSLT-ZERO/controls.html) | |
 
 Want everything at once? Download the [VJ + LD pack (ZIP)](docs/downloads/Club_ABSLTZERO_VJ_LD_Pack.zip).
 
