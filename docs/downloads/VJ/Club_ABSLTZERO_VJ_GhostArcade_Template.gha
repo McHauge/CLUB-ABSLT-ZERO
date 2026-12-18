@@ -1,0 +1,6499 @@
+{
+  "version": "1.9.6",
+  "exportedAt": "2026-12-18T00:00:00.000Z",
+  "project": {
+    "id": "7b569232-158b-54da-85d0-4b7edfc2ee00",
+    "name": "ABSLT ZERO VJ pixel map",
+    "width": 1920,
+    "height": 1080,
+    "selectedLayerId": null,
+    "layers": [
+      {
+        "id": "5da0fe1b-47b6-5093-a3a9-6fb5c08ddcab",
+        "name": "A Stage wall",
+        "type": "group",
+        "visible": true,
+        "locked": false,
+        "opacity": 1,
+        "blendMode": "normal",
+        "source": null,
+        "linesContent": null,
+        "svgContent": null,
+        "colorContent": null,
+        "lightPaintingContent": null,
+        "advLightPaintingContent": null,
+        "textContent": null,
+        "splatContent": null,
+        "model3dContent": null,
+        "pixelFXContent": null,
+        "gpuLayerContent": null,
+        "arcadeContent": null,
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false,
+        "warpMode": "corners",
+        "corners": {
+          "topLeft": {
+            "x": 0,
+            "y": 1
+          },
+          "topRight": {
+            "x": 1,
+            "y": 1
+          },
+          "bottomLeft": {
+            "x": 0,
+            "y": 0
+          },
+          "bottomRight": {
+            "x": 1,
+            "y": 0
+          }
+        },
+        "meshGrid": null,
+        "mask": null,
+        "cropRegion": null,
+        "layerShape": null,
+        "effects": [],
+        "edgeEffects": null,
+        "groupConfig": {
+          "shaderMode": "unified",
+          "overrideStyles": false,
+          "shaderSource": null
+        },
+        "groupCollapsed": true,
+        "vjLayerIndex": -1
+      },
+      {
+        "id": "32462f60-9a63-5519-b8e7-52edc56cd8d7",
+        "name": "A N0",
+        "type": "screen",
+        "visible": true,
+        "locked": false,
+        "opacity": 1,
+        "blendMode": "normal",
+        "source": null,
+        "linesContent": null,
+        "svgContent": null,
+        "colorContent": null,
+        "lightPaintingContent": null,
+        "advLightPaintingContent": null,
+        "textContent": null,
+        "splatContent": null,
+        "model3dContent": null,
+        "pixelFXContent": null,
+        "gpuLayerContent": null,
+        "arcadeContent": null,
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false,
+        "warpMode": "corners",
+        "corners": {
+          "topLeft": {
+            "x": 0.22916666666666666,
+            "y": 0.7962962962962963
+          },
+          "topRight": {
+            "x": 0.309375,
+            "y": 0.7962962962962963
+          },
+          "bottomLeft": {
+            "x": 0.22916666666666666,
+            "y": 0.43981481481481477
+          },
+          "bottomRight": {
+            "x": 0.309375,
+            "y": 0.43981481481481477
+          }
+        },
+        "meshGrid": null,
+        "mask": null,
+        "cropRegion": null,
+        "layerShape": {
+          "type": "custom",
+          "enabled": true,
+          "params": {
+            "feather": 0,
+            "rotation": 0,
+            "customPoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customBasePoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customClosed": true
+          }
+        },
+        "effects": [],
+        "edgeEffects": null,
+        "vjLayerIndex": 0,
+        "stageTextureFlipV": false,
+        "parentGroupId": "5da0fe1b-47b6-5093-a3a9-6fb5c08ddcab"
+      },
+      {
+        "id": "3b0792da-6458-5e01-a524-cb5fe415e9dd",
+        "name": "A N1",
+        "type": "screen",
+        "visible": true,
+        "locked": false,
+        "opacity": 1,
+        "blendMode": "normal",
+        "source": null,
+        "linesContent": null,
+        "svgContent": null,
+        "colorContent": null,
+        "lightPaintingContent": null,
+        "advLightPaintingContent": null,
+        "textContent": null,
+        "splatContent": null,
+        "model3dContent": null,
+        "pixelFXContent": null,
+        "gpuLayerContent": null,
+        "arcadeContent": null,
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false,
+        "warpMode": "corners",
+        "corners": {
+          "topLeft": {
+            "x": 0.309375,
+            "y": 0.8981481481481481
+          },
+          "topRight": {
+            "x": 0.4125,
+            "y": 0.8981481481481481
+          },
+          "bottomLeft": {
+            "x": 0.309375,
+            "y": 0.43981481481481477
+          },
+          "bottomRight": {
+            "x": 0.4125,
+            "y": 0.43981481481481477
+          }
+        },
+        "meshGrid": null,
+        "mask": null,
+        "cropRegion": null,
+        "layerShape": {
+          "type": "custom",
+          "enabled": true,
+          "params": {
+            "feather": 0,
+            "rotation": 0,
+            "customPoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customBasePoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customClosed": true
+          }
+        },
+        "effects": [],
+        "edgeEffects": null,
+        "vjLayerIndex": 0,
+        "stageTextureFlipV": false,
+        "parentGroupId": "5da0fe1b-47b6-5093-a3a9-6fb5c08ddcab"
+      },
+      {
+        "id": "08fc6179-80f1-541a-9aa5-383fa6b984c7",
+        "name": "A N2 centre",
+        "type": "screen",
+        "visible": true,
+        "locked": false,
+        "opacity": 1,
+        "blendMode": "normal",
+        "source": null,
+        "linesContent": null,
+        "svgContent": null,
+        "colorContent": null,
+        "lightPaintingContent": null,
+        "advLightPaintingContent": null,
+        "textContent": null,
+        "splatContent": null,
+        "model3dContent": null,
+        "pixelFXContent": null,
+        "gpuLayerContent": null,
+        "arcadeContent": null,
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false,
+        "warpMode": "corners",
+        "corners": {
+          "topLeft": {
+            "x": 0.4125,
+            "y": 1.0
+          },
+          "topRight": {
+            "x": 0.5614583333333333,
+            "y": 1.0
+          },
+          "bottomLeft": {
+            "x": 0.4125,
+            "y": 0.43981481481481477
+          },
+          "bottomRight": {
+            "x": 0.5614583333333333,
+            "y": 0.43981481481481477
+          }
+        },
+        "meshGrid": null,
+        "mask": null,
+        "cropRegion": null,
+        "layerShape": {
+          "type": "custom",
+          "enabled": true,
+          "params": {
+            "feather": 0,
+            "rotation": 0,
+            "customPoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customBasePoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customClosed": true
+          }
+        },
+        "effects": [],
+        "edgeEffects": null,
+        "vjLayerIndex": 0,
+        "stageTextureFlipV": false,
+        "parentGroupId": "5da0fe1b-47b6-5093-a3a9-6fb5c08ddcab"
+      },
+      {
+        "id": "d327d04d-cd90-5ed4-bab5-13dc86ae2579",
+        "name": "A N3",
+        "type": "screen",
+        "visible": true,
+        "locked": false,
+        "opacity": 1,
+        "blendMode": "normal",
+        "source": null,
+        "linesContent": null,
+        "svgContent": null,
+        "colorContent": null,
+        "lightPaintingContent": null,
+        "advLightPaintingContent": null,
+        "textContent": null,
+        "splatContent": null,
+        "model3dContent": null,
+        "pixelFXContent": null,
+        "gpuLayerContent": null,
+        "arcadeContent": null,
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false,
+        "warpMode": "corners",
+        "corners": {
+          "topLeft": {
+            "x": 0.5614583333333333,
+            "y": 0.8981481481481481
+          },
+          "topRight": {
+            "x": 0.6645833333333333,
+            "y": 0.8981481481481481
+          },
+          "bottomLeft": {
+            "x": 0.5614583333333333,
+            "y": 0.43981481481481477
+          },
+          "bottomRight": {
+            "x": 0.6645833333333333,
+            "y": 0.43981481481481477
+          }
+        },
+        "meshGrid": null,
+        "mask": null,
+        "cropRegion": null,
+        "layerShape": {
+          "type": "custom",
+          "enabled": true,
+          "params": {
+            "feather": 0,
+            "rotation": 0,
+            "customPoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customBasePoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customClosed": true
+          }
+        },
+        "effects": [],
+        "edgeEffects": null,
+        "vjLayerIndex": 0,
+        "stageTextureFlipV": false,
+        "parentGroupId": "5da0fe1b-47b6-5093-a3a9-6fb5c08ddcab"
+      },
+      {
+        "id": "aa0ccccd-7c87-5356-bae2-6b79702a6663",
+        "name": "A N4",
+        "type": "screen",
+        "visible": true,
+        "locked": false,
+        "opacity": 1,
+        "blendMode": "normal",
+        "source": null,
+        "linesContent": null,
+        "svgContent": null,
+        "colorContent": null,
+        "lightPaintingContent": null,
+        "advLightPaintingContent": null,
+        "textContent": null,
+        "splatContent": null,
+        "model3dContent": null,
+        "pixelFXContent": null,
+        "gpuLayerContent": null,
+        "arcadeContent": null,
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false,
+        "warpMode": "corners",
+        "corners": {
+          "topLeft": {
+            "x": 0.6645833333333333,
+            "y": 0.7962962962962963
+          },
+          "topRight": {
+            "x": 0.7447916666666666,
+            "y": 0.7962962962962963
+          },
+          "bottomLeft": {
+            "x": 0.6645833333333333,
+            "y": 0.43981481481481477
+          },
+          "bottomRight": {
+            "x": 0.7447916666666666,
+            "y": 0.43981481481481477
+          }
+        },
+        "meshGrid": null,
+        "mask": null,
+        "cropRegion": null,
+        "layerShape": {
+          "type": "custom",
+          "enabled": true,
+          "params": {
+            "feather": 0,
+            "rotation": 0,
+            "customPoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customBasePoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customClosed": true
+          }
+        },
+        "effects": [],
+        "edgeEffects": null,
+        "vjLayerIndex": 0,
+        "stageTextureFlipV": false,
+        "parentGroupId": "5da0fe1b-47b6-5093-a3a9-6fb5c08ddcab"
+      },
+      {
+        "id": "e967b225-e05f-5202-b71e-f91548a039e3",
+        "name": "E Booth fascia",
+        "type": "group",
+        "visible": true,
+        "locked": false,
+        "opacity": 1,
+        "blendMode": "normal",
+        "source": null,
+        "linesContent": null,
+        "svgContent": null,
+        "colorContent": null,
+        "lightPaintingContent": null,
+        "advLightPaintingContent": null,
+        "textContent": null,
+        "splatContent": null,
+        "model3dContent": null,
+        "pixelFXContent": null,
+        "gpuLayerContent": null,
+        "arcadeContent": null,
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false,
+        "warpMode": "corners",
+        "corners": {
+          "topLeft": {
+            "x": 0,
+            "y": 1
+          },
+          "topRight": {
+            "x": 1,
+            "y": 1
+          },
+          "bottomLeft": {
+            "x": 0,
+            "y": 0
+          },
+          "bottomRight": {
+            "x": 1,
+            "y": 0
+          }
+        },
+        "meshGrid": null,
+        "mask": null,
+        "cropRegion": null,
+        "layerShape": null,
+        "effects": [],
+        "edgeEffects": null,
+        "groupConfig": {
+          "shaderMode": "unified",
+          "overrideStyles": false,
+          "shaderSource": null
+        },
+        "groupCollapsed": true,
+        "vjLayerIndex": -1
+      },
+      {
+        "id": "65a2c414-d369-59d5-b03a-0323ebbde95a",
+        "name": "E DJ BOOTH FRONT",
+        "type": "screen",
+        "visible": true,
+        "locked": false,
+        "opacity": 1,
+        "blendMode": "normal",
+        "source": null,
+        "linesContent": null,
+        "svgContent": null,
+        "colorContent": null,
+        "lightPaintingContent": null,
+        "advLightPaintingContent": null,
+        "textContent": null,
+        "splatContent": null,
+        "model3dContent": null,
+        "pixelFXContent": null,
+        "gpuLayerContent": null,
+        "arcadeContent": null,
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false,
+        "warpMode": "corners",
+        "corners": {
+          "topLeft": {
+            "x": 0.25833333333333336,
+            "y": 0.4287037037037037
+          },
+          "topRight": {
+            "x": 0.7151041666666667,
+            "y": 0.4287037037037037
+          },
+          "bottomLeft": {
+            "x": 0.25833333333333336,
+            "y": 0.19259259259259254
+          },
+          "bottomRight": {
+            "x": 0.7151041666666667,
+            "y": 0.19259259259259254
+          }
+        },
+        "meshGrid": null,
+        "mask": null,
+        "cropRegion": null,
+        "layerShape": {
+          "type": "custom",
+          "enabled": true,
+          "params": {
+            "feather": 0,
+            "rotation": 0,
+            "customPoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customBasePoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customClosed": true
+          }
+        },
+        "effects": [],
+        "edgeEffects": null,
+        "vjLayerIndex": 0,
+        "stageTextureFlipV": false,
+        "parentGroupId": "e967b225-e05f-5202-b71e-f91548a039e3"
+      },
+      {
+        "id": "00051841-e65e-59e5-97e1-e64328759eca",
+        "name": "B Left wall",
+        "type": "group",
+        "visible": true,
+        "locked": false,
+        "opacity": 1,
+        "blendMode": "normal",
+        "source": null,
+        "linesContent": null,
+        "svgContent": null,
+        "colorContent": null,
+        "lightPaintingContent": null,
+        "advLightPaintingContent": null,
+        "textContent": null,
+        "splatContent": null,
+        "model3dContent": null,
+        "pixelFXContent": null,
+        "gpuLayerContent": null,
+        "arcadeContent": null,
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false,
+        "warpMode": "corners",
+        "corners": {
+          "topLeft": {
+            "x": 0,
+            "y": 1
+          },
+          "topRight": {
+            "x": 1,
+            "y": 1
+          },
+          "bottomLeft": {
+            "x": 0,
+            "y": 0
+          },
+          "bottomRight": {
+            "x": 1,
+            "y": 0
+          }
+        },
+        "meshGrid": null,
+        "mask": null,
+        "cropRegion": null,
+        "layerShape": null,
+        "effects": [],
+        "edgeEffects": null,
+        "groupConfig": {
+          "shaderMode": "unified",
+          "overrideStyles": false,
+          "shaderSource": null
+        },
+        "groupCollapsed": true,
+        "vjLayerIndex": -1
+      },
+      {
+        "id": "8a84355f-ef4e-593b-845b-68511b9c45c5",
+        "name": "B W 2.6",
+        "type": "screen",
+        "visible": true,
+        "locked": false,
+        "opacity": 1,
+        "blendMode": "normal",
+        "source": null,
+        "linesContent": null,
+        "svgContent": null,
+        "colorContent": null,
+        "lightPaintingContent": null,
+        "advLightPaintingContent": null,
+        "textContent": null,
+        "splatContent": null,
+        "model3dContent": null,
+        "pixelFXContent": null,
+        "gpuLayerContent": null,
+        "arcadeContent": null,
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false,
+        "warpMode": "corners",
+        "corners": {
+          "topLeft": {
+            "x": 0.0,
+            "y": 1.0
+          },
+          "topRight": {
+            "x": 0.05416666666666667,
+            "y": 1.0
+          },
+          "bottomLeft": {
+            "x": 0.0,
+            "y": 0.725
+          },
+          "bottomRight": {
+            "x": 0.05416666666666667,
+            "y": 0.725
+          }
+        },
+        "meshGrid": null,
+        "mask": null,
+        "cropRegion": null,
+        "layerShape": {
+          "type": "custom",
+          "enabled": true,
+          "params": {
+            "feather": 0,
+            "rotation": 0,
+            "customPoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customBasePoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customClosed": true
+          }
+        },
+        "effects": [],
+        "edgeEffects": null,
+        "vjLayerIndex": 0,
+        "stageTextureFlipV": false,
+        "parentGroupId": "00051841-e65e-59e5-97e1-e64328759eca"
+      },
+      {
+        "id": "28fdd019-aca0-54b8-b94a-52f48ba4d775",
+        "name": "B W 13.65",
+        "type": "screen",
+        "visible": true,
+        "locked": false,
+        "opacity": 1,
+        "blendMode": "normal",
+        "source": null,
+        "linesContent": null,
+        "svgContent": null,
+        "colorContent": null,
+        "lightPaintingContent": null,
+        "advLightPaintingContent": null,
+        "textContent": null,
+        "splatContent": null,
+        "model3dContent": null,
+        "pixelFXContent": null,
+        "gpuLayerContent": null,
+        "arcadeContent": null,
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false,
+        "warpMode": "corners",
+        "corners": {
+          "topLeft": {
+            "x": 0.05625,
+            "y": 1.0
+          },
+          "topRight": {
+            "x": 0.11041666666666666,
+            "y": 1.0
+          },
+          "bottomLeft": {
+            "x": 0.05625,
+            "y": 0.725
+          },
+          "bottomRight": {
+            "x": 0.11041666666666666,
+            "y": 0.725
+          }
+        },
+        "meshGrid": null,
+        "mask": null,
+        "cropRegion": null,
+        "layerShape": {
+          "type": "custom",
+          "enabled": true,
+          "params": {
+            "feather": 0,
+            "rotation": 0,
+            "customPoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customBasePoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customClosed": true
+          }
+        },
+        "effects": [],
+        "edgeEffects": null,
+        "vjLayerIndex": 0,
+        "stageTextureFlipV": false,
+        "parentGroupId": "00051841-e65e-59e5-97e1-e64328759eca"
+      },
+      {
+        "id": "e63234a3-3b52-570f-9d4b-dbfcaa41084c",
+        "name": "B W 16.3",
+        "type": "screen",
+        "visible": true,
+        "locked": false,
+        "opacity": 1,
+        "blendMode": "normal",
+        "source": null,
+        "linesContent": null,
+        "svgContent": null,
+        "colorContent": null,
+        "lightPaintingContent": null,
+        "advLightPaintingContent": null,
+        "textContent": null,
+        "splatContent": null,
+        "model3dContent": null,
+        "pixelFXContent": null,
+        "gpuLayerContent": null,
+        "arcadeContent": null,
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false,
+        "warpMode": "corners",
+        "corners": {
+          "topLeft": {
+            "x": 0.1125,
+            "y": 1.0
+          },
+          "topRight": {
+            "x": 0.16666666666666666,
+            "y": 1.0
+          },
+          "bottomLeft": {
+            "x": 0.1125,
+            "y": 0.725
+          },
+          "bottomRight": {
+            "x": 0.16666666666666666,
+            "y": 0.725
+          }
+        },
+        "meshGrid": null,
+        "mask": null,
+        "cropRegion": null,
+        "layerShape": {
+          "type": "custom",
+          "enabled": true,
+          "params": {
+            "feather": 0,
+            "rotation": 0,
+            "customPoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customBasePoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customClosed": true
+          }
+        },
+        "effects": [],
+        "edgeEffects": null,
+        "vjLayerIndex": 0,
+        "stageTextureFlipV": false,
+        "parentGroupId": "00051841-e65e-59e5-97e1-e64328759eca"
+      },
+      {
+        "id": "0d34f9f0-e640-5f75-9d2e-d13db1addfe1",
+        "name": "C Right wall",
+        "type": "group",
+        "visible": true,
+        "locked": false,
+        "opacity": 1,
+        "blendMode": "normal",
+        "source": null,
+        "linesContent": null,
+        "svgContent": null,
+        "colorContent": null,
+        "lightPaintingContent": null,
+        "advLightPaintingContent": null,
+        "textContent": null,
+        "splatContent": null,
+        "model3dContent": null,
+        "pixelFXContent": null,
+        "gpuLayerContent": null,
+        "arcadeContent": null,
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false,
+        "warpMode": "corners",
+        "corners": {
+          "topLeft": {
+            "x": 0,
+            "y": 1
+          },
+          "topRight": {
+            "x": 1,
+            "y": 1
+          },
+          "bottomLeft": {
+            "x": 0,
+            "y": 0
+          },
+          "bottomRight": {
+            "x": 1,
+            "y": 0
+          }
+        },
+        "meshGrid": null,
+        "mask": null,
+        "cropRegion": null,
+        "layerShape": null,
+        "effects": [],
+        "edgeEffects": null,
+        "groupConfig": {
+          "shaderMode": "unified",
+          "overrideStyles": false,
+          "shaderSource": null
+        },
+        "groupCollapsed": true,
+        "vjLayerIndex": -1
+      },
+      {
+        "id": "b01c6856-3e03-507d-b2ab-6c25983efb61",
+        "name": "C E 17.9",
+        "type": "screen",
+        "visible": true,
+        "locked": false,
+        "opacity": 1,
+        "blendMode": "normal",
+        "source": null,
+        "linesContent": null,
+        "svgContent": null,
+        "colorContent": null,
+        "lightPaintingContent": null,
+        "advLightPaintingContent": null,
+        "textContent": null,
+        "splatContent": null,
+        "model3dContent": null,
+        "pixelFXContent": null,
+        "gpuLayerContent": null,
+        "arcadeContent": null,
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false,
+        "warpMode": "corners",
+        "corners": {
+          "topLeft": {
+            "x": 0.16875,
+            "y": 1.0
+          },
+          "topRight": {
+            "x": 0.22291666666666668,
+            "y": 1.0
+          },
+          "bottomLeft": {
+            "x": 0.16875,
+            "y": 0.725
+          },
+          "bottomRight": {
+            "x": 0.22291666666666668,
+            "y": 0.725
+          }
+        },
+        "meshGrid": null,
+        "mask": null,
+        "cropRegion": null,
+        "layerShape": {
+          "type": "custom",
+          "enabled": true,
+          "params": {
+            "feather": 0,
+            "rotation": 0,
+            "customPoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customBasePoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customClosed": true
+          }
+        },
+        "effects": [],
+        "edgeEffects": null,
+        "vjLayerIndex": 0,
+        "stageTextureFlipV": false,
+        "parentGroupId": "0d34f9f0-e640-5f75-9d2e-d13db1addfe1"
+      },
+      {
+        "id": "d97be480-e79b-578e-ae76-0159e4bc60fb",
+        "name": "C E 15",
+        "type": "screen",
+        "visible": true,
+        "locked": false,
+        "opacity": 1,
+        "blendMode": "normal",
+        "source": null,
+        "linesContent": null,
+        "svgContent": null,
+        "colorContent": null,
+        "lightPaintingContent": null,
+        "advLightPaintingContent": null,
+        "textContent": null,
+        "splatContent": null,
+        "model3dContent": null,
+        "pixelFXContent": null,
+        "gpuLayerContent": null,
+        "arcadeContent": null,
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false,
+        "warpMode": "corners",
+        "corners": {
+          "topLeft": {
+            "x": 0.0,
+            "y": 0.7138888888888889
+          },
+          "topRight": {
+            "x": 0.05416666666666667,
+            "y": 0.7138888888888889
+          },
+          "bottomLeft": {
+            "x": 0.0,
+            "y": 0.4388888888888889
+          },
+          "bottomRight": {
+            "x": 0.05416666666666667,
+            "y": 0.4388888888888889
+          }
+        },
+        "meshGrid": null,
+        "mask": null,
+        "cropRegion": null,
+        "layerShape": {
+          "type": "custom",
+          "enabled": true,
+          "params": {
+            "feather": 0,
+            "rotation": 0,
+            "customPoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customBasePoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customClosed": true
+          }
+        },
+        "effects": [],
+        "edgeEffects": null,
+        "vjLayerIndex": 0,
+        "stageTextureFlipV": false,
+        "parentGroupId": "0d34f9f0-e640-5f75-9d2e-d13db1addfe1"
+      },
+      {
+        "id": "c5cbf0ea-c885-54ce-9e94-0cad419060fb",
+        "name": "C E 12",
+        "type": "screen",
+        "visible": true,
+        "locked": false,
+        "opacity": 1,
+        "blendMode": "normal",
+        "source": null,
+        "linesContent": null,
+        "svgContent": null,
+        "colorContent": null,
+        "lightPaintingContent": null,
+        "advLightPaintingContent": null,
+        "textContent": null,
+        "splatContent": null,
+        "model3dContent": null,
+        "pixelFXContent": null,
+        "gpuLayerContent": null,
+        "arcadeContent": null,
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false,
+        "warpMode": "corners",
+        "corners": {
+          "topLeft": {
+            "x": 0.05625,
+            "y": 0.7138888888888889
+          },
+          "topRight": {
+            "x": 0.11041666666666666,
+            "y": 0.7138888888888889
+          },
+          "bottomLeft": {
+            "x": 0.05625,
+            "y": 0.4388888888888889
+          },
+          "bottomRight": {
+            "x": 0.11041666666666666,
+            "y": 0.4388888888888889
+          }
+        },
+        "meshGrid": null,
+        "mask": null,
+        "cropRegion": null,
+        "layerShape": {
+          "type": "custom",
+          "enabled": true,
+          "params": {
+            "feather": 0,
+            "rotation": 0,
+            "customPoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customBasePoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customClosed": true
+          }
+        },
+        "effects": [],
+        "edgeEffects": null,
+        "vjLayerIndex": 0,
+        "stageTextureFlipV": false,
+        "parentGroupId": "0d34f9f0-e640-5f75-9d2e-d13db1addfe1"
+      },
+      {
+        "id": "74f55bc9-92c0-5372-bfd3-7754ee09c607",
+        "name": "C E 9",
+        "type": "screen",
+        "visible": true,
+        "locked": false,
+        "opacity": 1,
+        "blendMode": "normal",
+        "source": null,
+        "linesContent": null,
+        "svgContent": null,
+        "colorContent": null,
+        "lightPaintingContent": null,
+        "advLightPaintingContent": null,
+        "textContent": null,
+        "splatContent": null,
+        "model3dContent": null,
+        "pixelFXContent": null,
+        "gpuLayerContent": null,
+        "arcadeContent": null,
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false,
+        "warpMode": "corners",
+        "corners": {
+          "topLeft": {
+            "x": 0.1125,
+            "y": 0.7138888888888889
+          },
+          "topRight": {
+            "x": 0.16666666666666666,
+            "y": 0.7138888888888889
+          },
+          "bottomLeft": {
+            "x": 0.1125,
+            "y": 0.4388888888888889
+          },
+          "bottomRight": {
+            "x": 0.16666666666666666,
+            "y": 0.4388888888888889
+          }
+        },
+        "meshGrid": null,
+        "mask": null,
+        "cropRegion": null,
+        "layerShape": {
+          "type": "custom",
+          "enabled": true,
+          "params": {
+            "feather": 0,
+            "rotation": 0,
+            "customPoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customBasePoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customClosed": true
+          }
+        },
+        "effects": [],
+        "edgeEffects": null,
+        "vjLayerIndex": 0,
+        "stageTextureFlipV": false,
+        "parentGroupId": "0d34f9f0-e640-5f75-9d2e-d13db1addfe1"
+      },
+      {
+        "id": "fc4cf703-ac2f-5ffe-b04b-010cc0eb1033",
+        "name": "C E 3",
+        "type": "screen",
+        "visible": true,
+        "locked": false,
+        "opacity": 1,
+        "blendMode": "normal",
+        "source": null,
+        "linesContent": null,
+        "svgContent": null,
+        "colorContent": null,
+        "lightPaintingContent": null,
+        "advLightPaintingContent": null,
+        "textContent": null,
+        "splatContent": null,
+        "model3dContent": null,
+        "pixelFXContent": null,
+        "gpuLayerContent": null,
+        "arcadeContent": null,
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false,
+        "warpMode": "corners",
+        "corners": {
+          "topLeft": {
+            "x": 0.16875,
+            "y": 0.7138888888888889
+          },
+          "topRight": {
+            "x": 0.22291666666666668,
+            "y": 0.7138888888888889
+          },
+          "bottomLeft": {
+            "x": 0.16875,
+            "y": 0.4388888888888889
+          },
+          "bottomRight": {
+            "x": 0.22291666666666668,
+            "y": 0.4388888888888889
+          }
+        },
+        "meshGrid": null,
+        "mask": null,
+        "cropRegion": null,
+        "layerShape": {
+          "type": "custom",
+          "enabled": true,
+          "params": {
+            "feather": 0,
+            "rotation": 0,
+            "customPoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customBasePoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customClosed": true
+          }
+        },
+        "effects": [],
+        "edgeEffects": null,
+        "vjLayerIndex": 0,
+        "stageTextureFlipV": false,
+        "parentGroupId": "0d34f9f0-e640-5f75-9d2e-d13db1addfe1"
+      },
+      {
+        "id": "71441591-cbaf-58ef-914e-037507d43660",
+        "name": "D Kinetic ceiling",
+        "type": "group",
+        "visible": true,
+        "locked": false,
+        "opacity": 1,
+        "blendMode": "normal",
+        "source": null,
+        "linesContent": null,
+        "svgContent": null,
+        "colorContent": null,
+        "lightPaintingContent": null,
+        "advLightPaintingContent": null,
+        "textContent": null,
+        "splatContent": null,
+        "model3dContent": null,
+        "pixelFXContent": null,
+        "gpuLayerContent": null,
+        "arcadeContent": null,
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false,
+        "warpMode": "corners",
+        "corners": {
+          "topLeft": {
+            "x": 0,
+            "y": 1
+          },
+          "topRight": {
+            "x": 1,
+            "y": 1
+          },
+          "bottomLeft": {
+            "x": 0,
+            "y": 0
+          },
+          "bottomRight": {
+            "x": 1,
+            "y": 0
+          }
+        },
+        "meshGrid": null,
+        "mask": null,
+        "cropRegion": null,
+        "layerShape": null,
+        "effects": [],
+        "edgeEffects": null,
+        "groupConfig": {
+          "shaderMode": "unified",
+          "overrideStyles": false,
+          "shaderSource": null
+        },
+        "groupCollapsed": true,
+        "vjLayerIndex": -1
+      },
+      {
+        "id": "3833e591-72aa-559f-b87f-c992e9a57bbc",
+        "name": "D row 6 col 1",
+        "type": "screen",
+        "visible": true,
+        "locked": false,
+        "opacity": 1,
+        "blendMode": "normal",
+        "source": null,
+        "linesContent": null,
+        "svgContent": null,
+        "colorContent": null,
+        "lightPaintingContent": null,
+        "advLightPaintingContent": null,
+        "textContent": null,
+        "splatContent": null,
+        "model3dContent": null,
+        "pixelFXContent": null,
+        "gpuLayerContent": null,
+        "arcadeContent": null,
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false,
+        "warpMode": "corners",
+        "corners": {
+          "topLeft": {
+            "x": 0.7510416666666667,
+            "y": 1.0
+          },
+          "topRight": {
+            "x": 0.8005208333333333,
+            "y": 1.0
+          },
+          "bottomLeft": {
+            "x": 0.7510416666666667,
+            "y": 0.912037037037037
+          },
+          "bottomRight": {
+            "x": 0.8005208333333333,
+            "y": 0.912037037037037
+          }
+        },
+        "meshGrid": null,
+        "mask": null,
+        "cropRegion": null,
+        "layerShape": {
+          "type": "custom",
+          "enabled": true,
+          "params": {
+            "feather": 0,
+            "rotation": 0,
+            "customPoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customBasePoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customClosed": true
+          }
+        },
+        "effects": [],
+        "edgeEffects": null,
+        "vjLayerIndex": 0,
+        "stageTextureFlipV": false,
+        "parentGroupId": "71441591-cbaf-58ef-914e-037507d43660"
+      },
+      {
+        "id": "44a86a77-d10d-553c-835b-842dc48c78fa",
+        "name": "D row 6 col 2",
+        "type": "screen",
+        "visible": true,
+        "locked": false,
+        "opacity": 1,
+        "blendMode": "normal",
+        "source": null,
+        "linesContent": null,
+        "svgContent": null,
+        "colorContent": null,
+        "lightPaintingContent": null,
+        "advLightPaintingContent": null,
+        "textContent": null,
+        "splatContent": null,
+        "model3dContent": null,
+        "pixelFXContent": null,
+        "gpuLayerContent": null,
+        "arcadeContent": null,
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false,
+        "warpMode": "corners",
+        "corners": {
+          "topLeft": {
+            "x": 0.8005208333333333,
+            "y": 1.0
+          },
+          "topRight": {
+            "x": 0.85,
+            "y": 1.0
+          },
+          "bottomLeft": {
+            "x": 0.8005208333333333,
+            "y": 0.912037037037037
+          },
+          "bottomRight": {
+            "x": 0.85,
+            "y": 0.912037037037037
+          }
+        },
+        "meshGrid": null,
+        "mask": null,
+        "cropRegion": null,
+        "layerShape": {
+          "type": "custom",
+          "enabled": true,
+          "params": {
+            "feather": 0,
+            "rotation": 0,
+            "customPoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customBasePoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customClosed": true
+          }
+        },
+        "effects": [],
+        "edgeEffects": null,
+        "vjLayerIndex": 0,
+        "stageTextureFlipV": false,
+        "parentGroupId": "71441591-cbaf-58ef-914e-037507d43660"
+      },
+      {
+        "id": "f0c3bac4-43a1-5c7d-9287-6e3786209ba7",
+        "name": "D row 6 col 3",
+        "type": "screen",
+        "visible": true,
+        "locked": false,
+        "opacity": 1,
+        "blendMode": "normal",
+        "source": null,
+        "linesContent": null,
+        "svgContent": null,
+        "colorContent": null,
+        "lightPaintingContent": null,
+        "advLightPaintingContent": null,
+        "textContent": null,
+        "splatContent": null,
+        "model3dContent": null,
+        "pixelFXContent": null,
+        "gpuLayerContent": null,
+        "arcadeContent": null,
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false,
+        "warpMode": "corners",
+        "corners": {
+          "topLeft": {
+            "x": 0.85,
+            "y": 1.0
+          },
+          "topRight": {
+            "x": 0.8994791666666667,
+            "y": 1.0
+          },
+          "bottomLeft": {
+            "x": 0.85,
+            "y": 0.912037037037037
+          },
+          "bottomRight": {
+            "x": 0.8994791666666667,
+            "y": 0.912037037037037
+          }
+        },
+        "meshGrid": null,
+        "mask": null,
+        "cropRegion": null,
+        "layerShape": {
+          "type": "custom",
+          "enabled": true,
+          "params": {
+            "feather": 0,
+            "rotation": 0,
+            "customPoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customBasePoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customClosed": true
+          }
+        },
+        "effects": [],
+        "edgeEffects": null,
+        "vjLayerIndex": 0,
+        "stageTextureFlipV": false,
+        "parentGroupId": "71441591-cbaf-58ef-914e-037507d43660"
+      },
+      {
+        "id": "cfd101f5-3370-5799-a2e1-fc143f88b744",
+        "name": "D row 6 col 4",
+        "type": "screen",
+        "visible": true,
+        "locked": false,
+        "opacity": 1,
+        "blendMode": "normal",
+        "source": null,
+        "linesContent": null,
+        "svgContent": null,
+        "colorContent": null,
+        "lightPaintingContent": null,
+        "advLightPaintingContent": null,
+        "textContent": null,
+        "splatContent": null,
+        "model3dContent": null,
+        "pixelFXContent": null,
+        "gpuLayerContent": null,
+        "arcadeContent": null,
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false,
+        "warpMode": "corners",
+        "corners": {
+          "topLeft": {
+            "x": 0.8994791666666667,
+            "y": 1.0
+          },
+          "topRight": {
+            "x": 0.9489583333333333,
+            "y": 1.0
+          },
+          "bottomLeft": {
+            "x": 0.8994791666666667,
+            "y": 0.912037037037037
+          },
+          "bottomRight": {
+            "x": 0.9489583333333333,
+            "y": 0.912037037037037
+          }
+        },
+        "meshGrid": null,
+        "mask": null,
+        "cropRegion": null,
+        "layerShape": {
+          "type": "custom",
+          "enabled": true,
+          "params": {
+            "feather": 0,
+            "rotation": 0,
+            "customPoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customBasePoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customClosed": true
+          }
+        },
+        "effects": [],
+        "edgeEffects": null,
+        "vjLayerIndex": 0,
+        "stageTextureFlipV": false,
+        "parentGroupId": "71441591-cbaf-58ef-914e-037507d43660"
+      },
+      {
+        "id": "accbce9e-209e-5b11-b9a7-a8e75cb1e7b1",
+        "name": "D row 6 col 5",
+        "type": "screen",
+        "visible": true,
+        "locked": false,
+        "opacity": 1,
+        "blendMode": "normal",
+        "source": null,
+        "linesContent": null,
+        "svgContent": null,
+        "colorContent": null,
+        "lightPaintingContent": null,
+        "advLightPaintingContent": null,
+        "textContent": null,
+        "splatContent": null,
+        "model3dContent": null,
+        "pixelFXContent": null,
+        "gpuLayerContent": null,
+        "arcadeContent": null,
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false,
+        "warpMode": "corners",
+        "corners": {
+          "topLeft": {
+            "x": 0.9489583333333333,
+            "y": 1.0
+          },
+          "topRight": {
+            "x": 0.9984375,
+            "y": 1.0
+          },
+          "bottomLeft": {
+            "x": 0.9489583333333333,
+            "y": 0.912037037037037
+          },
+          "bottomRight": {
+            "x": 0.9984375,
+            "y": 0.912037037037037
+          }
+        },
+        "meshGrid": null,
+        "mask": null,
+        "cropRegion": null,
+        "layerShape": {
+          "type": "custom",
+          "enabled": true,
+          "params": {
+            "feather": 0,
+            "rotation": 0,
+            "customPoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customBasePoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customClosed": true
+          }
+        },
+        "effects": [],
+        "edgeEffects": null,
+        "vjLayerIndex": 0,
+        "stageTextureFlipV": false,
+        "parentGroupId": "71441591-cbaf-58ef-914e-037507d43660"
+      },
+      {
+        "id": "9e0a280a-7fea-568f-a843-2df1abbff303",
+        "name": "D row 5 col 1",
+        "type": "screen",
+        "visible": true,
+        "locked": false,
+        "opacity": 1,
+        "blendMode": "normal",
+        "source": null,
+        "linesContent": null,
+        "svgContent": null,
+        "colorContent": null,
+        "lightPaintingContent": null,
+        "advLightPaintingContent": null,
+        "textContent": null,
+        "splatContent": null,
+        "model3dContent": null,
+        "pixelFXContent": null,
+        "gpuLayerContent": null,
+        "arcadeContent": null,
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false,
+        "warpMode": "corners",
+        "corners": {
+          "topLeft": {
+            "x": 0.7510416666666667,
+            "y": 0.912037037037037
+          },
+          "topRight": {
+            "x": 0.8005208333333333,
+            "y": 0.912037037037037
+          },
+          "bottomLeft": {
+            "x": 0.7510416666666667,
+            "y": 0.8240740740740741
+          },
+          "bottomRight": {
+            "x": 0.8005208333333333,
+            "y": 0.8240740740740741
+          }
+        },
+        "meshGrid": null,
+        "mask": null,
+        "cropRegion": null,
+        "layerShape": {
+          "type": "custom",
+          "enabled": true,
+          "params": {
+            "feather": 0,
+            "rotation": 0,
+            "customPoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customBasePoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customClosed": true
+          }
+        },
+        "effects": [],
+        "edgeEffects": null,
+        "vjLayerIndex": 0,
+        "stageTextureFlipV": false,
+        "parentGroupId": "71441591-cbaf-58ef-914e-037507d43660"
+      },
+      {
+        "id": "5b50be99-c69b-52c4-ae87-aca9f651145d",
+        "name": "D row 5 col 2",
+        "type": "screen",
+        "visible": true,
+        "locked": false,
+        "opacity": 1,
+        "blendMode": "normal",
+        "source": null,
+        "linesContent": null,
+        "svgContent": null,
+        "colorContent": null,
+        "lightPaintingContent": null,
+        "advLightPaintingContent": null,
+        "textContent": null,
+        "splatContent": null,
+        "model3dContent": null,
+        "pixelFXContent": null,
+        "gpuLayerContent": null,
+        "arcadeContent": null,
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false,
+        "warpMode": "corners",
+        "corners": {
+          "topLeft": {
+            "x": 0.8005208333333333,
+            "y": 0.912037037037037
+          },
+          "topRight": {
+            "x": 0.85,
+            "y": 0.912037037037037
+          },
+          "bottomLeft": {
+            "x": 0.8005208333333333,
+            "y": 0.8240740740740741
+          },
+          "bottomRight": {
+            "x": 0.85,
+            "y": 0.8240740740740741
+          }
+        },
+        "meshGrid": null,
+        "mask": null,
+        "cropRegion": null,
+        "layerShape": {
+          "type": "custom",
+          "enabled": true,
+          "params": {
+            "feather": 0,
+            "rotation": 0,
+            "customPoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customBasePoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customClosed": true
+          }
+        },
+        "effects": [],
+        "edgeEffects": null,
+        "vjLayerIndex": 0,
+        "stageTextureFlipV": false,
+        "parentGroupId": "71441591-cbaf-58ef-914e-037507d43660"
+      },
+      {
+        "id": "345ed1f3-b5b8-57dc-88d4-dc89eccb1c97",
+        "name": "D row 5 col 3",
+        "type": "screen",
+        "visible": true,
+        "locked": false,
+        "opacity": 1,
+        "blendMode": "normal",
+        "source": null,
+        "linesContent": null,
+        "svgContent": null,
+        "colorContent": null,
+        "lightPaintingContent": null,
+        "advLightPaintingContent": null,
+        "textContent": null,
+        "splatContent": null,
+        "model3dContent": null,
+        "pixelFXContent": null,
+        "gpuLayerContent": null,
+        "arcadeContent": null,
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false,
+        "warpMode": "corners",
+        "corners": {
+          "topLeft": {
+            "x": 0.85,
+            "y": 0.912037037037037
+          },
+          "topRight": {
+            "x": 0.8994791666666667,
+            "y": 0.912037037037037
+          },
+          "bottomLeft": {
+            "x": 0.85,
+            "y": 0.8240740740740741
+          },
+          "bottomRight": {
+            "x": 0.8994791666666667,
+            "y": 0.8240740740740741
+          }
+        },
+        "meshGrid": null,
+        "mask": null,
+        "cropRegion": null,
+        "layerShape": {
+          "type": "custom",
+          "enabled": true,
+          "params": {
+            "feather": 0,
+            "rotation": 0,
+            "customPoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customBasePoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customClosed": true
+          }
+        },
+        "effects": [],
+        "edgeEffects": null,
+        "vjLayerIndex": 0,
+        "stageTextureFlipV": false,
+        "parentGroupId": "71441591-cbaf-58ef-914e-037507d43660"
+      },
+      {
+        "id": "a53f6596-44e9-5429-8074-ab4baa7edecf",
+        "name": "D row 5 col 4",
+        "type": "screen",
+        "visible": true,
+        "locked": false,
+        "opacity": 1,
+        "blendMode": "normal",
+        "source": null,
+        "linesContent": null,
+        "svgContent": null,
+        "colorContent": null,
+        "lightPaintingContent": null,
+        "advLightPaintingContent": null,
+        "textContent": null,
+        "splatContent": null,
+        "model3dContent": null,
+        "pixelFXContent": null,
+        "gpuLayerContent": null,
+        "arcadeContent": null,
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false,
+        "warpMode": "corners",
+        "corners": {
+          "topLeft": {
+            "x": 0.8994791666666667,
+            "y": 0.912037037037037
+          },
+          "topRight": {
+            "x": 0.9489583333333333,
+            "y": 0.912037037037037
+          },
+          "bottomLeft": {
+            "x": 0.8994791666666667,
+            "y": 0.8240740740740741
+          },
+          "bottomRight": {
+            "x": 0.9489583333333333,
+            "y": 0.8240740740740741
+          }
+        },
+        "meshGrid": null,
+        "mask": null,
+        "cropRegion": null,
+        "layerShape": {
+          "type": "custom",
+          "enabled": true,
+          "params": {
+            "feather": 0,
+            "rotation": 0,
+            "customPoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customBasePoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customClosed": true
+          }
+        },
+        "effects": [],
+        "edgeEffects": null,
+        "vjLayerIndex": 0,
+        "stageTextureFlipV": false,
+        "parentGroupId": "71441591-cbaf-58ef-914e-037507d43660"
+      },
+      {
+        "id": "d029e15c-7057-51cc-a91f-88e877d62250",
+        "name": "D row 5 col 5",
+        "type": "screen",
+        "visible": true,
+        "locked": false,
+        "opacity": 1,
+        "blendMode": "normal",
+        "source": null,
+        "linesContent": null,
+        "svgContent": null,
+        "colorContent": null,
+        "lightPaintingContent": null,
+        "advLightPaintingContent": null,
+        "textContent": null,
+        "splatContent": null,
+        "model3dContent": null,
+        "pixelFXContent": null,
+        "gpuLayerContent": null,
+        "arcadeContent": null,
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false,
+        "warpMode": "corners",
+        "corners": {
+          "topLeft": {
+            "x": 0.9489583333333333,
+            "y": 0.912037037037037
+          },
+          "topRight": {
+            "x": 0.9984375,
+            "y": 0.912037037037037
+          },
+          "bottomLeft": {
+            "x": 0.9489583333333333,
+            "y": 0.8240740740740741
+          },
+          "bottomRight": {
+            "x": 0.9984375,
+            "y": 0.8240740740740741
+          }
+        },
+        "meshGrid": null,
+        "mask": null,
+        "cropRegion": null,
+        "layerShape": {
+          "type": "custom",
+          "enabled": true,
+          "params": {
+            "feather": 0,
+            "rotation": 0,
+            "customPoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customBasePoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customClosed": true
+          }
+        },
+        "effects": [],
+        "edgeEffects": null,
+        "vjLayerIndex": 0,
+        "stageTextureFlipV": false,
+        "parentGroupId": "71441591-cbaf-58ef-914e-037507d43660"
+      },
+      {
+        "id": "dc1f852d-f374-581c-b3f8-9a98dc98ad3d",
+        "name": "D row 4 col 1",
+        "type": "screen",
+        "visible": true,
+        "locked": false,
+        "opacity": 1,
+        "blendMode": "normal",
+        "source": null,
+        "linesContent": null,
+        "svgContent": null,
+        "colorContent": null,
+        "lightPaintingContent": null,
+        "advLightPaintingContent": null,
+        "textContent": null,
+        "splatContent": null,
+        "model3dContent": null,
+        "pixelFXContent": null,
+        "gpuLayerContent": null,
+        "arcadeContent": null,
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false,
+        "warpMode": "corners",
+        "corners": {
+          "topLeft": {
+            "x": 0.7510416666666667,
+            "y": 0.8240740740740741
+          },
+          "topRight": {
+            "x": 0.8005208333333333,
+            "y": 0.8240740740740741
+          },
+          "bottomLeft": {
+            "x": 0.7510416666666667,
+            "y": 0.7361111111111112
+          },
+          "bottomRight": {
+            "x": 0.8005208333333333,
+            "y": 0.7361111111111112
+          }
+        },
+        "meshGrid": null,
+        "mask": null,
+        "cropRegion": null,
+        "layerShape": {
+          "type": "custom",
+          "enabled": true,
+          "params": {
+            "feather": 0,
+            "rotation": 0,
+            "customPoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customBasePoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customClosed": true
+          }
+        },
+        "effects": [],
+        "edgeEffects": null,
+        "vjLayerIndex": 0,
+        "stageTextureFlipV": false,
+        "parentGroupId": "71441591-cbaf-58ef-914e-037507d43660"
+      },
+      {
+        "id": "d7a9f9dd-2fa0-5eee-8fe7-ce1b708eafaa",
+        "name": "D row 4 col 2",
+        "type": "screen",
+        "visible": true,
+        "locked": false,
+        "opacity": 1,
+        "blendMode": "normal",
+        "source": null,
+        "linesContent": null,
+        "svgContent": null,
+        "colorContent": null,
+        "lightPaintingContent": null,
+        "advLightPaintingContent": null,
+        "textContent": null,
+        "splatContent": null,
+        "model3dContent": null,
+        "pixelFXContent": null,
+        "gpuLayerContent": null,
+        "arcadeContent": null,
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false,
+        "warpMode": "corners",
+        "corners": {
+          "topLeft": {
+            "x": 0.8005208333333333,
+            "y": 0.8240740740740741
+          },
+          "topRight": {
+            "x": 0.85,
+            "y": 0.8240740740740741
+          },
+          "bottomLeft": {
+            "x": 0.8005208333333333,
+            "y": 0.7361111111111112
+          },
+          "bottomRight": {
+            "x": 0.85,
+            "y": 0.7361111111111112
+          }
+        },
+        "meshGrid": null,
+        "mask": null,
+        "cropRegion": null,
+        "layerShape": {
+          "type": "custom",
+          "enabled": true,
+          "params": {
+            "feather": 0,
+            "rotation": 0,
+            "customPoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customBasePoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customClosed": true
+          }
+        },
+        "effects": [],
+        "edgeEffects": null,
+        "vjLayerIndex": 0,
+        "stageTextureFlipV": false,
+        "parentGroupId": "71441591-cbaf-58ef-914e-037507d43660"
+      },
+      {
+        "id": "9b7d990a-5714-5248-aa33-ef541767771e",
+        "name": "D row 4 col 3",
+        "type": "screen",
+        "visible": true,
+        "locked": false,
+        "opacity": 1,
+        "blendMode": "normal",
+        "source": null,
+        "linesContent": null,
+        "svgContent": null,
+        "colorContent": null,
+        "lightPaintingContent": null,
+        "advLightPaintingContent": null,
+        "textContent": null,
+        "splatContent": null,
+        "model3dContent": null,
+        "pixelFXContent": null,
+        "gpuLayerContent": null,
+        "arcadeContent": null,
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false,
+        "warpMode": "corners",
+        "corners": {
+          "topLeft": {
+            "x": 0.85,
+            "y": 0.8240740740740741
+          },
+          "topRight": {
+            "x": 0.8994791666666667,
+            "y": 0.8240740740740741
+          },
+          "bottomLeft": {
+            "x": 0.85,
+            "y": 0.7361111111111112
+          },
+          "bottomRight": {
+            "x": 0.8994791666666667,
+            "y": 0.7361111111111112
+          }
+        },
+        "meshGrid": null,
+        "mask": null,
+        "cropRegion": null,
+        "layerShape": {
+          "type": "custom",
+          "enabled": true,
+          "params": {
+            "feather": 0,
+            "rotation": 0,
+            "customPoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customBasePoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customClosed": true
+          }
+        },
+        "effects": [],
+        "edgeEffects": null,
+        "vjLayerIndex": 0,
+        "stageTextureFlipV": false,
+        "parentGroupId": "71441591-cbaf-58ef-914e-037507d43660"
+      },
+      {
+        "id": "c1d8cfc0-866c-5c3e-8e63-74a23e50efaf",
+        "name": "D row 4 col 4",
+        "type": "screen",
+        "visible": true,
+        "locked": false,
+        "opacity": 1,
+        "blendMode": "normal",
+        "source": null,
+        "linesContent": null,
+        "svgContent": null,
+        "colorContent": null,
+        "lightPaintingContent": null,
+        "advLightPaintingContent": null,
+        "textContent": null,
+        "splatContent": null,
+        "model3dContent": null,
+        "pixelFXContent": null,
+        "gpuLayerContent": null,
+        "arcadeContent": null,
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false,
+        "warpMode": "corners",
+        "corners": {
+          "topLeft": {
+            "x": 0.8994791666666667,
+            "y": 0.8240740740740741
+          },
+          "topRight": {
+            "x": 0.9489583333333333,
+            "y": 0.8240740740740741
+          },
+          "bottomLeft": {
+            "x": 0.8994791666666667,
+            "y": 0.7361111111111112
+          },
+          "bottomRight": {
+            "x": 0.9489583333333333,
+            "y": 0.7361111111111112
+          }
+        },
+        "meshGrid": null,
+        "mask": null,
+        "cropRegion": null,
+        "layerShape": {
+          "type": "custom",
+          "enabled": true,
+          "params": {
+            "feather": 0,
+            "rotation": 0,
+            "customPoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customBasePoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customClosed": true
+          }
+        },
+        "effects": [],
+        "edgeEffects": null,
+        "vjLayerIndex": 0,
+        "stageTextureFlipV": false,
+        "parentGroupId": "71441591-cbaf-58ef-914e-037507d43660"
+      },
+      {
+        "id": "7e6ce77a-5d11-52b6-acab-eb43104602f7",
+        "name": "D row 4 col 5",
+        "type": "screen",
+        "visible": true,
+        "locked": false,
+        "opacity": 1,
+        "blendMode": "normal",
+        "source": null,
+        "linesContent": null,
+        "svgContent": null,
+        "colorContent": null,
+        "lightPaintingContent": null,
+        "advLightPaintingContent": null,
+        "textContent": null,
+        "splatContent": null,
+        "model3dContent": null,
+        "pixelFXContent": null,
+        "gpuLayerContent": null,
+        "arcadeContent": null,
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false,
+        "warpMode": "corners",
+        "corners": {
+          "topLeft": {
+            "x": 0.9489583333333333,
+            "y": 0.8240740740740741
+          },
+          "topRight": {
+            "x": 0.9984375,
+            "y": 0.8240740740740741
+          },
+          "bottomLeft": {
+            "x": 0.9489583333333333,
+            "y": 0.7361111111111112
+          },
+          "bottomRight": {
+            "x": 0.9984375,
+            "y": 0.7361111111111112
+          }
+        },
+        "meshGrid": null,
+        "mask": null,
+        "cropRegion": null,
+        "layerShape": {
+          "type": "custom",
+          "enabled": true,
+          "params": {
+            "feather": 0,
+            "rotation": 0,
+            "customPoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customBasePoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customClosed": true
+          }
+        },
+        "effects": [],
+        "edgeEffects": null,
+        "vjLayerIndex": 0,
+        "stageTextureFlipV": false,
+        "parentGroupId": "71441591-cbaf-58ef-914e-037507d43660"
+      },
+      {
+        "id": "bff212d7-9ada-50bf-a558-c663d825210d",
+        "name": "D row 3 col 1",
+        "type": "screen",
+        "visible": true,
+        "locked": false,
+        "opacity": 1,
+        "blendMode": "normal",
+        "source": null,
+        "linesContent": null,
+        "svgContent": null,
+        "colorContent": null,
+        "lightPaintingContent": null,
+        "advLightPaintingContent": null,
+        "textContent": null,
+        "splatContent": null,
+        "model3dContent": null,
+        "pixelFXContent": null,
+        "gpuLayerContent": null,
+        "arcadeContent": null,
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false,
+        "warpMode": "corners",
+        "corners": {
+          "topLeft": {
+            "x": 0.7510416666666667,
+            "y": 0.7361111111111112
+          },
+          "topRight": {
+            "x": 0.8005208333333333,
+            "y": 0.7361111111111112
+          },
+          "bottomLeft": {
+            "x": 0.7510416666666667,
+            "y": 0.6481481481481481
+          },
+          "bottomRight": {
+            "x": 0.8005208333333333,
+            "y": 0.6481481481481481
+          }
+        },
+        "meshGrid": null,
+        "mask": null,
+        "cropRegion": null,
+        "layerShape": {
+          "type": "custom",
+          "enabled": true,
+          "params": {
+            "feather": 0,
+            "rotation": 0,
+            "customPoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customBasePoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customClosed": true
+          }
+        },
+        "effects": [],
+        "edgeEffects": null,
+        "vjLayerIndex": 0,
+        "stageTextureFlipV": false,
+        "parentGroupId": "71441591-cbaf-58ef-914e-037507d43660"
+      },
+      {
+        "id": "df41b0e3-ef52-5d54-9b13-dc338e128c55",
+        "name": "D row 3 col 2",
+        "type": "screen",
+        "visible": true,
+        "locked": false,
+        "opacity": 1,
+        "blendMode": "normal",
+        "source": null,
+        "linesContent": null,
+        "svgContent": null,
+        "colorContent": null,
+        "lightPaintingContent": null,
+        "advLightPaintingContent": null,
+        "textContent": null,
+        "splatContent": null,
+        "model3dContent": null,
+        "pixelFXContent": null,
+        "gpuLayerContent": null,
+        "arcadeContent": null,
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false,
+        "warpMode": "corners",
+        "corners": {
+          "topLeft": {
+            "x": 0.8005208333333333,
+            "y": 0.7361111111111112
+          },
+          "topRight": {
+            "x": 0.85,
+            "y": 0.7361111111111112
+          },
+          "bottomLeft": {
+            "x": 0.8005208333333333,
+            "y": 0.6481481481481481
+          },
+          "bottomRight": {
+            "x": 0.85,
+            "y": 0.6481481481481481
+          }
+        },
+        "meshGrid": null,
+        "mask": null,
+        "cropRegion": null,
+        "layerShape": {
+          "type": "custom",
+          "enabled": true,
+          "params": {
+            "feather": 0,
+            "rotation": 0,
+            "customPoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customBasePoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customClosed": true
+          }
+        },
+        "effects": [],
+        "edgeEffects": null,
+        "vjLayerIndex": 0,
+        "stageTextureFlipV": false,
+        "parentGroupId": "71441591-cbaf-58ef-914e-037507d43660"
+      },
+      {
+        "id": "75a0dcae-c1c7-5db8-bb71-44d3f87b3f0f",
+        "name": "D row 3 col 3",
+        "type": "screen",
+        "visible": true,
+        "locked": false,
+        "opacity": 1,
+        "blendMode": "normal",
+        "source": null,
+        "linesContent": null,
+        "svgContent": null,
+        "colorContent": null,
+        "lightPaintingContent": null,
+        "advLightPaintingContent": null,
+        "textContent": null,
+        "splatContent": null,
+        "model3dContent": null,
+        "pixelFXContent": null,
+        "gpuLayerContent": null,
+        "arcadeContent": null,
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false,
+        "warpMode": "corners",
+        "corners": {
+          "topLeft": {
+            "x": 0.85,
+            "y": 0.7361111111111112
+          },
+          "topRight": {
+            "x": 0.8994791666666667,
+            "y": 0.7361111111111112
+          },
+          "bottomLeft": {
+            "x": 0.85,
+            "y": 0.6481481481481481
+          },
+          "bottomRight": {
+            "x": 0.8994791666666667,
+            "y": 0.6481481481481481
+          }
+        },
+        "meshGrid": null,
+        "mask": null,
+        "cropRegion": null,
+        "layerShape": {
+          "type": "custom",
+          "enabled": true,
+          "params": {
+            "feather": 0,
+            "rotation": 0,
+            "customPoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customBasePoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customClosed": true
+          }
+        },
+        "effects": [],
+        "edgeEffects": null,
+        "vjLayerIndex": 0,
+        "stageTextureFlipV": false,
+        "parentGroupId": "71441591-cbaf-58ef-914e-037507d43660"
+      },
+      {
+        "id": "ca1120ad-fc7e-579a-b64f-007852d1302a",
+        "name": "D row 3 col 4",
+        "type": "screen",
+        "visible": true,
+        "locked": false,
+        "opacity": 1,
+        "blendMode": "normal",
+        "source": null,
+        "linesContent": null,
+        "svgContent": null,
+        "colorContent": null,
+        "lightPaintingContent": null,
+        "advLightPaintingContent": null,
+        "textContent": null,
+        "splatContent": null,
+        "model3dContent": null,
+        "pixelFXContent": null,
+        "gpuLayerContent": null,
+        "arcadeContent": null,
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false,
+        "warpMode": "corners",
+        "corners": {
+          "topLeft": {
+            "x": 0.8994791666666667,
+            "y": 0.7361111111111112
+          },
+          "topRight": {
+            "x": 0.9489583333333333,
+            "y": 0.7361111111111112
+          },
+          "bottomLeft": {
+            "x": 0.8994791666666667,
+            "y": 0.6481481481481481
+          },
+          "bottomRight": {
+            "x": 0.9489583333333333,
+            "y": 0.6481481481481481
+          }
+        },
+        "meshGrid": null,
+        "mask": null,
+        "cropRegion": null,
+        "layerShape": {
+          "type": "custom",
+          "enabled": true,
+          "params": {
+            "feather": 0,
+            "rotation": 0,
+            "customPoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customBasePoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customClosed": true
+          }
+        },
+        "effects": [],
+        "edgeEffects": null,
+        "vjLayerIndex": 0,
+        "stageTextureFlipV": false,
+        "parentGroupId": "71441591-cbaf-58ef-914e-037507d43660"
+      },
+      {
+        "id": "701cffc0-4f52-55be-a301-b63c0a36d952",
+        "name": "D row 3 col 5",
+        "type": "screen",
+        "visible": true,
+        "locked": false,
+        "opacity": 1,
+        "blendMode": "normal",
+        "source": null,
+        "linesContent": null,
+        "svgContent": null,
+        "colorContent": null,
+        "lightPaintingContent": null,
+        "advLightPaintingContent": null,
+        "textContent": null,
+        "splatContent": null,
+        "model3dContent": null,
+        "pixelFXContent": null,
+        "gpuLayerContent": null,
+        "arcadeContent": null,
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false,
+        "warpMode": "corners",
+        "corners": {
+          "topLeft": {
+            "x": 0.9489583333333333,
+            "y": 0.7361111111111112
+          },
+          "topRight": {
+            "x": 0.9984375,
+            "y": 0.7361111111111112
+          },
+          "bottomLeft": {
+            "x": 0.9489583333333333,
+            "y": 0.6481481481481481
+          },
+          "bottomRight": {
+            "x": 0.9984375,
+            "y": 0.6481481481481481
+          }
+        },
+        "meshGrid": null,
+        "mask": null,
+        "cropRegion": null,
+        "layerShape": {
+          "type": "custom",
+          "enabled": true,
+          "params": {
+            "feather": 0,
+            "rotation": 0,
+            "customPoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customBasePoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customClosed": true
+          }
+        },
+        "effects": [],
+        "edgeEffects": null,
+        "vjLayerIndex": 0,
+        "stageTextureFlipV": false,
+        "parentGroupId": "71441591-cbaf-58ef-914e-037507d43660"
+      },
+      {
+        "id": "ffa84f71-c49d-573f-b7dc-9ead23976932",
+        "name": "D row 2 col 1",
+        "type": "screen",
+        "visible": true,
+        "locked": false,
+        "opacity": 1,
+        "blendMode": "normal",
+        "source": null,
+        "linesContent": null,
+        "svgContent": null,
+        "colorContent": null,
+        "lightPaintingContent": null,
+        "advLightPaintingContent": null,
+        "textContent": null,
+        "splatContent": null,
+        "model3dContent": null,
+        "pixelFXContent": null,
+        "gpuLayerContent": null,
+        "arcadeContent": null,
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false,
+        "warpMode": "corners",
+        "corners": {
+          "topLeft": {
+            "x": 0.7510416666666667,
+            "y": 0.6481481481481481
+          },
+          "topRight": {
+            "x": 0.8005208333333333,
+            "y": 0.6481481481481481
+          },
+          "bottomLeft": {
+            "x": 0.7510416666666667,
+            "y": 0.5601851851851851
+          },
+          "bottomRight": {
+            "x": 0.8005208333333333,
+            "y": 0.5601851851851851
+          }
+        },
+        "meshGrid": null,
+        "mask": null,
+        "cropRegion": null,
+        "layerShape": {
+          "type": "custom",
+          "enabled": true,
+          "params": {
+            "feather": 0,
+            "rotation": 0,
+            "customPoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customBasePoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customClosed": true
+          }
+        },
+        "effects": [],
+        "edgeEffects": null,
+        "vjLayerIndex": 0,
+        "stageTextureFlipV": false,
+        "parentGroupId": "71441591-cbaf-58ef-914e-037507d43660"
+      },
+      {
+        "id": "3ae42cac-3989-58ee-96dc-7f979bcadbe8",
+        "name": "D row 2 col 2",
+        "type": "screen",
+        "visible": true,
+        "locked": false,
+        "opacity": 1,
+        "blendMode": "normal",
+        "source": null,
+        "linesContent": null,
+        "svgContent": null,
+        "colorContent": null,
+        "lightPaintingContent": null,
+        "advLightPaintingContent": null,
+        "textContent": null,
+        "splatContent": null,
+        "model3dContent": null,
+        "pixelFXContent": null,
+        "gpuLayerContent": null,
+        "arcadeContent": null,
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false,
+        "warpMode": "corners",
+        "corners": {
+          "topLeft": {
+            "x": 0.8005208333333333,
+            "y": 0.6481481481481481
+          },
+          "topRight": {
+            "x": 0.85,
+            "y": 0.6481481481481481
+          },
+          "bottomLeft": {
+            "x": 0.8005208333333333,
+            "y": 0.5601851851851851
+          },
+          "bottomRight": {
+            "x": 0.85,
+            "y": 0.5601851851851851
+          }
+        },
+        "meshGrid": null,
+        "mask": null,
+        "cropRegion": null,
+        "layerShape": {
+          "type": "custom",
+          "enabled": true,
+          "params": {
+            "feather": 0,
+            "rotation": 0,
+            "customPoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customBasePoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customClosed": true
+          }
+        },
+        "effects": [],
+        "edgeEffects": null,
+        "vjLayerIndex": 0,
+        "stageTextureFlipV": false,
+        "parentGroupId": "71441591-cbaf-58ef-914e-037507d43660"
+      },
+      {
+        "id": "2044963a-5b31-5dcc-9cff-0d370ab17610",
+        "name": "D row 2 col 3",
+        "type": "screen",
+        "visible": true,
+        "locked": false,
+        "opacity": 1,
+        "blendMode": "normal",
+        "source": null,
+        "linesContent": null,
+        "svgContent": null,
+        "colorContent": null,
+        "lightPaintingContent": null,
+        "advLightPaintingContent": null,
+        "textContent": null,
+        "splatContent": null,
+        "model3dContent": null,
+        "pixelFXContent": null,
+        "gpuLayerContent": null,
+        "arcadeContent": null,
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false,
+        "warpMode": "corners",
+        "corners": {
+          "topLeft": {
+            "x": 0.85,
+            "y": 0.6481481481481481
+          },
+          "topRight": {
+            "x": 0.8994791666666667,
+            "y": 0.6481481481481481
+          },
+          "bottomLeft": {
+            "x": 0.85,
+            "y": 0.5601851851851851
+          },
+          "bottomRight": {
+            "x": 0.8994791666666667,
+            "y": 0.5601851851851851
+          }
+        },
+        "meshGrid": null,
+        "mask": null,
+        "cropRegion": null,
+        "layerShape": {
+          "type": "custom",
+          "enabled": true,
+          "params": {
+            "feather": 0,
+            "rotation": 0,
+            "customPoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customBasePoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customClosed": true
+          }
+        },
+        "effects": [],
+        "edgeEffects": null,
+        "vjLayerIndex": 0,
+        "stageTextureFlipV": false,
+        "parentGroupId": "71441591-cbaf-58ef-914e-037507d43660"
+      },
+      {
+        "id": "673c2c57-c052-5287-8b95-88f4a92a2e89",
+        "name": "D row 2 col 4",
+        "type": "screen",
+        "visible": true,
+        "locked": false,
+        "opacity": 1,
+        "blendMode": "normal",
+        "source": null,
+        "linesContent": null,
+        "svgContent": null,
+        "colorContent": null,
+        "lightPaintingContent": null,
+        "advLightPaintingContent": null,
+        "textContent": null,
+        "splatContent": null,
+        "model3dContent": null,
+        "pixelFXContent": null,
+        "gpuLayerContent": null,
+        "arcadeContent": null,
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false,
+        "warpMode": "corners",
+        "corners": {
+          "topLeft": {
+            "x": 0.8994791666666667,
+            "y": 0.6481481481481481
+          },
+          "topRight": {
+            "x": 0.9489583333333333,
+            "y": 0.6481481481481481
+          },
+          "bottomLeft": {
+            "x": 0.8994791666666667,
+            "y": 0.5601851851851851
+          },
+          "bottomRight": {
+            "x": 0.9489583333333333,
+            "y": 0.5601851851851851
+          }
+        },
+        "meshGrid": null,
+        "mask": null,
+        "cropRegion": null,
+        "layerShape": {
+          "type": "custom",
+          "enabled": true,
+          "params": {
+            "feather": 0,
+            "rotation": 0,
+            "customPoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customBasePoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customClosed": true
+          }
+        },
+        "effects": [],
+        "edgeEffects": null,
+        "vjLayerIndex": 0,
+        "stageTextureFlipV": false,
+        "parentGroupId": "71441591-cbaf-58ef-914e-037507d43660"
+      },
+      {
+        "id": "dc12cfa8-15c8-53dd-b372-f4118d02104c",
+        "name": "D row 2 col 5",
+        "type": "screen",
+        "visible": true,
+        "locked": false,
+        "opacity": 1,
+        "blendMode": "normal",
+        "source": null,
+        "linesContent": null,
+        "svgContent": null,
+        "colorContent": null,
+        "lightPaintingContent": null,
+        "advLightPaintingContent": null,
+        "textContent": null,
+        "splatContent": null,
+        "model3dContent": null,
+        "pixelFXContent": null,
+        "gpuLayerContent": null,
+        "arcadeContent": null,
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false,
+        "warpMode": "corners",
+        "corners": {
+          "topLeft": {
+            "x": 0.9489583333333333,
+            "y": 0.6481481481481481
+          },
+          "topRight": {
+            "x": 0.9984375,
+            "y": 0.6481481481481481
+          },
+          "bottomLeft": {
+            "x": 0.9489583333333333,
+            "y": 0.5601851851851851
+          },
+          "bottomRight": {
+            "x": 0.9984375,
+            "y": 0.5601851851851851
+          }
+        },
+        "meshGrid": null,
+        "mask": null,
+        "cropRegion": null,
+        "layerShape": {
+          "type": "custom",
+          "enabled": true,
+          "params": {
+            "feather": 0,
+            "rotation": 0,
+            "customPoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customBasePoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customClosed": true
+          }
+        },
+        "effects": [],
+        "edgeEffects": null,
+        "vjLayerIndex": 0,
+        "stageTextureFlipV": false,
+        "parentGroupId": "71441591-cbaf-58ef-914e-037507d43660"
+      },
+      {
+        "id": "867d8a75-50fd-5b0d-8678-0151aff1d992",
+        "name": "D row 1 col 1",
+        "type": "screen",
+        "visible": true,
+        "locked": false,
+        "opacity": 1,
+        "blendMode": "normal",
+        "source": null,
+        "linesContent": null,
+        "svgContent": null,
+        "colorContent": null,
+        "lightPaintingContent": null,
+        "advLightPaintingContent": null,
+        "textContent": null,
+        "splatContent": null,
+        "model3dContent": null,
+        "pixelFXContent": null,
+        "gpuLayerContent": null,
+        "arcadeContent": null,
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false,
+        "warpMode": "corners",
+        "corners": {
+          "topLeft": {
+            "x": 0.7510416666666667,
+            "y": 0.5601851851851851
+          },
+          "topRight": {
+            "x": 0.8005208333333333,
+            "y": 0.5601851851851851
+          },
+          "bottomLeft": {
+            "x": 0.7510416666666667,
+            "y": 0.4722222222222222
+          },
+          "bottomRight": {
+            "x": 0.8005208333333333,
+            "y": 0.4722222222222222
+          }
+        },
+        "meshGrid": null,
+        "mask": null,
+        "cropRegion": null,
+        "layerShape": {
+          "type": "custom",
+          "enabled": true,
+          "params": {
+            "feather": 0,
+            "rotation": 0,
+            "customPoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customBasePoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customClosed": true
+          }
+        },
+        "effects": [],
+        "edgeEffects": null,
+        "vjLayerIndex": 0,
+        "stageTextureFlipV": false,
+        "parentGroupId": "71441591-cbaf-58ef-914e-037507d43660"
+      },
+      {
+        "id": "a37ce68c-b90d-5601-824b-d40be1bf3a1b",
+        "name": "D row 1 col 2",
+        "type": "screen",
+        "visible": true,
+        "locked": false,
+        "opacity": 1,
+        "blendMode": "normal",
+        "source": null,
+        "linesContent": null,
+        "svgContent": null,
+        "colorContent": null,
+        "lightPaintingContent": null,
+        "advLightPaintingContent": null,
+        "textContent": null,
+        "splatContent": null,
+        "model3dContent": null,
+        "pixelFXContent": null,
+        "gpuLayerContent": null,
+        "arcadeContent": null,
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false,
+        "warpMode": "corners",
+        "corners": {
+          "topLeft": {
+            "x": 0.8005208333333333,
+            "y": 0.5601851851851851
+          },
+          "topRight": {
+            "x": 0.85,
+            "y": 0.5601851851851851
+          },
+          "bottomLeft": {
+            "x": 0.8005208333333333,
+            "y": 0.4722222222222222
+          },
+          "bottomRight": {
+            "x": 0.85,
+            "y": 0.4722222222222222
+          }
+        },
+        "meshGrid": null,
+        "mask": null,
+        "cropRegion": null,
+        "layerShape": {
+          "type": "custom",
+          "enabled": true,
+          "params": {
+            "feather": 0,
+            "rotation": 0,
+            "customPoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customBasePoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customClosed": true
+          }
+        },
+        "effects": [],
+        "edgeEffects": null,
+        "vjLayerIndex": 0,
+        "stageTextureFlipV": false,
+        "parentGroupId": "71441591-cbaf-58ef-914e-037507d43660"
+      },
+      {
+        "id": "97a0007b-8a06-5939-aad0-1daab4bfea9b",
+        "name": "D row 1 col 3",
+        "type": "screen",
+        "visible": true,
+        "locked": false,
+        "opacity": 1,
+        "blendMode": "normal",
+        "source": null,
+        "linesContent": null,
+        "svgContent": null,
+        "colorContent": null,
+        "lightPaintingContent": null,
+        "advLightPaintingContent": null,
+        "textContent": null,
+        "splatContent": null,
+        "model3dContent": null,
+        "pixelFXContent": null,
+        "gpuLayerContent": null,
+        "arcadeContent": null,
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false,
+        "warpMode": "corners",
+        "corners": {
+          "topLeft": {
+            "x": 0.85,
+            "y": 0.5601851851851851
+          },
+          "topRight": {
+            "x": 0.8994791666666667,
+            "y": 0.5601851851851851
+          },
+          "bottomLeft": {
+            "x": 0.85,
+            "y": 0.4722222222222222
+          },
+          "bottomRight": {
+            "x": 0.8994791666666667,
+            "y": 0.4722222222222222
+          }
+        },
+        "meshGrid": null,
+        "mask": null,
+        "cropRegion": null,
+        "layerShape": {
+          "type": "custom",
+          "enabled": true,
+          "params": {
+            "feather": 0,
+            "rotation": 0,
+            "customPoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customBasePoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customClosed": true
+          }
+        },
+        "effects": [],
+        "edgeEffects": null,
+        "vjLayerIndex": 0,
+        "stageTextureFlipV": false,
+        "parentGroupId": "71441591-cbaf-58ef-914e-037507d43660"
+      },
+      {
+        "id": "192781ee-046a-5d80-a2e7-c5ccfed7864e",
+        "name": "D row 1 col 4",
+        "type": "screen",
+        "visible": true,
+        "locked": false,
+        "opacity": 1,
+        "blendMode": "normal",
+        "source": null,
+        "linesContent": null,
+        "svgContent": null,
+        "colorContent": null,
+        "lightPaintingContent": null,
+        "advLightPaintingContent": null,
+        "textContent": null,
+        "splatContent": null,
+        "model3dContent": null,
+        "pixelFXContent": null,
+        "gpuLayerContent": null,
+        "arcadeContent": null,
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false,
+        "warpMode": "corners",
+        "corners": {
+          "topLeft": {
+            "x": 0.8994791666666667,
+            "y": 0.5601851851851851
+          },
+          "topRight": {
+            "x": 0.9489583333333333,
+            "y": 0.5601851851851851
+          },
+          "bottomLeft": {
+            "x": 0.8994791666666667,
+            "y": 0.4722222222222222
+          },
+          "bottomRight": {
+            "x": 0.9489583333333333,
+            "y": 0.4722222222222222
+          }
+        },
+        "meshGrid": null,
+        "mask": null,
+        "cropRegion": null,
+        "layerShape": {
+          "type": "custom",
+          "enabled": true,
+          "params": {
+            "feather": 0,
+            "rotation": 0,
+            "customPoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customBasePoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customClosed": true
+          }
+        },
+        "effects": [],
+        "edgeEffects": null,
+        "vjLayerIndex": 0,
+        "stageTextureFlipV": false,
+        "parentGroupId": "71441591-cbaf-58ef-914e-037507d43660"
+      },
+      {
+        "id": "1323920b-95a3-5f6b-85f4-087953d7d842",
+        "name": "D row 1 col 5",
+        "type": "screen",
+        "visible": true,
+        "locked": false,
+        "opacity": 1,
+        "blendMode": "normal",
+        "source": null,
+        "linesContent": null,
+        "svgContent": null,
+        "colorContent": null,
+        "lightPaintingContent": null,
+        "advLightPaintingContent": null,
+        "textContent": null,
+        "splatContent": null,
+        "model3dContent": null,
+        "pixelFXContent": null,
+        "gpuLayerContent": null,
+        "arcadeContent": null,
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false,
+        "warpMode": "corners",
+        "corners": {
+          "topLeft": {
+            "x": 0.9489583333333333,
+            "y": 0.5601851851851851
+          },
+          "topRight": {
+            "x": 0.9984375,
+            "y": 0.5601851851851851
+          },
+          "bottomLeft": {
+            "x": 0.9489583333333333,
+            "y": 0.4722222222222222
+          },
+          "bottomRight": {
+            "x": 0.9984375,
+            "y": 0.4722222222222222
+          }
+        },
+        "meshGrid": null,
+        "mask": null,
+        "cropRegion": null,
+        "layerShape": {
+          "type": "custom",
+          "enabled": true,
+          "params": {
+            "feather": 0,
+            "rotation": 0,
+            "customPoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customBasePoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customClosed": true
+          }
+        },
+        "effects": [],
+        "edgeEffects": null,
+        "vjLayerIndex": 0,
+        "stageTextureFlipV": false,
+        "parentGroupId": "71441591-cbaf-58ef-914e-037507d43660"
+      },
+      {
+        "id": "5f19df3b-719d-5942-ae5a-fb09a8def552",
+        "name": "F Yard screen",
+        "type": "group",
+        "visible": true,
+        "locked": false,
+        "opacity": 1,
+        "blendMode": "normal",
+        "source": null,
+        "linesContent": null,
+        "svgContent": null,
+        "colorContent": null,
+        "lightPaintingContent": null,
+        "advLightPaintingContent": null,
+        "textContent": null,
+        "splatContent": null,
+        "model3dContent": null,
+        "pixelFXContent": null,
+        "gpuLayerContent": null,
+        "arcadeContent": null,
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false,
+        "warpMode": "corners",
+        "corners": {
+          "topLeft": {
+            "x": 0,
+            "y": 1
+          },
+          "topRight": {
+            "x": 1,
+            "y": 1
+          },
+          "bottomLeft": {
+            "x": 0,
+            "y": 0
+          },
+          "bottomRight": {
+            "x": 1,
+            "y": 0
+          }
+        },
+        "meshGrid": null,
+        "mask": null,
+        "cropRegion": null,
+        "layerShape": null,
+        "effects": [],
+        "edgeEffects": null,
+        "groupConfig": {
+          "shaderMode": "unified",
+          "overrideStyles": false,
+          "shaderSource": null
+        },
+        "groupCollapsed": true,
+        "vjLayerIndex": -1
+      },
+      {
+        "id": "889d4d4f-4523-5242-9a06-e7885b229f72",
+        "name": "F Yard screen",
+        "type": "screen",
+        "visible": true,
+        "locked": false,
+        "opacity": 1,
+        "blendMode": "normal",
+        "source": null,
+        "linesContent": null,
+        "svgContent": null,
+        "colorContent": null,
+        "lightPaintingContent": null,
+        "advLightPaintingContent": null,
+        "textContent": null,
+        "splatContent": null,
+        "model3dContent": null,
+        "pixelFXContent": null,
+        "gpuLayerContent": null,
+        "arcadeContent": null,
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1
+        },
+        "rotation": 0,
+        "flipH": false,
+        "flipV": false,
+        "warpMode": "corners",
+        "corners": {
+          "topLeft": {
+            "x": 0.7510416666666667,
+            "y": 0.46111111111111114
+          },
+          "topRight": {
+            "x": 1.0,
+            "y": 0.46111111111111114
+          },
+          "bottomLeft": {
+            "x": 0.7510416666666667,
+            "y": 0.21203703703703702
+          },
+          "bottomRight": {
+            "x": 1.0,
+            "y": 0.21203703703703702
+          }
+        },
+        "meshGrid": null,
+        "mask": null,
+        "cropRegion": null,
+        "layerShape": {
+          "type": "custom",
+          "enabled": true,
+          "params": {
+            "feather": 0,
+            "rotation": 0,
+            "customPoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customBasePoints": [
+              {
+                "x": 0,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "customClosed": true
+          }
+        },
+        "effects": [],
+        "edgeEffects": null,
+        "vjLayerIndex": 0,
+        "stageTextureFlipV": false,
+        "parentGroupId": "5f19df3b-719d-5942-ae5a-fb09a8def552"
+      }
+    ],
+    "mappingComposition": {
+      "enabled": false,
+      "effects": [],
+      "stageEffects": [],
+      "activeStageEffectId": null,
+      "stageEffectAutomation": {
+        "playing": false,
+        "mode": "time",
+        "seconds": 4,
+        "beats": 4
+      }
+    },
+    "vjMode": null,
+    "mediaFolders": [],
+    "stagePresets": [],
+    "svKeyboardPresets": [],
+    "surfaces": [
+      {
+        "id": "cc47694e-28b3-55d1-85bc-d29cb0e143c5",
+        "name": "ABSLT ZERO VJ pixel map",
+        "width": 1920,
+        "height": 1080,
+        "slices": [
+          {
+            "id": "9be993fb-27df-5dad-b59a-3045757b6b4e",
+            "name": "A N0",
+            "polygon": [
+              {
+                "x": 440,
+                "y": 220
+              },
+              {
+                "x": 594,
+                "y": 220
+              },
+              {
+                "x": 594,
+                "y": 605
+              },
+              {
+                "x": 440,
+                "y": 605
+              }
+            ],
+            "color": "#4cd1ff",
+            "visible": true,
+            "locked": false,
+            "sourceBinding": {
+              "kind": "layer",
+              "layerId": "32462f60-9a63-5519-b8e7-52edc56cd8d7"
+            },
+            "outputDestination": null
+          },
+          {
+            "id": "84a413a4-1df4-5804-a066-7edc3c97927a",
+            "name": "A N1",
+            "polygon": [
+              {
+                "x": 594,
+                "y": 110
+              },
+              {
+                "x": 792,
+                "y": 110
+              },
+              {
+                "x": 792,
+                "y": 605
+              },
+              {
+                "x": 594,
+                "y": 605
+              }
+            ],
+            "color": "#4cd1ff",
+            "visible": true,
+            "locked": false,
+            "sourceBinding": {
+              "kind": "layer",
+              "layerId": "3b0792da-6458-5e01-a524-cb5fe415e9dd"
+            },
+            "outputDestination": null
+          },
+          {
+            "id": "d56d9f89-5ecd-524a-ba57-6c9fdcebd9fb",
+            "name": "A N2 centre",
+            "polygon": [
+              {
+                "x": 792,
+                "y": 0
+              },
+              {
+                "x": 1078,
+                "y": 0
+              },
+              {
+                "x": 1078,
+                "y": 605
+              },
+              {
+                "x": 792,
+                "y": 605
+              }
+            ],
+            "color": "#4cd1ff",
+            "visible": true,
+            "locked": false,
+            "sourceBinding": {
+              "kind": "layer",
+              "layerId": "08fc6179-80f1-541a-9aa5-383fa6b984c7"
+            },
+            "outputDestination": null
+          },
+          {
+            "id": "54060b25-cd5f-5d9e-83af-4ecac2d0e9d1",
+            "name": "A N3",
+            "polygon": [
+              {
+                "x": 1078,
+                "y": 110
+              },
+              {
+                "x": 1276,
+                "y": 110
+              },
+              {
+                "x": 1276,
+                "y": 605
+              },
+              {
+                "x": 1078,
+                "y": 605
+              }
+            ],
+            "color": "#4cd1ff",
+            "visible": true,
+            "locked": false,
+            "sourceBinding": {
+              "kind": "layer",
+              "layerId": "d327d04d-cd90-5ed4-bab5-13dc86ae2579"
+            },
+            "outputDestination": null
+          },
+          {
+            "id": "53947d82-9657-5c3d-93f8-fb035e665ad4",
+            "name": "A N4",
+            "polygon": [
+              {
+                "x": 1276,
+                "y": 220
+              },
+              {
+                "x": 1430,
+                "y": 220
+              },
+              {
+                "x": 1430,
+                "y": 605
+              },
+              {
+                "x": 1276,
+                "y": 605
+              }
+            ],
+            "color": "#4cd1ff",
+            "visible": true,
+            "locked": false,
+            "sourceBinding": {
+              "kind": "layer",
+              "layerId": "aa0ccccd-7c87-5356-bae2-6b79702a6663"
+            },
+            "outputDestination": null
+          },
+          {
+            "id": "7ea2024d-b2b3-5c8d-b818-0c14a14eb5a1",
+            "name": "E DJ BOOTH FRONT",
+            "polygon": [
+              {
+                "x": 496,
+                "y": 617
+              },
+              {
+                "x": 1373,
+                "y": 617
+              },
+              {
+                "x": 1373,
+                "y": 872
+              },
+              {
+                "x": 496,
+                "y": 872
+              }
+            ],
+            "color": "#ef476f",
+            "visible": true,
+            "locked": false,
+            "sourceBinding": {
+              "kind": "layer",
+              "layerId": "65a2c414-d369-59d5-b03a-0323ebbde95a"
+            },
+            "outputDestination": null
+          },
+          {
+            "id": "55de2a26-1815-58e0-b8d2-92becb0e33fb",
+            "name": "B W 2.6",
+            "polygon": [
+              {
+                "x": 0,
+                "y": 0
+              },
+              {
+                "x": 104,
+                "y": 0
+              },
+              {
+                "x": 104,
+                "y": 297
+              },
+              {
+                "x": 0,
+                "y": 297
+              }
+            ],
+            "color": "#bb86fc",
+            "visible": true,
+            "locked": false,
+            "sourceBinding": {
+              "kind": "layer",
+              "layerId": "8a84355f-ef4e-593b-845b-68511b9c45c5"
+            },
+            "outputDestination": null
+          },
+          {
+            "id": "ce10d77a-d181-5448-b0e5-8133e79ff3e1",
+            "name": "B W 13.65",
+            "polygon": [
+              {
+                "x": 108,
+                "y": 0
+              },
+              {
+                "x": 212,
+                "y": 0
+              },
+              {
+                "x": 212,
+                "y": 297
+              },
+              {
+                "x": 108,
+                "y": 297
+              }
+            ],
+            "color": "#bb86fc",
+            "visible": true,
+            "locked": false,
+            "sourceBinding": {
+              "kind": "layer",
+              "layerId": "28fdd019-aca0-54b8-b94a-52f48ba4d775"
+            },
+            "outputDestination": null
+          },
+          {
+            "id": "5ebdc5d3-3ac9-529d-8256-d179a8d703eb",
+            "name": "B W 16.3",
+            "polygon": [
+              {
+                "x": 216,
+                "y": 0
+              },
+              {
+                "x": 320,
+                "y": 0
+              },
+              {
+                "x": 320,
+                "y": 297
+              },
+              {
+                "x": 216,
+                "y": 297
+              }
+            ],
+            "color": "#bb86fc",
+            "visible": true,
+            "locked": false,
+            "sourceBinding": {
+              "kind": "layer",
+              "layerId": "e63234a3-3b52-570f-9d4b-dbfcaa41084c"
+            },
+            "outputDestination": null
+          },
+          {
+            "id": "1dcb223b-9a0c-5a1f-bb31-5d2743e5aae4",
+            "name": "C E 17.9",
+            "polygon": [
+              {
+                "x": 324,
+                "y": 0
+              },
+              {
+                "x": 428,
+                "y": 0
+              },
+              {
+                "x": 428,
+                "y": 297
+              },
+              {
+                "x": 324,
+                "y": 297
+              }
+            ],
+            "color": "#ffd166",
+            "visible": true,
+            "locked": false,
+            "sourceBinding": {
+              "kind": "layer",
+              "layerId": "b01c6856-3e03-507d-b2ab-6c25983efb61"
+            },
+            "outputDestination": null
+          },
+          {
+            "id": "14d6a8cf-1bf0-5ed2-9ad9-94220bfcd64b",
+            "name": "C E 15",
+            "polygon": [
+              {
+                "x": 0,
+                "y": 309
+              },
+              {
+                "x": 104,
+                "y": 309
+              },
+              {
+                "x": 104,
+                "y": 606
+              },
+              {
+                "x": 0,
+                "y": 606
+              }
+            ],
+            "color": "#ffd166",
+            "visible": true,
+            "locked": false,
+            "sourceBinding": {
+              "kind": "layer",
+              "layerId": "d97be480-e79b-578e-ae76-0159e4bc60fb"
+            },
+            "outputDestination": null
+          },
+          {
+            "id": "38669756-beae-5793-afe2-6b9cd019c9b5",
+            "name": "C E 12",
+            "polygon": [
+              {
+                "x": 108,
+                "y": 309
+              },
+              {
+                "x": 212,
+                "y": 309
+              },
+              {
+                "x": 212,
+                "y": 606
+              },
+              {
+                "x": 108,
+                "y": 606
+              }
+            ],
+            "color": "#ffd166",
+            "visible": true,
+            "locked": false,
+            "sourceBinding": {
+              "kind": "layer",
+              "layerId": "c5cbf0ea-c885-54ce-9e94-0cad419060fb"
+            },
+            "outputDestination": null
+          },
+          {
+            "id": "8233bd94-b302-54ce-8c47-b12b27c18309",
+            "name": "C E 9",
+            "polygon": [
+              {
+                "x": 216,
+                "y": 309
+              },
+              {
+                "x": 320,
+                "y": 309
+              },
+              {
+                "x": 320,
+                "y": 606
+              },
+              {
+                "x": 216,
+                "y": 606
+              }
+            ],
+            "color": "#ffd166",
+            "visible": true,
+            "locked": false,
+            "sourceBinding": {
+              "kind": "layer",
+              "layerId": "74f55bc9-92c0-5372-bfd3-7754ee09c607"
+            },
+            "outputDestination": null
+          },
+          {
+            "id": "91464446-6001-5dc9-927d-26f125ffe2e9",
+            "name": "C E 3",
+            "polygon": [
+              {
+                "x": 324,
+                "y": 309
+              },
+              {
+                "x": 428,
+                "y": 309
+              },
+              {
+                "x": 428,
+                "y": 606
+              },
+              {
+                "x": 324,
+                "y": 606
+              }
+            ],
+            "color": "#ffd166",
+            "visible": true,
+            "locked": false,
+            "sourceBinding": {
+              "kind": "layer",
+              "layerId": "fc4cf703-ac2f-5ffe-b04b-010cc0eb1033"
+            },
+            "outputDestination": null
+          },
+          {
+            "id": "5326ae88-587f-5cc9-8e48-d2f99a241648",
+            "name": "D row 6 col 1",
+            "polygon": [
+              {
+                "x": 1442,
+                "y": 0
+              },
+              {
+                "x": 1537,
+                "y": 0
+              },
+              {
+                "x": 1537,
+                "y": 95
+              },
+              {
+                "x": 1442,
+                "y": 95
+              }
+            ],
+            "color": "#06d6a0",
+            "visible": true,
+            "locked": false,
+            "sourceBinding": {
+              "kind": "layer",
+              "layerId": "3833e591-72aa-559f-b87f-c992e9a57bbc"
+            },
+            "outputDestination": null
+          },
+          {
+            "id": "469a05c2-f8eb-552b-b5a9-086f59b49c1b",
+            "name": "D row 6 col 2",
+            "polygon": [
+              {
+                "x": 1537,
+                "y": 0
+              },
+              {
+                "x": 1632,
+                "y": 0
+              },
+              {
+                "x": 1632,
+                "y": 95
+              },
+              {
+                "x": 1537,
+                "y": 95
+              }
+            ],
+            "color": "#06d6a0",
+            "visible": true,
+            "locked": false,
+            "sourceBinding": {
+              "kind": "layer",
+              "layerId": "44a86a77-d10d-553c-835b-842dc48c78fa"
+            },
+            "outputDestination": null
+          },
+          {
+            "id": "f5d74fde-6247-5592-82cc-bc653a9838a2",
+            "name": "D row 6 col 3",
+            "polygon": [
+              {
+                "x": 1632,
+                "y": 0
+              },
+              {
+                "x": 1727,
+                "y": 0
+              },
+              {
+                "x": 1727,
+                "y": 95
+              },
+              {
+                "x": 1632,
+                "y": 95
+              }
+            ],
+            "color": "#06d6a0",
+            "visible": true,
+            "locked": false,
+            "sourceBinding": {
+              "kind": "layer",
+              "layerId": "f0c3bac4-43a1-5c7d-9287-6e3786209ba7"
+            },
+            "outputDestination": null
+          },
+          {
+            "id": "398741cf-05f2-505c-9f24-4d4bf3ccc90d",
+            "name": "D row 6 col 4",
+            "polygon": [
+              {
+                "x": 1727,
+                "y": 0
+              },
+              {
+                "x": 1822,
+                "y": 0
+              },
+              {
+                "x": 1822,
+                "y": 95
+              },
+              {
+                "x": 1727,
+                "y": 95
+              }
+            ],
+            "color": "#06d6a0",
+            "visible": true,
+            "locked": false,
+            "sourceBinding": {
+              "kind": "layer",
+              "layerId": "cfd101f5-3370-5799-a2e1-fc143f88b744"
+            },
+            "outputDestination": null
+          },
+          {
+            "id": "c301f255-3833-5cdf-ba94-3431eafeabc9",
+            "name": "D row 6 col 5",
+            "polygon": [
+              {
+                "x": 1822,
+                "y": 0
+              },
+              {
+                "x": 1917,
+                "y": 0
+              },
+              {
+                "x": 1917,
+                "y": 95
+              },
+              {
+                "x": 1822,
+                "y": 95
+              }
+            ],
+            "color": "#06d6a0",
+            "visible": true,
+            "locked": false,
+            "sourceBinding": {
+              "kind": "layer",
+              "layerId": "accbce9e-209e-5b11-b9a7-a8e75cb1e7b1"
+            },
+            "outputDestination": null
+          },
+          {
+            "id": "060721d4-656c-5a18-9f35-3fe606db9656",
+            "name": "D row 5 col 1",
+            "polygon": [
+              {
+                "x": 1442,
+                "y": 95
+              },
+              {
+                "x": 1537,
+                "y": 95
+              },
+              {
+                "x": 1537,
+                "y": 190
+              },
+              {
+                "x": 1442,
+                "y": 190
+              }
+            ],
+            "color": "#06d6a0",
+            "visible": true,
+            "locked": false,
+            "sourceBinding": {
+              "kind": "layer",
+              "layerId": "9e0a280a-7fea-568f-a843-2df1abbff303"
+            },
+            "outputDestination": null
+          },
+          {
+            "id": "2c804739-6e21-5381-a14b-529f9f22f3d7",
+            "name": "D row 5 col 2",
+            "polygon": [
+              {
+                "x": 1537,
+                "y": 95
+              },
+              {
+                "x": 1632,
+                "y": 95
+              },
+              {
+                "x": 1632,
+                "y": 190
+              },
+              {
+                "x": 1537,
+                "y": 190
+              }
+            ],
+            "color": "#06d6a0",
+            "visible": true,
+            "locked": false,
+            "sourceBinding": {
+              "kind": "layer",
+              "layerId": "5b50be99-c69b-52c4-ae87-aca9f651145d"
+            },
+            "outputDestination": null
+          },
+          {
+            "id": "062ce7a7-1a59-5a2c-b11c-25cde98dbebb",
+            "name": "D row 5 col 3",
+            "polygon": [
+              {
+                "x": 1632,
+                "y": 95
+              },
+              {
+                "x": 1727,
+                "y": 95
+              },
+              {
+                "x": 1727,
+                "y": 190
+              },
+              {
+                "x": 1632,
+                "y": 190
+              }
+            ],
+            "color": "#06d6a0",
+            "visible": true,
+            "locked": false,
+            "sourceBinding": {
+              "kind": "layer",
+              "layerId": "345ed1f3-b5b8-57dc-88d4-dc89eccb1c97"
+            },
+            "outputDestination": null
+          },
+          {
+            "id": "83ec2430-a5ec-5751-b549-027cd9ba2871",
+            "name": "D row 5 col 4",
+            "polygon": [
+              {
+                "x": 1727,
+                "y": 95
+              },
+              {
+                "x": 1822,
+                "y": 95
+              },
+              {
+                "x": 1822,
+                "y": 190
+              },
+              {
+                "x": 1727,
+                "y": 190
+              }
+            ],
+            "color": "#06d6a0",
+            "visible": true,
+            "locked": false,
+            "sourceBinding": {
+              "kind": "layer",
+              "layerId": "a53f6596-44e9-5429-8074-ab4baa7edecf"
+            },
+            "outputDestination": null
+          },
+          {
+            "id": "9f0064c0-b9b6-5b23-aa41-e7f3edd7c9da",
+            "name": "D row 5 col 5",
+            "polygon": [
+              {
+                "x": 1822,
+                "y": 95
+              },
+              {
+                "x": 1917,
+                "y": 95
+              },
+              {
+                "x": 1917,
+                "y": 190
+              },
+              {
+                "x": 1822,
+                "y": 190
+              }
+            ],
+            "color": "#06d6a0",
+            "visible": true,
+            "locked": false,
+            "sourceBinding": {
+              "kind": "layer",
+              "layerId": "d029e15c-7057-51cc-a91f-88e877d62250"
+            },
+            "outputDestination": null
+          },
+          {
+            "id": "7d5d6683-dd41-565b-878d-caece7d3abcc",
+            "name": "D row 4 col 1",
+            "polygon": [
+              {
+                "x": 1442,
+                "y": 190
+              },
+              {
+                "x": 1537,
+                "y": 190
+              },
+              {
+                "x": 1537,
+                "y": 285
+              },
+              {
+                "x": 1442,
+                "y": 285
+              }
+            ],
+            "color": "#06d6a0",
+            "visible": true,
+            "locked": false,
+            "sourceBinding": {
+              "kind": "layer",
+              "layerId": "dc1f852d-f374-581c-b3f8-9a98dc98ad3d"
+            },
+            "outputDestination": null
+          },
+          {
+            "id": "25fb715d-f644-5e86-bea8-33c312ad6e41",
+            "name": "D row 4 col 2",
+            "polygon": [
+              {
+                "x": 1537,
+                "y": 190
+              },
+              {
+                "x": 1632,
+                "y": 190
+              },
+              {
+                "x": 1632,
+                "y": 285
+              },
+              {
+                "x": 1537,
+                "y": 285
+              }
+            ],
+            "color": "#06d6a0",
+            "visible": true,
+            "locked": false,
+            "sourceBinding": {
+              "kind": "layer",
+              "layerId": "d7a9f9dd-2fa0-5eee-8fe7-ce1b708eafaa"
+            },
+            "outputDestination": null
+          },
+          {
+            "id": "4105fdd7-4de6-5bcd-b22b-304b8c741d6e",
+            "name": "D row 4 col 3",
+            "polygon": [
+              {
+                "x": 1632,
+                "y": 190
+              },
+              {
+                "x": 1727,
+                "y": 190
+              },
+              {
+                "x": 1727,
+                "y": 285
+              },
+              {
+                "x": 1632,
+                "y": 285
+              }
+            ],
+            "color": "#06d6a0",
+            "visible": true,
+            "locked": false,
+            "sourceBinding": {
+              "kind": "layer",
+              "layerId": "9b7d990a-5714-5248-aa33-ef541767771e"
+            },
+            "outputDestination": null
+          },
+          {
+            "id": "46e41a17-1a3a-584a-9ac6-ecf2a65c5272",
+            "name": "D row 4 col 4",
+            "polygon": [
+              {
+                "x": 1727,
+                "y": 190
+              },
+              {
+                "x": 1822,
+                "y": 190
+              },
+              {
+                "x": 1822,
+                "y": 285
+              },
+              {
+                "x": 1727,
+                "y": 285
+              }
+            ],
+            "color": "#06d6a0",
+            "visible": true,
+            "locked": false,
+            "sourceBinding": {
+              "kind": "layer",
+              "layerId": "c1d8cfc0-866c-5c3e-8e63-74a23e50efaf"
+            },
+            "outputDestination": null
+          },
+          {
+            "id": "7fdcfc96-94b6-59cf-b587-79fc079ee247",
+            "name": "D row 4 col 5",
+            "polygon": [
+              {
+                "x": 1822,
+                "y": 190
+              },
+              {
+                "x": 1917,
+                "y": 190
+              },
+              {
+                "x": 1917,
+                "y": 285
+              },
+              {
+                "x": 1822,
+                "y": 285
+              }
+            ],
+            "color": "#06d6a0",
+            "visible": true,
+            "locked": false,
+            "sourceBinding": {
+              "kind": "layer",
+              "layerId": "7e6ce77a-5d11-52b6-acab-eb43104602f7"
+            },
+            "outputDestination": null
+          },
+          {
+            "id": "e58a5102-48b2-55f6-a843-08a82beea236",
+            "name": "D row 3 col 1",
+            "polygon": [
+              {
+                "x": 1442,
+                "y": 285
+              },
+              {
+                "x": 1537,
+                "y": 285
+              },
+              {
+                "x": 1537,
+                "y": 380
+              },
+              {
+                "x": 1442,
+                "y": 380
+              }
+            ],
+            "color": "#06d6a0",
+            "visible": true,
+            "locked": false,
+            "sourceBinding": {
+              "kind": "layer",
+              "layerId": "bff212d7-9ada-50bf-a558-c663d825210d"
+            },
+            "outputDestination": null
+          },
+          {
+            "id": "dd139bd1-253e-5654-a988-c5942198068e",
+            "name": "D row 3 col 2",
+            "polygon": [
+              {
+                "x": 1537,
+                "y": 285
+              },
+              {
+                "x": 1632,
+                "y": 285
+              },
+              {
+                "x": 1632,
+                "y": 380
+              },
+              {
+                "x": 1537,
+                "y": 380
+              }
+            ],
+            "color": "#06d6a0",
+            "visible": true,
+            "locked": false,
+            "sourceBinding": {
+              "kind": "layer",
+              "layerId": "df41b0e3-ef52-5d54-9b13-dc338e128c55"
+            },
+            "outputDestination": null
+          },
+          {
+            "id": "0b684918-0c95-597c-bc44-270c420f3ef3",
+            "name": "D row 3 col 3",
+            "polygon": [
+              {
+                "x": 1632,
+                "y": 285
+              },
+              {
+                "x": 1727,
+                "y": 285
+              },
+              {
+                "x": 1727,
+                "y": 380
+              },
+              {
+                "x": 1632,
+                "y": 380
+              }
+            ],
+            "color": "#06d6a0",
+            "visible": true,
+            "locked": false,
+            "sourceBinding": {
+              "kind": "layer",
+              "layerId": "75a0dcae-c1c7-5db8-bb71-44d3f87b3f0f"
+            },
+            "outputDestination": null
+          },
+          {
+            "id": "b52ddff8-e6f9-51c1-b337-c1cb3dcde608",
+            "name": "D row 3 col 4",
+            "polygon": [
+              {
+                "x": 1727,
+                "y": 285
+              },
+              {
+                "x": 1822,
+                "y": 285
+              },
+              {
+                "x": 1822,
+                "y": 380
+              },
+              {
+                "x": 1727,
+                "y": 380
+              }
+            ],
+            "color": "#06d6a0",
+            "visible": true,
+            "locked": false,
+            "sourceBinding": {
+              "kind": "layer",
+              "layerId": "ca1120ad-fc7e-579a-b64f-007852d1302a"
+            },
+            "outputDestination": null
+          },
+          {
+            "id": "90532d11-a6f4-5cb8-bdf7-a9335024e68b",
+            "name": "D row 3 col 5",
+            "polygon": [
+              {
+                "x": 1822,
+                "y": 285
+              },
+              {
+                "x": 1917,
+                "y": 285
+              },
+              {
+                "x": 1917,
+                "y": 380
+              },
+              {
+                "x": 1822,
+                "y": 380
+              }
+            ],
+            "color": "#06d6a0",
+            "visible": true,
+            "locked": false,
+            "sourceBinding": {
+              "kind": "layer",
+              "layerId": "701cffc0-4f52-55be-a301-b63c0a36d952"
+            },
+            "outputDestination": null
+          },
+          {
+            "id": "2cae7160-5f66-51b0-8460-a603362675d5",
+            "name": "D row 2 col 1",
+            "polygon": [
+              {
+                "x": 1442,
+                "y": 380
+              },
+              {
+                "x": 1537,
+                "y": 380
+              },
+              {
+                "x": 1537,
+                "y": 475
+              },
+              {
+                "x": 1442,
+                "y": 475
+              }
+            ],
+            "color": "#06d6a0",
+            "visible": true,
+            "locked": false,
+            "sourceBinding": {
+              "kind": "layer",
+              "layerId": "ffa84f71-c49d-573f-b7dc-9ead23976932"
+            },
+            "outputDestination": null
+          },
+          {
+            "id": "d62d56fc-b1d4-5677-9c6c-650f48e8429c",
+            "name": "D row 2 col 2",
+            "polygon": [
+              {
+                "x": 1537,
+                "y": 380
+              },
+              {
+                "x": 1632,
+                "y": 380
+              },
+              {
+                "x": 1632,
+                "y": 475
+              },
+              {
+                "x": 1537,
+                "y": 475
+              }
+            ],
+            "color": "#06d6a0",
+            "visible": true,
+            "locked": false,
+            "sourceBinding": {
+              "kind": "layer",
+              "layerId": "3ae42cac-3989-58ee-96dc-7f979bcadbe8"
+            },
+            "outputDestination": null
+          },
+          {
+            "id": "75b6c51b-afb8-5e0c-b153-5fffb9d1754b",
+            "name": "D row 2 col 3",
+            "polygon": [
+              {
+                "x": 1632,
+                "y": 380
+              },
+              {
+                "x": 1727,
+                "y": 380
+              },
+              {
+                "x": 1727,
+                "y": 475
+              },
+              {
+                "x": 1632,
+                "y": 475
+              }
+            ],
+            "color": "#06d6a0",
+            "visible": true,
+            "locked": false,
+            "sourceBinding": {
+              "kind": "layer",
+              "layerId": "2044963a-5b31-5dcc-9cff-0d370ab17610"
+            },
+            "outputDestination": null
+          },
+          {
+            "id": "43ad4f9b-7277-555d-bea7-b0d64019a598",
+            "name": "D row 2 col 4",
+            "polygon": [
+              {
+                "x": 1727,
+                "y": 380
+              },
+              {
+                "x": 1822,
+                "y": 380
+              },
+              {
+                "x": 1822,
+                "y": 475
+              },
+              {
+                "x": 1727,
+                "y": 475
+              }
+            ],
+            "color": "#06d6a0",
+            "visible": true,
+            "locked": false,
+            "sourceBinding": {
+              "kind": "layer",
+              "layerId": "673c2c57-c052-5287-8b95-88f4a92a2e89"
+            },
+            "outputDestination": null
+          },
+          {
+            "id": "7852b1df-d568-5741-97fa-c239c2642110",
+            "name": "D row 2 col 5",
+            "polygon": [
+              {
+                "x": 1822,
+                "y": 380
+              },
+              {
+                "x": 1917,
+                "y": 380
+              },
+              {
+                "x": 1917,
+                "y": 475
+              },
+              {
+                "x": 1822,
+                "y": 475
+              }
+            ],
+            "color": "#06d6a0",
+            "visible": true,
+            "locked": false,
+            "sourceBinding": {
+              "kind": "layer",
+              "layerId": "dc12cfa8-15c8-53dd-b372-f4118d02104c"
+            },
+            "outputDestination": null
+          },
+          {
+            "id": "b14fe153-a723-5ae9-99ba-d54cbf63f2b6",
+            "name": "D row 1 col 1",
+            "polygon": [
+              {
+                "x": 1442,
+                "y": 475
+              },
+              {
+                "x": 1537,
+                "y": 475
+              },
+              {
+                "x": 1537,
+                "y": 570
+              },
+              {
+                "x": 1442,
+                "y": 570
+              }
+            ],
+            "color": "#06d6a0",
+            "visible": true,
+            "locked": false,
+            "sourceBinding": {
+              "kind": "layer",
+              "layerId": "867d8a75-50fd-5b0d-8678-0151aff1d992"
+            },
+            "outputDestination": null
+          },
+          {
+            "id": "1f8b272d-746e-5d48-bcd5-f96bd2f4f56e",
+            "name": "D row 1 col 2",
+            "polygon": [
+              {
+                "x": 1537,
+                "y": 475
+              },
+              {
+                "x": 1632,
+                "y": 475
+              },
+              {
+                "x": 1632,
+                "y": 570
+              },
+              {
+                "x": 1537,
+                "y": 570
+              }
+            ],
+            "color": "#06d6a0",
+            "visible": true,
+            "locked": false,
+            "sourceBinding": {
+              "kind": "layer",
+              "layerId": "a37ce68c-b90d-5601-824b-d40be1bf3a1b"
+            },
+            "outputDestination": null
+          },
+          {
+            "id": "4ca53eaf-79a0-5a50-9c90-3dffe9d8dc9f",
+            "name": "D row 1 col 3",
+            "polygon": [
+              {
+                "x": 1632,
+                "y": 475
+              },
+              {
+                "x": 1727,
+                "y": 475
+              },
+              {
+                "x": 1727,
+                "y": 570
+              },
+              {
+                "x": 1632,
+                "y": 570
+              }
+            ],
+            "color": "#06d6a0",
+            "visible": true,
+            "locked": false,
+            "sourceBinding": {
+              "kind": "layer",
+              "layerId": "97a0007b-8a06-5939-aad0-1daab4bfea9b"
+            },
+            "outputDestination": null
+          },
+          {
+            "id": "2b7601ce-cba0-550d-be65-9e8993a686e9",
+            "name": "D row 1 col 4",
+            "polygon": [
+              {
+                "x": 1727,
+                "y": 475
+              },
+              {
+                "x": 1822,
+                "y": 475
+              },
+              {
+                "x": 1822,
+                "y": 570
+              },
+              {
+                "x": 1727,
+                "y": 570
+              }
+            ],
+            "color": "#06d6a0",
+            "visible": true,
+            "locked": false,
+            "sourceBinding": {
+              "kind": "layer",
+              "layerId": "192781ee-046a-5d80-a2e7-c5ccfed7864e"
+            },
+            "outputDestination": null
+          },
+          {
+            "id": "2e460356-9354-58aa-ae18-f46a1e780b3a",
+            "name": "D row 1 col 5",
+            "polygon": [
+              {
+                "x": 1822,
+                "y": 475
+              },
+              {
+                "x": 1917,
+                "y": 475
+              },
+              {
+                "x": 1917,
+                "y": 570
+              },
+              {
+                "x": 1822,
+                "y": 570
+              }
+            ],
+            "color": "#06d6a0",
+            "visible": true,
+            "locked": false,
+            "sourceBinding": {
+              "kind": "layer",
+              "layerId": "1323920b-95a3-5f6b-85f4-087953d7d842"
+            },
+            "outputDestination": null
+          },
+          {
+            "id": "17d57b2d-6ab2-56dc-812a-576541be77fe",
+            "name": "F Yard screen",
+            "polygon": [
+              {
+                "x": 1442,
+                "y": 582
+              },
+              {
+                "x": 1920,
+                "y": 582
+              },
+              {
+                "x": 1920,
+                "y": 851
+              },
+              {
+                "x": 1442,
+                "y": 851
+              }
+            ],
+            "color": "#f48c06",
+            "visible": true,
+            "locked": false,
+            "sourceBinding": {
+              "kind": "layer",
+              "layerId": "889d4d4f-4523-5242-9a06-e7885b229f72"
+            },
+            "outputDestination": null
+          }
+        ],
+        "effects": [],
+        "activeEffectId": null
+      }
+    ],
+    "activeSurfaceId": "cc47694e-28b3-55d1-85bc-d29cb0e143c5",
+    "outputSlices": [
+      {
+        "id": "screen-abslt-zero-stream",
+        "name": "ABSLT ZERO stream",
+        "enabled": true,
+        "cropX": 0,
+        "cropY": 0,
+        "cropW": 1,
+        "cropH": 1,
+        "targetType": "sender",
+        "displayId": null,
+        "outputType": "spout",
+        "spoutName": "ABSLT-ZERO",
+        "edgeBlendLeft": 0,
+        "edgeBlendRight": 0,
+        "edgeBlendTop": 0,
+        "edgeBlendBottom": 0,
+        "edgeBlendGamma": 2.2,
+        "blackLevelR": 0,
+        "blackLevelG": 0,
+        "blackLevelB": 0,
+        "blackLevelFeather": 0.5,
+        "brightness": 1,
+        "gamma": 1,
+        "contrast": 1,
+        "rotation": 0,
+        "warpMode": "rect",
+        "effects": [],
+        "stageEffectId": null,
+        "outputWarp": {
+          "enabled": false,
+          "mode": "corners"
+        },
+        "masks": []
+      }
+    ],
+    "outputMasterCanvasWidth": 1920,
+    "outputMasterCanvasHeight": 1080,
+    "outputMasterWarp": {
+      "enabled": false,
+      "mode": "corners"
+    }
+  },
+  "mediaLibrary": []
+}

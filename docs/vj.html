@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>VJ guide | ABSLT ZERO</title>
-<meta name="description" content="Pixel map, Resolume preset and LED layouts for VJs at ABSLT ZERO.">
+<meta name="description" content="Pixel map, Resolume preset, Ghost Arcade project and LED layouts for VJs at ABSLT ZERO.">
 <meta property="og:title" content="VJ guide | ABSLT ZERO">
-<meta property="og:description" content="Pixel map, Resolume preset and LED layouts for VJs at ABSLT ZERO.">
+<meta property="og:description" content="Pixel map, Resolume preset, Ghost Arcade project and LED layouts for VJs at ABSLT ZERO.">
 <meta property="og:image" content="https://mchauge.github.io/CLUB-ABSLT-ZERO/img/social.jpg">
 <meta name="theme-color" content="#0b1118">
 <link rel="icon" href="img/mark.png">
@@ -53,6 +53,7 @@
 <div class="actions">
 <a class="btn main" href="downloads/VJ/Club_ABSLTZERO_VJ_PixelMap_1920x1080.png" download>Template PNG</a>
 <a class="btn" href="downloads/VJ/Club_ABSLTZERO_VJ_Resolume_AdvancedOutput.xml" download>Resolume preset</a>
+<a class="btn" href="downloads/VJ/Club_ABSLTZERO_VJ_GhostArcade_Template.gha" download>Ghost Arcade project</a>
 <a class="btn" href="downloads/VJ/Club_ABSLTZERO_VJ_PixelMap_1920x1080.csv" download>Slice list CSV</a>
 </div>
 <div class="scroll"><table>
@@ -66,7 +67,20 @@
 <details><summary>All 45 slices with pixel positions</summary>
 <div class="scroll tall"><table id="slices"><thead><tr><th>Region</th><th>Surface</th><th class="n">X</th><th class="n">Y</th><th class="n">W</th><th class="n">H</th><th>Real size</th></tr></thead><tbody></tbody></table></div></details>
 </div></section>
-<section><div class="wrap">
+<section id=software><div class="wrap">
+<h2>Example software</h2>
+<p>Any VJ software that can place content at exact pixel positions will work. We have ready-made files for these two.</p>
+<div class="split">
+<div><h3>Resolume</h3>
+<p>Resolume Avenue and Arena are widely used VJ software for Windows and Mac. Our preset loads all 45 surfaces as slices in Advanced Output.</p>
+<p><a href="https://resolume.com/">resolume.com</a> · <a href="#resolume">Set it up in Resolume</a></p></div>
+<div><h3>Ghost Arcade</h3>
+<p>Ghost Arcade is projection mapping and VJ software for Windows, Mac and Linux, with a free open-source edition. Our project opens with all 45 surfaces as screens and a Spout output for OBS.</p>
+<p><a href="https://ghostarcade.live/">ghostarcade.live</a> · <a href="https://github.com/riskcapital/ghost-arcade">source on GitHub</a> · <a href="#ghostarcade">Set it up in Ghost Arcade</a></p></div>
+</div>
+<p>Using something else? Load the template PNG as a guide layer and build on top of it.</p>
+</div></section>
+<section id=resolume><div class="wrap">
 <div class="split"><div><h2>Set it up in Resolume</h2>
 <ol class="steps">
 <li><div><strong>Copy the preset.</strong><p>Put the XML in <code>Documents/Resolume Avenue/Presets/Advanced Output/</code> (or <code>Resolume Arena</code>).</p></div></li>
@@ -74,11 +88,29 @@
 <li><div><strong>Choose your output.</strong><p>Pick the output that your streaming software captures.</p></div></li>
 <li><div><strong>Map your content.</strong><p>Each slice starts as a straight pass-through. Move the slice inputs to choose what each surface shows.</p></div></li>
 <li><div><strong>Hand over the stream.</strong><p>Give the stream link to staff. It goes into the video player on the backstage desk.</p></div></li>
-</ol>
-<p>Using something else? Load the template PNG as a guide layer and build on top of it.</p></div>
+</ol></div>
 <div><figure><a href="img/pixelmap-side.webp"><img src="img/pixelmap-side.webp" width="1600" height="900" alt="The pixel map template on the ceiling, side walls, stage and booth, seen from the side" loading="lazy"></a><figcaption>The template in the room. Every slice has the shape of its real panel, so nothing is stretched.</figcaption></figure>
 <figure><a href="img/back-desk.webp"><img src="img/back-desk.webp" width="1600" height="900" alt="Backstage desk with two monitors, the tablet and the video player controls" loading="lazy"></a><figcaption>The backstage desk, with the video player on its front.</figcaption></figure>
 </div></div>
+</div></section>
+<section id=ghostarcade><div class="wrap">
+<div class="split"><div><h2>Set it up in Ghost Arcade</h2>
+<ol class="steps">
+<li><div><strong>Open the project.</strong><p>Open the <code>.gha</code> file with File, Open. Save it under a new name before you build your show in it. It was made and tested in Ghost Arcade Pro 2.3.0.</p></div></li>
+<li><div><strong>Load your clips.</strong><p>Switch to VJ and drop your clips into the layers.</p></div></li>
+<li><div><strong>Play in the Stage view.</strong><p>Stage sends your mix through the 45 screens. Mix sends the bare picture, which would also cover the DMX strip.</p></div></li>
+<li><div><strong>Choose what each region shows.</strong><p>In Stage Edit, select a group and set its <b>Group VJ source</b> to the full mix or to one layer.</p></div></li>
+<li><div><strong>Send it to OBS.</strong><p>The project sends the whole frame as a 1920 × 1080 Spout sender named <code>ABSLT-ZERO</code>. Add it in OBS as a Spout2 Capture source, with the <a href="https://github.com/Off-World-Live/obs-spout2-plugin">Spout2 plugin</a>.</p></div></li>
+<li><div><strong>Hand over the stream.</strong><p>Give the stream link to staff. It goes into the video player on the backstage desk.</p></div></li>
+</ol></div>
+<div><h3>How the project is built</h3>
+<ul>
+<li><b>One screen per surface,</b> named as in the pixel map and the Resolume preset, in one group per region (A to F).</li>
+<li><b>Every group starts as a straight pass-through.</b> Each screen shows the part of your mix that lies under it, like the Resolume preset.</li>
+<li><b>Unified or Individual.</b> Unified spreads one picture across the group. Individual repeats the picture on every screen, which suits the 30 ceiling tiles.</li>
+<li><b>The DMX strip stays black.</b> Nothing outside the screens reaches the output.</li>
+<li><b>Spout is Windows only.</b> On a Mac or Linux, pick Syphon or NDI for the output screen in the Screens tab.</li>
+</ul></div></div>
 </div></section>
 <section><div class="wrap">
 <div class="split"><div><h2>Good to know</h2>

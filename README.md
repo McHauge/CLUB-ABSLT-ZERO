@@ -10,7 +10,7 @@ ABSLT ZERO is a drum & bass and house club in VRChat, with LED walls, a moving L
 
 | You are | Guide | Files |
 |---|---|---|
-| VJ | [VJ guide](https://mchauge.github.io/CLUB-ABSLT-ZERO/vj.html) | [Template PNG](docs/downloads/VJ/Club_ABSLTZERO_VJ_PixelMap_1920x1080.png), [slice list CSV](docs/downloads/VJ/Club_ABSLTZERO_VJ_PixelMap_1920x1080.csv), [Resolume preset](docs/downloads/VJ/Club_ABSLTZERO_VJ_Resolume_AdvancedOutput.xml) |
+| VJ | [VJ guide](https://mchauge.github.io/CLUB-ABSLT-ZERO/vj.html) | [Template PNG](docs/downloads/VJ/Club_ABSLTZERO_VJ_PixelMap_1920x1080.png), [slice list CSV](docs/downloads/VJ/Club_ABSLTZERO_VJ_PixelMap_1920x1080.csv), [Resolume preset](docs/downloads/VJ/Club_ABSLTZERO_VJ_Resolume_AdvancedOutput.xml), [Ghost Arcade project](docs/downloads/VJ/Club_ABSLTZERO_VJ_GhostArcade_Template.gha) |
 | LD | [LD guide](https://mchauge.github.io/CLUB-ABSLT-ZERO/ld.html) | [MVR](docs/downloads/LD/Club_ABSLTZERO_DMX_Patch.mvr), [patch sheet CSV](docs/downloads/LD/Club_ABSLTZERO_DMX_Patch.csv), [VRSL JSON](docs/downloads/LD/Club_ABSLTZERO_DMX_Patch.json), [fixture profiles](docs/downloads/LD/Fixture%20Profiles) |
 | Streamer | [Camera and streaming](https://mchauge.github.io/CLUB-ABSLT-ZERO/camera.html) | |
 | Staff | [World controls](https://mchauge.github.io/CLUB-ABSLT-ZERO/controls.html) | |
@@ -24,6 +24,7 @@ Want everything at once? Download the [VJ + LD pack (ZIP)](docs/downloads/Club_A
 **VJs**
 - Big picture and Mirror take any 16:9 video. The VJ pixel map gives each of the 45 LED surfaces its own slice.
 - Staff pick the layout on the tablet, on the Stream tab.
+- Ready-made files for two example programs: a [Resolume](https://resolume.com/) Advanced Output preset and a [Ghost Arcade](https://ghostarcade.live/) project. The Ghost Arcade project also sends a 1920 × 1080 Spout output named `ABSLT-ZERO` for OBS.
 
 ![The pixel map template showing on every LED surface in the room](docs/img/layout-pixelmap.webp)
 
